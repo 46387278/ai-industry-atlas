@@ -108,5 +108,35 @@
     "publishedAt": "2026-03-30T00:00:00+08:00",
     "accessedAt": "2026-12-30T20:55:00+08:00",
     "notes": "媒体报道并引用行业人士观察；作为需求驱动线索，不作精确市场规模依据。"
+  },
+  {
+    "id": "src.vertiv.single_phase_tcs",
+    "title": "Guidelines for Deployment of Single-Phase Technology Cooling System (SL-800562)",
+    "publisher": "Vertiv（维谛技术）",
+    "sourceType": "company_technical_document",
+    "url": "https://www.vertiv.com/4967da/globalassets/products/thermal-management/high-density-solutions/vertiv-coolphase-cdu/guidelines-for-deployment-of-single-phase-technology-cooling-system-sl-800562.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T21:50:00+08:00",
+    "notes": "公司技术部署指南；搜索索引显示第5.3节Weld Requirements与5.4 Material Compatibility Requirements。引用前应人工打开原PDF核对条款。"
+  },
+  {
+    "id": "src.consarc.vab",
+    "title": "Vacuum Aluminum Brazing and Vacuum Deoiling Furnaces",
+    "publisher": "CONSARC（GMC/Inductotherm集团）",
+    "sourceType": "company_technical_document",
+    "url": "https://consarc.com/wp-content/uploads/sites/9/2024/01/Consarc_VAB_web.pdf",
+    "publishedAt": "2024-01-01T00:00:00+08:00",
+    "accessedAt": "2026-12-30T21:50:00+08:00",
+    "notes": "公司真空钎焊炉产品手册；属于设备供应商披露。"
+  },
+  {
+    "id": "src.kyky.leak",
+    "title": "中科科仪亮相深圳国际数据中心液冷技术展览会 赋能行业技术研发及产业落地",
+    "publisher": "北京中科科仪股份有限公司",
+    "sourceType": "company_article",
+    "url": "https://kyky.com.cn/content/details25_5897.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T21:50:00+08:00",
+    "notes": "公司新闻，产品可用于服务器液冷模组、冷板、浸没式液冷、连接器及热管真空检漏；属于企业披露。"
   }
 ]

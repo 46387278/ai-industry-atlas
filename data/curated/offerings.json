@@ -58,5 +58,25 @@
     "productLine": "液冷部件密封检测/氦质谱检漏方案",
     "evidenceIds": ["ev.wayeal.helium_leak"],
     "status": "source_linked"
+  },
+  {
+    "id": "off.consarc.vacuum_furnace",
+    "companyId": "co.consarc",
+    "nodeId": "equipment.vacuum_brazing_furnace",
+    "role": "manufacturer",
+    "scope": "global",
+    "productLine": "真空铝钎焊炉（VAB）及真空脱油炉",
+    "evidenceIds": ["ev.consarc.vab_furnace"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.kyky.helium_leak_detector",
+    "companyId": "co.kyky",
+    "nodeId": "equipment.helium_leak_detector",
+    "role": "manufacturer",
+    "scope": "China",
+    "productLine": "E-13系列氦质谱检漏仪及定制化检漏设备",
+    "evidenceIds": ["ev.kyky.leak_detectors"],
+    "status": "source_linked"
   }
 ]

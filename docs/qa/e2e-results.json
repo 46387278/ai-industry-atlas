@@ -1,4 +1,10 @@
 {
+  "Stage3B": {
+    "plateHeatExchangerRelations": 3,
+    "processRelations": 4,
+    "furnaceSupplier": "CONSARC",
+    "furnaceEvidence": 2
+  },
   "home": {
     "title": "层流 · AI产业认知与硬件创业研究工作台",
     "modeCards": 3,
@@ -37,16 +43,19 @@
   },
   "teardown": {
     "bomRows": 7,
-    "futureLayers": 4,
+    "bundledRelations": "系统\n模块\n零部件\n材料\n工艺\n设备\n检测\n18\n节点\n7\nBOM边\n15\n深层关系",
     "inspector": "CDU循环泵"
   },
   "opportunity": {
     "grade": "D",
     "isConclusion": false,
+    "dossiers": 2,
+    "opened": "opp.liquid_cooling_brazing_leak_service.draft",
     "questions": 13,
-    "hypothesisAnswers": 8,
+    "hypothesisAnswers": 6,
     "assumptions": 3,
-    "nextActions": 5
+    "nextActions": 5,
+    "evidenceCards": 8
   },
   "workspace": {
     "rowsBefore": 6,

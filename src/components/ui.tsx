@@ -48,6 +48,7 @@ export function EvidenceBadge({ value, short = false }: { value: EvidenceClass; 
 
 export function StatusBadge({ legacy = false, review }: { legacy?: boolean; review?: string }) {
   if (legacy) return <span className="status-badge legacy"><Icon name="info" size={13} />旧版迁移 · 尚未逐条核验</span>
+  if (review === 'source_linked') return <span className="status-badge seed"><Icon name="check" size={13} />阶段三B · 来源关联</span>
   if (review === 'stage3a_seed') return <span className="status-badge seed"><Icon name="info" size={13} />阶段三A样板 · 已挂来源</span>
   return <span className="status-badge curated"><Icon name="check" size={13} />来源关联</span>
 }

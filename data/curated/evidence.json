@@ -3,7 +3,13 @@
     "id": "ev.gb48204.scope",
     "evidenceClass": "fact_primary",
     "statement": "GB/T 48204—2026 的标准范围说明：服务器及存储设备用液冷部件包括冷板组件、浸没组件、快换接头、机柜/环路供回液歧管和冷量分配单元。",
-    "subjectIds": ["system.ai_dc_liquid_cooling", "module.cdu", "component.cold_plate", "component.manifold", "component.uqd_quick_disconnect"],
+    "subjectIds": [
+      "system.ai_dc_liquid_cooling",
+      "module.cdu",
+      "component.cold_plate",
+      "component.manifold",
+      "component.uqd_quick_disconnect"
+    ],
     "sourceId": "src.gb48204",
     "locator": "标准公开页面/范围摘要",
     "asOf": "2026-09-28",
@@ -15,7 +21,10 @@
     "id": "ev.hpcwire.rack_power",
     "evidenceClass": "industry_estimate",
     "statement": "HPCwire 报道引用行业人士观察：典型机架功率原本约2–5kW，高密度机架约10–30kW，AI场景出现约100kW机架并不罕见，功率密度提升推动液冷需求。",
-    "subjectIds": ["system.ai_dc_liquid_cooling", "module.cdu"],
+    "subjectIds": [
+      "system.ai_dc_liquid_cooling",
+      "module.cdu"
+    ],
     "sourceId": "src.hpcwire.cooling",
     "locator": "文章正文，机架功率与散热段落",
     "asOf": "2026-03-30",
@@ -27,7 +36,12 @@
     "id": "ev.vertiv.coolchip.components",
     "evidenceClass": "company_disclosure",
     "statement": "Vertiv 的 CoolChip CDU 产品手册称：CDU 内含板式换热器、水泵、过滤器等，并有集中式/分布式、风液型/液液型、单泵/双泵等配置。",
-    "subjectIds": ["module.cdu", "component.cdu_pump", "component.cdu_plate_heat_exchanger", "component.cdu_filter"],
+    "subjectIds": [
+      "module.cdu",
+      "component.cdu_pump",
+      "component.cdu_plate_heat_exchanger",
+      "component.cdu_filter"
+    ],
     "sourceId": "src.vertiv.coolchip_cdu",
     "locator": "产品手册概述与技术参数页",
     "asOf": "2025-08-08",
@@ -39,7 +53,12 @@
     "id": "ev.vertiv.coolcenter.components",
     "evidenceClass": "company_disclosure",
     "statement": "Vertiv CoolCenter Immersion 资料列出CDU室内主要部件包含冷却液泵、过滤器、板式换热器等。",
-    "subjectIds": ["module.cdu", "component.cdu_pump", "component.cdu_plate_heat_exchanger", "component.cdu_filter"],
+    "subjectIds": [
+      "module.cdu",
+      "component.cdu_pump",
+      "component.cdu_plate_heat_exchanger",
+      "component.cdu_filter"
+    ],
     "sourceId": "src.vertiv.coolcenter_immersion",
     "locator": "1.4 主要部件 / CDU",
     "asOf": null,
@@ -51,7 +70,13 @@
     "id": "ev.vertiv.coolcenter.brazing",
     "evidenceClass": "company_disclosure",
     "statement": "Vertiv CoolCenter Immersion 资料描述：其采用的钎焊式板式换热器标准材料为不锈钢、采用纯铜焊料，在真空钎焊炉中制成。",
-    "subjectIds": ["component.cdu_plate_heat_exchanger"],
+    "subjectIds": [
+      "component.cdu_plate_heat_exchanger",
+      "material.stainless_steel_plate",
+      "material.pure_copper_brazing_filler",
+      "process.vacuum_brazing",
+      "equipment.vacuum_brazing_furnace"
+    ],
     "sourceId": "src.vertiv.coolcenter_immersion",
     "locator": "1.4.1 室内主要部件 / 换热器",
     "asOf": null,
@@ -63,7 +88,11 @@
     "id": "ev.danfoss.portfolio",
     "evidenceClass": "company_disclosure",
     "statement": "Danfoss 介绍其液冷产品组合覆盖从CDU到芯片级的模块化部件与方案，包括热交换器、变频器与传感器、动态平衡控制阀、阀件与过滤器等。",
-    "subjectIds": ["module.cdu", "component.cdu_plate_heat_exchanger", "component.cdu_filter"],
+    "subjectIds": [
+      "module.cdu",
+      "component.cdu_plate_heat_exchanger",
+      "component.cdu_filter"
+    ],
     "sourceId": "src.danfoss.liquid_cooling",
     "locator": "液冷产品组合段落",
     "asOf": null,
@@ -75,7 +104,9 @@
     "id": "ev.brinkmann.pumps.sealless",
     "evidenceClass": "company_disclosure",
     "statement": "Brinkmann Pumps 的CDU泵手册宣传其无密封泵设计，强调防泄漏、低噪声和低振动、便于维护及保护微通道。",
-    "subjectIds": ["component.cdu_pump"],
+    "subjectIds": [
+      "component.cdu_pump"
+    ],
     "sourceId": "src.brinkmann.cdu_pumps",
     "locator": "CDU-Native 泵产品介绍页",
     "asOf": null,
@@ -87,7 +118,10 @@
     "id": "ev.staubli.uqd_manifold",
     "evidenceClass": "company_disclosure",
     "statement": "Stäubli 的中国网站新闻稿介绍数据中心液冷全链路快接方案，包括基于OCP UQD/UQDB的快接头，用于Manifold、节点及机柜连接，并强调高密度环境下无滴漏运行。",
-    "subjectIds": ["component.uqd_quick_disconnect", "component.manifold"],
+    "subjectIds": [
+      "component.uqd_quick_disconnect",
+      "component.manifold"
+    ],
     "sourceId": "src.staubli.cn.connections",
     "locator": "新闻正文/Manifold与节点连接段落",
     "asOf": null,
@@ -99,7 +133,10 @@
     "id": "ev.ocp.coldplate.scope",
     "evidenceClass": "fact_primary",
     "statement": "Open Compute Project 的 Cold Plate 子项目页面显示，该项目面向直接液冷，从冷板到CDU形成需求、指南、规范和最佳实践，并开展标准化接口工作。",
-    "subjectIds": ["component.cold_plate", "system.ai_dc_liquid_cooling"],
+    "subjectIds": [
+      "component.cold_plate",
+      "system.ai_dc_liquid_cooling"
+    ],
     "sourceId": "src.ocp.coldplate",
     "locator": "项目目标与工作流介绍",
     "asOf": null,
@@ -111,7 +148,12 @@
     "id": "ev.wieland.coldplate.process",
     "evidenceClass": "company_disclosure",
     "statement": "Wieland 冷板产品页称其冷板制造技术覆盖挤压、铸造、CNC加工、电镀、冲压和钎焊等，并介绍其Micro Deformation Technology及摩擦搅拌焊接结构。",
-    "subjectIds": ["component.cold_plate"],
+    "subjectIds": [
+      "component.cold_plate",
+      "material.copper",
+      "process.friction_stir_welding",
+      "process.cnc_machining"
+    ],
     "sourceId": "src.wieland.coldplates",
     "locator": "Cold Plates / Manufacturing technologies",
     "asOf": null,
@@ -123,7 +165,15 @@
     "id": "ev.lucas.brazing.coldplate",
     "evidenceClass": "company_disclosure",
     "statement": "Lucas Milhaupt 的文章称，铜质微通道冷板密集流道通常采用真空钎焊或可控气氛钎焊完成，铜-铜接头依靠毛细作用连接，并常配合氦质谱检漏与气密性测试。",
-    "subjectIds": ["component.cold_plate"],
+    "subjectIds": [
+      "component.cold_plate",
+      "material.pure_copper_brazing_filler",
+      "material.copper",
+      "process.vacuum_brazing",
+      "process.controlled_atmosphere_brazing",
+      "equipment.helium_leak_detector",
+      "inspection.helium_leak_testing"
+    ],
     "sourceId": "src.lucasmilhaupt.brazing",
     "locator": "铜质微通道冷板示例段落",
     "asOf": null,
@@ -135,12 +185,65 @@
     "id": "ev.wayeal.helium_leak",
     "evidenceClass": "company_disclosure",
     "statement": "皖仪科技的展会新闻称，冷板、歧管、快速接头、CDU组件及管路等液冷部件需要高精度密封性检测，并介绍氦质谱检漏可捕捉微米级泄漏缺陷。",
-    "subjectIds": ["system.ai_dc_liquid_cooling", "component.cold_plate", "component.manifold", "component.uqd_quick_disconnect", "module.cdu"],
+    "subjectIds": [
+      "system.ai_dc_liquid_cooling",
+      "component.cold_plate",
+      "component.manifold",
+      "component.uqd_quick_disconnect",
+      "module.cdu",
+      "equipment.helium_leak_detector",
+      "inspection.helium_leak_testing"
+    ],
     "sourceId": "src.wayeal.helium",
     "locator": "ALDC 2026 密封检测方案介绍",
     "asOf": null,
     "retrievedAt": "2026-12-30T20:55:00+08:00",
     "confidence": "low",
     "notes": "检测设备厂商的新闻/市场宣传，仅说明其方案和观察；未独立验证其“零泄漏”等宣传表述。"
+  },
+  {
+    "id": "ev.vertiv.tcs.material_weld",
+    "evidenceClass": "company_disclosure",
+    "statement": "Vertiv单相技术冷却系统部署指南的公开索引显示：第5.3节焊接要求将真空钎焊列为可接受路线（前提是避免氧化物、保持超高清洁度）；第5.4节材料兼容性要求中，不锈钢以304L、316L或更高级别为优先。",
+    "subjectIds": [
+      "component.cdu_plate_heat_exchanger",
+      "material.stainless_steel_plate",
+      "process.vacuum_brazing"
+    ],
+    "sourceId": "src.vertiv.single_phase_tcs",
+    "locator": "第5.3节 Weld Requirements；第5.4节 Material Compatibility Requirements",
+    "asOf": null,
+    "retrievedAt": "2026-12-30T21:55:00+08:00",
+    "confidence": "medium",
+    "notes": "目前依据公开搜索索引的章节摘要；PDF全文尚未人工逐字核对，阶段三B终验前需打开原文件确认条款上下文。文件SL-800562。"
+  },
+  {
+    "id": "ev.consarc.vab_furnace",
+    "evidenceClass": "company_disclosure",
+    "statement": "CONSARC真空钎焊炉产品手册称其真空铝钎焊炉面向高真空、无助焊剂钎焊应用，例如航空航天换热器与流体冷却器，并提供标准配置及按要求定制。",
+    "subjectIds": [
+      "equipment.vacuum_brazing_furnace"
+    ],
+    "sourceId": "src.consarc.vab",
+    "locator": "Vacuum Aluminum Brazing and Vacuum Deoiling Furnaces 产品手册",
+    "asOf": "2024-01-01",
+    "retrievedAt": "2026-12-30T21:55:00+08:00",
+    "confidence": "medium",
+    "notes": "设备商的铝钎焊炉宣传材料；不能据此概括所有真空钎焊炉，也不自动证明适用于铜/不锈钢板换。具体炉型、温区与材料适配需向厂家确认。"
+  },
+  {
+    "id": "ev.kyky.leak_detectors",
+    "evidenceClass": "company_disclosure",
+    "statement": "中科科仪的公司新闻称其研制了台式、车式、模块式等多款E-13氦质谱检漏仪及定制化检漏设备，可用于服务器液冷模组、储能/动力电池冷板、浸没式液冷、连接器及热管的真空检漏。",
+    "subjectIds": [
+      "equipment.helium_leak_detector",
+      "inspection.helium_leak_testing"
+    ],
+    "sourceId": "src.kyky.leak",
+    "locator": "公司新闻正文，产品与液冷应用段落",
+    "asOf": null,
+    "retrievedAt": "2026-12-30T21:55:00+08:00",
+    "confidence": "medium",
+    "notes": "企业自行披露；具体型号的检测范围、灵敏度、节拍、接口与是否适用特定工件需查数据表并要求演示/打样。"
   }
 ]

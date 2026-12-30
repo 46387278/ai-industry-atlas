@@ -8,11 +8,21 @@
     "whyAI": "AI训练与推理使用高功率GPU和密集机柜，持续散热直接关系到设备能否稳定运行。",
     "analogy": "它不是给机房装一台更大的风扇，而是给高功率设备配一套类似汽车发动机的循环冷却水路。",
     "keyTech": "二次侧循环、热交换、流量/温度控制、快速连接与泄漏防护。",
-    "aliases": ["数据中心液冷", "AI液冷系统"],
-    "tags": ["阶段三A样板入口", "结构示意", "非完整BOM"],
+    "aliases": [
+      "数据中心液冷",
+      "AI液冷系统"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "结构示意",
+      "非完整BOM"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.gb48204.scope", "ev.hpcwire.rack_power"],
+    "evidenceIds": [
+      "ev.gb48204.scope",
+      "ev.hpcwire.rack_power"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -24,11 +34,22 @@
     "whyAI": "高密度AI机柜对持续散热和可靠性要求高，CDU是液冷系统从机柜侧接到设施侧的关键环节。",
     "analogy": "像是液冷回路的“换热站＋循环心脏”，一边连接室外冷源，一边服务机柜。",
     "keyTech": "板式换热、变频循环泵、过滤、动态流量/温度控制、泄漏监测。",
-    "aliases": ["CDU", "Coolant Distribution Unit", "冷却液分配单元"],
-    "tags": ["阶段三A样板入口"],
+    "aliases": [
+      "CDU",
+      "Coolant Distribution Unit",
+      "冷却液分配单元"
+    ],
+    "tags": [
+      "阶段三A样板入口"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.gb48204.scope", "ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.danfoss.portfolio"],
+    "evidenceIds": [
+      "ev.gb48204.scope",
+      "ev.vertiv.coolchip.components",
+      "ev.vertiv.coolcenter.components",
+      "ev.danfoss.portfolio"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -40,11 +61,21 @@
     "whyAI": "液冷系统需要连续、可控地排热；泵的可靠性、噪声、振动与泄漏防护会影响整个CDU的性能。",
     "analogy": "相当于循环水路的“心脏”，推动冷却液不断流过该去的地方。",
     "keyTech": "叶轮水力设计、电机与驱动、耐温耐压、无密封/屏蔽泵、状态监测。",
-    "aliases": ["CDU泵", "液冷循环泵"],
-    "tags": ["阶段三A样板入口", "仅到部件级"],
+    "aliases": [
+      "CDU泵",
+      "液冷循环泵"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "仅到部件级"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.brinkmann.pumps.sealless"],
+    "evidenceIds": [
+      "ev.vertiv.coolchip.components",
+      "ev.vertiv.coolcenter.components",
+      "ev.brinkmann.pumps.sealless"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -56,11 +87,22 @@
     "whyAI": "AI液冷回路需要把IT设备侧的热量交给一次侧设备，板式换热器是CDU里实现这一隔离换热的关键组成。",
     "analogy": "像两杯热水隔着一块金属板并列放置：热量能通过板传过去，但两种水不会混在一起。",
     "keyTech": "金属板片成型、真空钎焊、流道与压降、传热温差、耐压和密封。",
-    "aliases": ["CDU板换", "Plate Heat Exchanger"],
-    "tags": ["阶段三A样板入口", "材料/工艺待阶段三B建档"],
+    "aliases": [
+      "CDU板换",
+      "Plate Heat Exchanger"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "材料/工艺待阶段三B建档"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.vertiv.coolcenter.brazing", "ev.danfoss.portfolio"],
+    "evidenceIds": [
+      "ev.vertiv.coolchip.components",
+      "ev.vertiv.coolcenter.components",
+      "ev.vertiv.coolcenter.brazing",
+      "ev.danfoss.portfolio"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -72,11 +114,21 @@
     "whyAI": "AI液冷回路的冷板流道更细、系统更密集，冷却液洁净度对长期稳定运行很重要。",
     "analogy": "相当于循环水路的净水器，让后面的细管道和泵不要被杂质伤害。",
     "keyTech": "过滤精度、压降与流量、纳污容量、更换维护、与冷却液的材料兼容。",
-    "aliases": ["液冷过滤器", "CDU Filter"],
-    "tags": ["阶段三A样板入口", "滤芯材料/结构待阶段三B建档"],
+    "aliases": [
+      "液冷过滤器",
+      "CDU Filter"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "滤芯材料/结构待阶段三B建档"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.danfoss.portfolio"],
+    "evidenceIds": [
+      "ev.vertiv.coolchip.components",
+      "ev.vertiv.coolcenter.components",
+      "ev.danfoss.portfolio"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -88,11 +140,22 @@
     "whyAI": "高功耗AI加速芯片既要高性能又要避免过热降频，冷板是芯片级液冷的重要接触界面。",
     "analogy": "像是贴在芯片上的“液体散热毯”，身体贴着热源，里面流动的冷却液负责搬走热量。",
     "keyTech": "微通道设计、铜/铝导热、CNC/冲压/挤压/钎焊、扩散焊或摩擦搅拌焊、压降与漏测。",
-    "aliases": ["液冷冷板", "Cold Plate"],
-    "tags": ["阶段三A样板入口", "制造/检测深拆留待阶段三B"],
+    "aliases": [
+      "液冷冷板",
+      "Cold Plate"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "制造/检测深拆留待阶段三B"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.gb48204.scope", "ev.ocp.coldplate.scope", "ev.wieland.coldplate.process", "ev.lucas.brazing.coldplate"],
+    "evidenceIds": [
+      "ev.gb48204.scope",
+      "ev.ocp.coldplate.scope",
+      "ev.wieland.coldplate.process",
+      "ev.lucas.brazing.coldplate"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -104,11 +167,21 @@
     "whyAI": "高密度AI机柜包含大量节点，需要模块化的供回液接口把机柜作为整体接入液冷回路。",
     "analogy": "像一栋楼的供水总管和回水总管：总路把水送到各楼层支路，再把用过的水汇回来。",
     "keyTech": "供回液流道、支路流量平衡、阀件/快接头、材料与洁净度、压降和泄漏控制。",
-    "aliases": ["Manifold", "歧管", "液冷歧管"],
-    "tags": ["阶段三A样板入口", "阀件/密封件待阶段三B建档"],
+    "aliases": [
+      "Manifold",
+      "歧管",
+      "液冷歧管"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "阀件/密封件待阶段三B建档"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.gb48204.scope", "ev.staubli.uqd_manifold"],
+    "evidenceIds": [
+      "ev.gb48204.scope",
+      "ev.staubli.uqd_manifold"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
   },
   {
@@ -120,11 +193,291 @@
     "whyAI": "高密度AI节点更密集、维护更频繁，快速接头是连接冷板、歧管和机柜的重要可维护接口。",
     "analogy": "类似带阀门的安全水管快接，拧开时会尽量把水关在两边，不让它流到机柜里。",
     "keyTech": "无滴漏阀芯、弹簧与锁紧结构、耐温耐压密封、流阻/压降、插拔寿命与材料兼容。",
-    "aliases": ["UQD", "UQDB", "快速接头", "快接头"],
-    "tags": ["阶段三A样板入口", "阀芯/密封件/材料待阶段三B建档"],
+    "aliases": [
+      "UQD",
+      "UQDB",
+      "快速接头",
+      "快接头"
+    ],
+    "tags": [
+      "阶段三A样板入口",
+      "阀芯/密封件/材料待阶段三B建档"
+    ],
     "maturity": "commercial",
     "reviewStatus": "stage3a_seed",
-    "evidenceIds": ["ev.gb48204.scope", "ev.staubli.uqd_manifold"],
+    "evidenceIds": [
+      "ev.gb48204.scope",
+      "ev.staubli.uqd_manifold"
+    ],
     "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "material.stainless_steel_plate",
+    "name": "不锈钢板片（304L/316L或更高）",
+    "kind": "material",
+    "what": "用于钎焊板式换热器的薄金属板片，通常压制成波纹后多层叠装，在相邻板片之间形成隔离的换热流道。",
+    "problem": "两种冷却液需要大面积、薄壁、耐压、耐腐蚀且长期稳定的传热界面，同时要能承受钎焊高温和洁净度要求。",
+    "whyAI": "高功率密度AI机柜依靠CDU持续换热，板片材料与流道质量会影响换热效率、耐蚀性和泄漏可靠性。",
+    "analogy": "像把许多压出波纹的金属薄片叠在一起，片与片之间的缝隙就是两套互不混合的水路。",
+    "keyTech": "304L/316L奥氏体不锈钢、薄板成型与波纹通道、耐蚀性、表面洁净度、真空钎焊兼容性。",
+    "aliases": [
+      "不锈钢换热板片",
+      "板式换热器板片",
+      "304L/316L"
+    ],
+    "tags": [
+      "阶段三B",
+      "材料示例",
+      "厂商披露"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.vertiv.coolcenter.brazing",
+      "ev.vertiv.tcs.material_weld"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "material.pure_copper_brazing_filler",
+    "name": "纯铜钎料",
+    "kind": "material",
+    "what": "钎焊时熔化并润湿连接面、冷却后把相邻金属件连成一体的铜基填充金属；它通常不是被连接的母材本身。",
+    "problem": "多片金属薄壁、微通道和接头要形成连续、致密、低泄漏的连接，而普通焊接可能使薄壁热变形。",
+    "whyAI": "液冷板换和冷板内的很多微小连接需要兼具导热、密封和批量一致性，钎料与钎焊工艺是其中的关键材料环节。",
+    "analogy": "像金属之间的耐热“粘合剂”，但它是靠高温熔化后再凝固形成真正的金属连接。",
+    "keyTech": "铜基钎料成分与熔点、润湿性、填缝能力、与不锈钢/铜母材的兼容性、残留与洁净度。",
+    "aliases": [
+      "铜钎料",
+      "铜基钎料",
+      "Copper Brazing Filler"
+    ],
+    "tags": [
+      "阶段三B",
+      "材料示例",
+      "厂商披露"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.vertiv.coolcenter.brazing",
+      "ev.lucas.brazing.coldplate"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "material.copper",
+    "name": "铜（冷板导热与钎焊材料）",
+    "kind": "material",
+    "what": "导热性能好、延展与加工性好的有色金属，在液冷冷板中常作为基板、流道或钎焊母材。",
+    "problem": "芯片热流密度高，冷却液与芯片之间的金属壁需要低热阻，同时要能做出细密流道和可靠连接。",
+    "whyAI": "高功耗AI加速芯片需要加快把热量从芯片表面传入冷却液；铜材是公开冷板制造资料中的常见材料示例。",
+    "analogy": "像一条传热很快的铜质水道，把热量从贴着芯片的一端迅速带到流动的冷却液中。",
+    "keyTech": "高纯铜/铜合金、成形与机加工、洁净度、铜-铜钎焊、表面处理与与冷却液的兼容性。",
+    "aliases": [
+      "铜材",
+      "铜冷板基材",
+      "Copper"
+    ],
+    "tags": [
+      "阶段三B",
+      "材料示例",
+      "不限定具体牌号"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.lucas.brazing.coldplate",
+      "ev.wieland.coldplate.process"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "process.vacuum_brazing",
+    "name": "真空钎焊",
+    "kind": "process",
+    "what": "把装配好的金属件和钎料放入抽真空的炉内加热，让钎料熔化润湿连接面，在较少氧化的环境中形成冶金结合。",
+    "problem": "薄壁、多流道和许多接点需要同时连接，还要控制氧化、夹杂、变形和微泄漏。",
+    "whyAI": "公开厂商资料显示真空钎焊可用于钎焊板式换热器和铜微通道冷板，这关系到液冷部件制造的一致性与密封性。",
+    "analogy": "像在无氧的“高温真空烤炉”里，用比母材熔点更低的金属把许多零件焊接成一体。",
+    "keyTech": "真空度/气氛控制、温度曲线与温场均匀性、铜钎料润湿填缝、工装定位、焊后洁净度与泄漏控制。",
+    "aliases": [
+      "真空焊接",
+      "Vacuum Brazing"
+    ],
+    "tags": [
+      "阶段三B",
+      "工艺示例",
+      "特定厂商案例"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.vertiv.coolcenter.brazing",
+      "ev.vertiv.tcs.material_weld",
+      "ev.lucas.brazing.coldplate"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "process.controlled_atmosphere_brazing",
+    "name": "可控气氛钎焊",
+    "kind": "process",
+    "what": "在受控气体环境中加热完成钎焊的工艺，目的同样是减少氧化并获得连续、致密的金属连接。",
+    "problem": "并非所有产品都适合或必须用真空炉；批量制造需要在气氛、氧化控制、产能和成本间取舍。",
+    "whyAI": "铜质微通道冷板的公开技术文章把可控气氛钎焊与真空钎焊并列为可能路线，说明制造方案并非唯一。",
+    "analogy": "像把焊接件放在充满保护气体的炉子里加热，让它们在“少氧气”的环境中完成连接。",
+    "keyTech": "保护气氛露点/氧含量、温区曲线、钎料与母材适配、连续式/间歇式生产、洁净度和泄漏率。",
+    "aliases": [
+      "气氛钎焊",
+      "Controlled Atmosphere Brazing",
+      "CAB"
+    ],
+    "tags": [
+      "阶段三B",
+      "工艺示例",
+      "可能路线之一"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.lucas.brazing.coldplate"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "process.friction_stir_welding",
+    "name": "搅拌摩擦焊",
+    "kind": "process",
+    "what": "用高速旋转的搅拌头压入金属工件，通过摩擦热和机械搅拌让金属在固态下连接，通常不把母材熔化。",
+    "problem": "某些板状金属结构的密封焊接会遇到气孔、热变形或异种连接困难，需要另一类固相连接路线。",
+    "whyAI": "液冷冷板厂商公开资料把搅拌摩擦焊接结构列入部分冷板制造技术；它属于工艺路线选项，不代表所有冷板。",
+    "analogy": "不像把金属烧化后浇在一起，而更像用高速旋转的“搅拌棒”把两侧金属在高温软化状态下揉合起来。",
+    "keyTech": "搅拌头设计与磨损、转速/前进速度/压力窗口、接头组织、变形与残留、表面加工与气密性。",
+    "aliases": [
+      "FSW",
+      "Friction Stir Welding"
+    ],
+    "tags": [
+      "阶段三B",
+      "工艺示例",
+      "厂商特定结构"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.wieland.coldplate.process"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "process.cnc_machining",
+    "name": "CNC精密加工",
+    "kind": "process",
+    "what": "用计算机数控机床控制刀具运动，通过车削、铣削、钻孔等减材方式加工金属零件、流道或接口。",
+    "problem": "冷板、接头和工装需要严格尺寸、平面度、孔位和表面质量；这些要求往往难以靠手工作业稳定重复。",
+    "whyAI": "液冷组件包含许多需要精密配合和密封的金属界面；公开厂商资料将CNC加工列为冷板制造技术之一。",
+    "analogy": "像由电脑精确操控刀具的“自动雕刻机”，从金属坯料中逐步削出需要的形状和孔道。",
+    "keyTech": "数控程序、刀具与夹具、尺寸/形位公差、表面粗糙度、切削液与洁净度、去毛刺和在线测量。",
+    "aliases": [
+      "数控加工",
+      "CNC加工",
+      "数控铣削/车削"
+    ],
+    "tags": [
+      "阶段三B",
+      "工艺示例",
+      "装备未限定具体型号"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.wieland.coldplate.process"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "equipment.vacuum_brazing_furnace",
+    "name": "真空钎焊炉",
+    "kind": "equipment",
+    "what": "能够形成真空腔体、按工艺曲线加热和冷却，用于完成真空钎焊的炉体设备与相关系统。",
+    "problem": "钎焊温度、真空度、洁净度和温场不均会造成未焊透、氧化物、变形或泄漏，需要受控设备与工装。",
+    "whyAI": "公开资料显示钎焊板式换热器可在真空钎焊炉中制造，真空钎焊也是冷板/换热器制造中的关键设备环节。",
+    "analogy": "它像一座能抽真空、精准升温降温的高温炉，让批量零件在同一个受控环境中完成钎焊。",
+    "keyTech": "真空腔体与泵组、加热区/温控、真空度与漏率、工装夹具、冷却系统、工艺曲线和数据记录。",
+    "aliases": [
+      "钎焊真空炉",
+      "真空炉",
+      "Vacuum Brazing Furnace"
+    ],
+    "tags": [
+      "阶段三B",
+      "设备示例",
+      "厂商披露"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.vertiv.coolcenter.brazing",
+      "ev.consarc.vab_furnace"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "equipment.helium_leak_detector",
+    "name": "氦质谱检漏仪/检漏设备",
+    "kind": "equipment",
+    "what": "以氦气为示踪气体，通过质谱分析检测极小氦泄漏的仪器或自动化检漏工位。",
+    "problem": "液冷部件的微米级或更小泄漏，传统水检、压降测试可能难以及时、定量地捕捉，返修和现场漏液代价高。",
+    "whyAI": "高密度AI液冷系统接头和流道多，厂商公开资料将氦质谱检漏仪用于冷板、液冷模组、歧管、CDU组件和连接器等场景。",
+    "analogy": "像用极细的“氦气示踪剂”寻找肉眼看不见的小孔：哪怕漏得很少，仪器也能读出信号。",
+    "keyTech": "氦质谱分析、真空/吸枪/累积法、示踪气体与腔体、最小可检漏率、响应时间、自动化工位与标定。",
+    "aliases": [
+      "氦检仪",
+      "氦质谱检漏仪",
+      "Helium Leak Detector"
+    ],
+    "tags": [
+      "阶段三B",
+      "检测设备示例",
+      "具体型号/性能待核实"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.kyky.leak_detectors",
+      "ev.wayeal.helium_leak",
+      "ev.lucas.brazing.coldplate"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "inspection.helium_leak_testing",
+    "name": "氦质谱检漏（密封性测试）",
+    "kind": "inspection",
+    "what": "在受控条件下用氦气作为示踪气体，对零件、组件或系统做密封性检查，定位或定量评估泄漏的方法/工序。",
+    "problem": "冷板、歧管、快接头、CDU和管路如果存在微漏，会在液冷运行中产生冷却液损失、污染或停机风险。",
+    "whyAI": "高密度液冷零件接点多、流道细；公开厂商资料显示氦质谱检漏可用于这些部件的真空检漏和微小泄漏判断。",
+    "analogy": "像给整个液冷部件做一次极其灵敏的“吹气测漏”：哪里漏了，示踪气体就会在另一端被仪器读到。",
+    "keyTech": "示踪氦气、真空腔/吸枪罩、检漏仪、判据与校准、温度/压力影响、漏点定位、记录与追溯。",
+    "aliases": [
+      "氦检",
+      "氦质谱检漏",
+      "密封性检测",
+      "Helium Leak Testing"
+    ],
+    "tags": [
+      "阶段三B",
+      "检测工序示例",
+      "检测参数/漏率要求待客户规范确认"
+    ],
+    "maturity": "commercial",
+    "reviewStatus": "source_linked",
+    "evidenceIds": [
+      "ev.wayeal.helium_leak",
+      "ev.kyky.leak_detectors",
+      "ev.lucas.brazing.coldplate"
+    ],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
   }
 ]

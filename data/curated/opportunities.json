@@ -6,8 +6,14 @@
     "isConclusion": false,
     "evidenceGrade": "D",
     "summary": "这是一份用于演示“如何研究机会”的待验证草案，不是推荐项目。公开资料只能支持“CDU中可能配置泵”和“泵存在防泄漏/可靠性诉求”等背景；没有任何客户询价、订单、交期、质量事故或供应缺口证据。",
-    "targetNodeIds": ["component.cdu_pump"],
-    "categories": ["小型精密加工", "专业零部件配套", "检测、维修和技术服务"],
+    "targetNodeIds": [
+      "component.cdu_pump"
+    ],
+    "categories": [
+      "小型精密加工",
+      "专业零部件配套",
+      "检测、维修和技术服务"
+    ],
     "customerHypothesis": "假设的下游包括CDU/液冷泵制造商、液冷系统集成商及其维修/备件渠道；尚未访谈或取得客户采购要求。",
     "questions": {
       "use": {
@@ -28,7 +34,9 @@
       "existingSuppliers": {
         "text": "公开资料能确认Brinkmann Pumps等厂商提供CDU泵，但并未披露其内部轴、叶轮、密封件等零件分别由谁供应；不能据此判断供应商集中或空白。",
         "evidenceClass": "company_disclosure",
-        "evidenceIds": ["ev.brinkmann.pumps.sealless"]
+        "evidenceIds": [
+          "ev.brinkmann.pumps.sealless"
+        ]
       },
       "domesticInternational": {
         "text": "目前只记录了部分国外泵厂商和液冷部件供应商的公开产品资料。国内同类厂商、零件配套企业和区域分布尚未系统检索，不能写成“国外垄断”。",
@@ -38,7 +46,9 @@
       "demandEvidence": {
         "text": "仅有一条行业观察：AI机架功率密度提升推动液冷需求。它支持“液冷值得研究”的方向性判断，但不能证明CDU泵零件的具体市场增长、客户预算或采购量。",
         "evidenceClass": "industry_estimate",
-        "evidenceIds": ["ev.hpcwire.rack_power"]
+        "evidenceIds": [
+          "ev.hpcwire.rack_power"
+        ]
       },
       "supplyEvidence": {
         "text": "未检索到可核实的交期拉长、断供、质量投诉或产能不足数据；目前不能判断供应链存在短缺或质量缺口。",
@@ -48,7 +58,9 @@
       "barriers": {
         "text": "待验证的门槛可能包括：尺寸/形位公差、表面与洁净度、材料兼容、耐压与泄漏率、批量一致性、客户审厂。具体标准需拿到客户图纸和技术协议。",
         "evidenceClass": "reasoned_inference",
-        "evidenceIds": ["ev.wayeal.helium_leak"]
+        "evidenceIds": [
+          "ev.wayeal.helium_leak"
+        ]
       },
       "resources": {
         "text": "若做精密加工需CNC等设备、检测与清洗能力、质量体系和技术人员；若做检测服务需相应仪器与资质。设备数量、资金投入与人才要求尚未估算。",
@@ -63,7 +75,10 @@
       "substitution": {
         "text": "技术路线风险：无密封泵、不同泵结构、不同快接方案或浸没式路线都可能改变特定零件的需求。已有资料只说明无密封泵是备选路线之一，不能预测其对零件市场的实际替代比例。",
         "evidenceClass": "reasoned_inference",
-        "evidenceIds": ["ev.brinkmann.pumps.sealless", "ev.vertiv.coolcenter.components"]
+        "evidenceIds": [
+          "ev.brinkmann.pumps.sealless",
+          "ev.vertiv.coolcenter.components"
+        ]
       },
       "smallBusinessFit": {
         "text": "假设小型企业可能从单一精密零件、工装治具或检漏配套切入，但客户导入周期、质量责任、资金和资质可能成为障碍。是否适合小企业目前无法判定。",
@@ -73,7 +88,10 @@
       "entryModes": {
         "text": "待验证的进入方式：为现有泵/CDU厂商做专业零件代工或精密加工配套、提供密封性检测服务，或从维修备件切入。自主品牌整机面对更长的验证周期和更强资本要求；不建议在证据不足时直接投入。",
         "evidenceClass": "reasoned_inference",
-        "evidenceIds": ["ev.brinkmann.pumps.sealless", "ev.wayeal.helium_leak"]
+        "evidenceIds": [
+          "ev.brinkmann.pumps.sealless",
+          "ev.wayeal.helium_leak"
+        ]
       }
     },
     "assumptions": [
@@ -103,8 +121,166 @@
       "验证供应缺口：查交期记录、质量投诉、海关/招投标或供应商交付数据，同时记录反方证据。",
       "在有任何资本投入前，完成小样试制、检测报告与单位经济性测算。"
     ],
-    "evidenceIds": ["ev.hpcwire.rack_power", "ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.brinkmann.pumps.sealless", "ev.wayeal.helium_leak"],
+    "evidenceIds": [
+      "ev.hpcwire.rack_power",
+      "ev.vertiv.coolchip.components",
+      "ev.vertiv.coolcenter.components",
+      "ev.brinkmann.pumps.sealless",
+      "ev.wayeal.helium_leak"
+    ],
     "counterEvidenceIds": [],
     "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "opp.liquid_cooling_brazing_leak_service.draft",
+    "title": "研究草案：液冷板换/冷板的真空钎焊与氦质谱检漏配套",
+    "status": "draft_hypothesis",
+    "isConclusion": false,
+    "evidenceGrade": "D",
+    "summary": "这是一份由阶段三B工艺链引出的研究草案，不是推荐项目。公开资料能支持真空钎焊、铜钎料、真空钎焊炉和氦质谱检漏在部分液冷板换/冷板制造或密封检测中存在的技术线索；但没有证据证明存在可外发的钎焊或检漏服务市场缺口，也没有客户询价、订单、利用率、价格、交期或质量事故数据。",
+    "targetNodeIds": [
+      "process.vacuum_brazing",
+      "inspection.helium_leak_testing"
+    ],
+    "categories": [
+      "中型专业制造",
+      "材料及工艺创新",
+      "检测、维修和技术服务"
+    ],
+    "customerHypothesis": "假设的潜在客户包括液冷板换/冷板/CDU制造商及系统集成商；没有证据说明这些厂商会把相关工序外协，也没有具体采购联系人、预算或订单。",
+    "questions": {
+      "use": {
+        "text": "公开厂商资料把真空钎焊用于钎焊板换、把氦质谱检漏用于冷板/歧管/接头/CDU组件等密封检测；因此可以研究“钎焊加工配套/检漏检测服务”这一方向。但具体服务范围、工件规格和验收标准未知。",
+        "evidenceClass": "company_disclosure",
+        "evidenceIds": [
+          "ev.vertiv.coolcenter.brazing",
+          "ev.lucas.brazing.coldplate",
+          "ev.wayeal.helium_leak",
+          "ev.kyky.leak_detectors"
+        ]
+      },
+      "customers": {
+        "text": "待访谈验证的客户类型：板式换热器/CDU/冷板制造商及液冷集成商。公开资料只是说明部分公司存在相关产品或工艺，不等于它们是外协客户；本平台没有获取其采购需求。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "whyBuy": {
+        "text": "待验证的采购理由可能包括减少重资产投入、提升峰值产能、获得特定材料/尺寸工艺经验、缩短交期或独立检测。没有任何客户访谈、报价或招标材料证明这些理由成立。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "existingSuppliers": {
+        "text": "公开资料能确认CONSARC等提供真空钎焊炉、中科科仪/皖仪科技等提供氦质谱检漏仪器或方案；也看到Vertiv公开描述其特定板换采用真空钎焊。但公开资料未说明这些厂商哪些工序自制、哪些外协，也没有独立第三方钎焊/检漏服务商的完整名单。",
+        "evidenceClass": "company_disclosure",
+        "evidenceIds": [
+          "ev.consarc.vab_furnace",
+          "ev.kyky.leak_detectors",
+          "ev.wayeal.helium_leak",
+          "ev.vertiv.coolcenter.brazing"
+        ]
+      },
+      "domesticInternational": {
+        "text": "已记录的设备/方案供应商中，中科科仪、皖仪科技为中国企业，CONSARC为海外企业；同时还出现Vertiv、Wieland、Lucas Milhaupt等海外公司。该名单来自当前检索到的公开材料，不是全球供应商普查，也不能据此判断中国没有其他厂商。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": [
+          "ev.consarc.vab_furnace",
+          "ev.kyky.leak_detectors",
+          "ev.wayeal.helium_leak",
+          "ev.wieland.coldplate.process"
+        ]
+      },
+      "demandEvidence": {
+        "text": "需求侧只有一条行业观察：AI机架功率密度上升推动液冷需求；技术侧有公司公开描述钎焊板换/冷板工艺与密封检测方案。这些支持“值得继续调查”，不是钎焊或检漏外包市场规模、增速或实际订单的证据。",
+        "evidenceClass": "industry_estimate",
+        "evidenceIds": [
+          "ev.hpcwire.rack_power"
+        ]
+      },
+      "supplyEvidence": {
+        "text": "未检索到可核实的产能不足、交期拉长、质量投诉、停线或外包比例数据；不能判断存在缺口或供不应求。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "barriers": {
+        "text": "公开技术资料表明真空钎焊需要关注氧化物控制、超高洁净度、真空钎焊炉和材料兼容性；铜微通道冷板有钎料填缝和检漏要求。因此可能存在工艺窗口、设备、洁净度、批次一致性和密封检测门槛，但具体到某产品仍待确认。",
+        "evidenceClass": "company_disclosure",
+        "evidenceIds": [
+          "ev.vertiv.tcs.material_weld",
+          "ev.vertiv.coolcenter.brazing",
+          "ev.lucas.brazing.coldplate"
+        ]
+      },
+      "resources": {
+        "text": "若自建钎焊产能可能涉及真空钎焊炉、工装、检测设备、工艺工程师和质量团队；若只做检漏服务可能资产较轻但需样件与客户规范。设备价格、产能、良率、人员数量与资金需求尚未取得报价，不能估算投资额。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "certifications": {
+        "text": "待客户确认：质量体系、材料/工艺规范、洁净度、检漏规程、设备校准、样件认可与供应商审核周期。公开资料尚未给出本方向统一的强制认证清单。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "substitution": {
+        "text": "技术路线可能替代部分钎焊需求：公开资料列摩擦搅拌焊、CNC等为冷板制造技术选项，可控气氛钎焊也与真空钎焊并存；客户也可能坚持自制、投资新炉或转向不同散热结构。替代程度和速度未知。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": [
+          "ev.wieland.coldplate.process",
+          "ev.lucas.brazing.coldplate",
+          "ev.vertiv.tcs.material_weld"
+        ]
+      },
+      "smallBusinessFit": {
+        "text": "假设小型企业更难直接承担整套钎焊炉产线，但可能从工装夹具、工艺维护、特定检漏服务或局部专业加工切入。该判断只是合理推断：尚无成本、客户名录或样件验证证明小企业能够获得订单。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": [
+          "ev.consarc.vab_furnace",
+          "ev.kyky.leak_detectors"
+        ]
+      },
+      "entryModes": {
+        "text": "待验证进入方式：合同钎焊加工、独立氦检服务、工装/检漏工位集成、售后校准维护或聚焦某种材料和尺寸的专业配套。每一种都需要客户规范、样品试验、报价与产能利用率验证；证据不足时不应先买炉或租厂。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      }
+    },
+    "assumptions": [
+      {
+        "id": "b1",
+        "text": "部分板换、CDU或冷板制造商会把钎焊或氦检工序外包给第三方，而不是全部自制。",
+        "validationMethod": "访谈3–5家目标厂商的工艺/采购负责人，核对自制/外协比例、炉型产能和检测工位节拍。",
+        "status": "unverified"
+      },
+      {
+        "id": "b2",
+        "text": "第三方能在良率、交期、洁净度、检测能力或综合成本上形成优于客户自制/现有供应商的差异。",
+        "validationMethod": "取得报价、现有良率/交期/质量数据，并在同一图纸和验收规范下试做样品与检漏报告。",
+        "status": "unverified"
+      },
+      {
+        "id": "b3",
+        "text": "目标客户愿意为新供应商完成工艺验证和小批量导入，订单规模、利用率与回款足以覆盖设备投资。",
+        "validationMethod": "做设备报价与产能模型，访谈至少2家意向客户并索取试制/采购条件；无订单不投重资产。",
+        "status": "unverified"
+      }
+    ],
+    "nextValidation": [
+      "先做客户地图：列出可公开识别的板换/冷板/CDU厂商，通过公开资料/访谈确认哪些自建钎焊炉、哪些可能外协，不能用猜测填空白。",
+      "找2–3家工艺或采购负责人访谈，要求提供脱敏图纸、材料牌号、真空度/温度曲线要求和氦检漏率/节拍标准。",
+      "取得真空钎焊炉、检漏仪/工位的正式报价与能耗、维护、耗材、人员配置数据，测算盈亏平衡。",
+      "用客户样件或行业测试件完成工艺试验：金相/强度/压降/气密性/氦检漏报告，验证一致性与返工率。",
+      "调查竞争供给：现有第三方服务商、客户自制、替代工艺与价格/交期记录，并记录反方证据；在证据不足前不进行资本投入。"
+    ],
+    "evidenceIds": [
+      "ev.hpcwire.rack_power",
+      "ev.vertiv.tcs.material_weld",
+      "ev.vertiv.coolcenter.brazing",
+      "ev.lucas.brazing.coldplate",
+      "ev.wieland.coldplate.process",
+      "ev.consarc.vab_furnace",
+      "ev.kyky.leak_detectors",
+      "ev.wayeal.helium_leak"
+    ],
+    "counterEvidenceIds": [],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
   }
 ]

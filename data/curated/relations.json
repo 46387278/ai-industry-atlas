@@ -1,1 +1,167 @@
-[]
+[
+  {
+    "id": "rel.cold_plate.copper",
+    "from": "component.cold_plate",
+    "to": "material.copper",
+    "type": "requires_material",
+    "description": "铜质微通道冷板以铜作为导热/结构材料；具体牌号、状态与表面处理依设计而定。",
+    "context": "铜质微通道冷板示例，不代表所有冷板路线",
+    "evidenceIds": ["ev.lucas.brazing.coldplate", "ev.wieland.coldplate.process"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.cold_plate.vacuum_brazing",
+    "from": "component.cold_plate",
+    "to": "process.vacuum_brazing",
+    "type": "made_by_process",
+    "description": "公开技术文章称铜质微通道冷板的密集流道可采用真空钎焊完成，铜-铜接头依靠毛细作用形成连接。",
+    "context": "工艺选项之一",
+    "evidenceIds": ["ev.lucas.brazing.coldplate"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.cold_plate.controlled_atmosphere",
+    "from": "component.cold_plate",
+    "to": "process.controlled_atmosphere_brazing",
+    "type": "made_by_process",
+    "description": "公开技术文章将可控气氛钎焊与真空钎焊并列为铜微通道冷板可能采用的钎焊路线。",
+    "context": "工艺选项之一，与真空钎焊并非同时必须",
+    "evidenceIds": ["ev.lucas.brazing.coldplate"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.cold_plate.friction_stir_weld",
+    "from": "component.cold_plate",
+    "to": "process.friction_stir_welding",
+    "type": "made_by_process",
+    "description": "Wieland产品页称其部分冷板采用摩擦搅拌焊接结构；这是厂商/设计选项，不代表所有冷板。",
+    "context": "厂商特定产品结构",
+    "evidenceIds": ["ev.wieland.coldplate.process"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.cold_plate.cnc",
+    "from": "component.cold_plate",
+    "to": "process.cnc_machining",
+    "type": "made_by_process",
+    "description": "Wieland产品页把CNC加工列入冷板制造技术组合；具体工序顺序、精度与设备型号未公开。",
+    "context": "制造技术选项之一",
+    "evidenceIds": ["ev.wieland.coldplate.process"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.plate_hx.stainless",
+    "from": "component.cdu_plate_heat_exchanger",
+    "to": "material.stainless_steel_plate",
+    "type": "requires_material",
+    "description": "Vertiv资料显示其钎焊式板换标准材料为不锈钢；其单相液冷部署指南列304L、316L或更高等级为优先。",
+    "context": "厂商特定钎焊板换示例",
+    "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.vertiv.tcs.material_weld"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.plate_hx.copper_filler",
+    "from": "component.cdu_plate_heat_exchanger",
+    "to": "material.pure_copper_brazing_filler",
+    "type": "requires_material",
+    "description": "Vertiv CoolCenter资料描述其板式换热器采用纯铜焊料，在真空钎焊炉中制成。",
+    "context": "厂商特定钎焊板换示例",
+    "evidenceIds": ["ev.vertiv.coolcenter.brazing"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.plate_hx.vacuum_brazing",
+    "from": "component.cdu_plate_heat_exchanger",
+    "to": "process.vacuum_brazing",
+    "type": "made_by_process",
+    "description": "Vertiv CoolCenter资料明确其钎焊式板换在真空钎焊炉中制成；部署指南也列真空钎焊为可接受焊法（需满足洁净度等要求）。",
+    "context": "该厂商特定产品资料",
+    "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.vertiv.tcs.material_weld"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.vacuum_brazing.copper_filler",
+    "from": "process.vacuum_brazing",
+    "to": "material.pure_copper_brazing_filler",
+    "type": "requires_material",
+    "description": "铜基钎料可用于铜微通道冷板的真空/可控气氛钎焊连接；公开资料亦列纯铜焊料用于特定真空钎焊板换。具体成分随母材与工艺确认。",
+    "context": "工艺—材料关系示例，不限定所有钎料牌号",
+    "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.lucas.brazing.coldplate"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.vacuum_brazing.furnace",
+    "from": "process.vacuum_brazing",
+    "to": "equipment.vacuum_brazing_furnace",
+    "type": "process_uses_equipment",
+    "description": "Vertiv资料称其钎焊式板换在真空钎焊炉中制成；CONSARC也公开提供用于换热器、流体冷却器等的高真空钎焊炉。",
+    "context": "设备类别关系，不代表所有炉型都适配所有材料/工件",
+    "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.consarc.vab_furnace"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.helium_test.equipment",
+    "from": "inspection.helium_leak_testing",
+    "to": "equipment.helium_leak_detector",
+    "type": "process_uses_equipment",
+    "description": "氦质谱检漏工序/方案使用氦质谱检漏仪或自动化检漏设备；公开厂商资料给出其在液冷模组、冷板等真空检漏中的应用。",
+    "context": "检测方法—设备关系；具体灵敏度/节拍待核验",
+    "evidenceIds": ["ev.kyky.leak_detectors", "ev.wayeal.helium_leak"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.helium_inspect.cold_plate",
+    "from": "inspection.helium_leak_testing",
+    "to": "component.cold_plate",
+    "type": "inspection_for",
+    "description": "皖仪科技新闻把冷板列为液冷密封检测对象；Lucas Milhaupt技术文章也提到铜微通道冷板配合氦质谱检漏与气密性测试。",
+    "context": "检测对象示例",
+    "evidenceIds": ["ev.wayeal.helium_leak", "ev.lucas.brazing.coldplate", "ev.kyky.leak_detectors"],
+    "confidence": "medium",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.helium_inspect.manifold",
+    "from": "inspection.helium_leak_testing",
+    "to": "component.manifold",
+    "type": "inspection_for",
+    "description": "皖仪科技新闻列明氦质谱检漏方案覆盖歧管等液冷部件。",
+    "context": "检测对象示例",
+    "evidenceIds": ["ev.wayeal.helium_leak"],
+    "confidence": "low",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.helium_inspect.uqd",
+    "from": "inspection.helium_leak_testing",
+    "to": "component.uqd_quick_disconnect",
+    "type": "inspection_for",
+    "description": "皖仪科技新闻列明氦质谱检漏方案覆盖快速接头等液冷部件。",
+    "context": "检测对象示例",
+    "evidenceIds": ["ev.wayeal.helium_leak"],
+    "confidence": "low",
+    "status": "source_linked"
+  },
+  {
+    "id": "rel.helium_inspect.cdu",
+    "from": "inspection.helium_leak_testing",
+    "to": "module.cdu",
+    "type": "inspection_for",
+    "description": "皖仪科技新闻称其检测方案覆盖CDU组件；中科科仪称其检漏仪可用于服务器液冷模组等真空检漏。",
+    "context": "检测对象示例，不特指某型号或全部CDU",
+    "evidenceIds": ["ev.wayeal.helium_leak", "ev.kyky.leak_detectors"],
+    "confidence": "low",
+    "status": "source_linked"
+  }
+]

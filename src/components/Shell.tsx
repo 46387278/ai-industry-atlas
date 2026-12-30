@@ -43,7 +43,7 @@ function SearchPalette({ open, onClose }: { open: boolean; onClose: () => void }
               {[
                 ['冷板', '部件 / 系统样板'],
                 ['ASML', '旧版企业线索'],
-                ['CDU', '阶段三A样板链'],
+                ['CDU', '阶段三B样板链'],
                 ['皖仪', '检测企业披露'],
                 ['证据', '研究方法'],
               ].map(([q, hint]) => <button key={q} onClick={() => setQuery(q)}><b>{q}</b><span>{hint}</span></button>)}
@@ -130,7 +130,7 @@ export function Shell() {
       <main className="main-area"><Outlet /></main>
       <footer className="site-footer">
         <div className="footer-inner">
-          <div className="footer-brand"><span className="brand-glyph small"><i /><i /><i /></span><b>层流</b><span>AI产业认知与硬件创业研究工作台 · 阶段三A</span></div>
+          <div className="footer-brand"><span className="brand-glyph small"><i /><i /><i /></span><b>层流</b><span>AI产业认知与硬件创业研究工作台 · 阶段三B · 可追溯样板链</span></div>
           <div className="footer-links"><Link to="/methodology">数据与证据方法</Link><Link to="/map">产业地图</Link><Link to="/workspace">我的研究清单</Link><span>本地优先 · 无账号 · 无后端</span></div>
         </div>
       </footer>

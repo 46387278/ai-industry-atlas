@@ -4,8 +4,8 @@ import { resolveEntity, searchAll, searchIndex } from './search'
 describe('global search', () => {
   it('indexes legacy nodes, curated nodes, companies, opportunities and routes', () => {
     expect(searchIndex.filter(i => i.status === 'legacy')).toHaveLength(593)
-    expect(searchIndex.filter(i => i.type === 'company')).toHaveLength(7)
-    expect(searchIndex.filter(i => i.type === 'opportunity')).toHaveLength(1)
+    expect(searchIndex.filter(i => i.type === 'company')).toHaveLength(9)
+    expect(searchIndex.filter(i => i.type === 'opportunity')).toHaveLength(2)
     expect(searchIndex.filter(i => i.type === 'route')).toHaveLength(2)
   })
 
@@ -24,6 +24,14 @@ describe('global search', () => {
   it('finds curated CDU and cold plate nodes', () => {
     expect(searchAll('CDU').some(x => x.id === 'module.cdu' && x.status === 'curated')).toBe(true)
     expect(searchAll('冷板').some(x => x.id === 'component.cold_plate' && x.status === 'curated')).toBe(true)
+  })
+
+  it('finds the Stage 3B material/process/equipment/inspection nodes and new suppliers', () => {
+    expect(searchAll('真空钎焊').some(x => x.id === 'process.vacuum_brazing')).toBe(true)
+    expect(searchAll('氦质谱').some(x => x.id === 'inspection.helium_leak_testing')).toBe(true)
+    expect(searchAll('中科科仪').some(x => x.type === 'company' && x.id === 'co.kyky')).toBe(true)
+    expect(searchAll('CONSARC').some(x => x.type === 'company' && x.id === 'co.consarc')).toBe(true)
+    expect(searchAll('钎焊与氦质谱检漏').some(x => x.type === 'opportunity' && x.id === 'opp.liquid_cooling_brazing_leak_service.draft')).toBe(true)
   })
 
   it('resolves ids into node/company/route targets for the comparison basket', () => {

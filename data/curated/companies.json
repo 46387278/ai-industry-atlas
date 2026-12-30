@@ -75,5 +75,27 @@
     "reviewStatus": "stage3a_seed",
     "evidenceIds": ["ev.lucas.brazing.coldplate"],
     "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.consarc",
+    "name": "CONSARC Corporation",
+    "shortName": "CONSARC",
+    "region": "美国",
+    "website": "https://consarc.com/",
+    "role": "真空钎焊炉、真空脱油炉等特种熔炼/热处理设备供应商",
+    "reviewStatus": "source_linked",
+    "evidenceIds": ["ev.consarc.vab_furnace"],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
+  },
+  {
+    "id": "co.kyky",
+    "name": "北京中科科仪股份有限公司",
+    "shortName": "中科科仪 KYKY",
+    "region": "中国",
+    "website": "https://kyky.com.cn/",
+    "role": "氦质谱检漏仪、真空检漏设备与真空技术供应商",
+    "reviewStatus": "source_linked",
+    "evidenceIds": ["ev.kyky.leak_detectors"],
+    "updatedAt": "2026-12-30T22:00:00+08:00"
   }
 ]

@@ -1,229 +1,180 @@
-# 阶段三A 数据模型与示例
+# 阶段三A/B 数据模型与示例
 
 ## 1. 设计原则
 
-1. **知识数据与界面分离**：React组件不保存产业事实，只加载、校验、查询和展示`data/`中的JSON。
-2. **多对多不是树**：`bomEdges`和`relations`独立于旧版层级树；同一节点可被多个父产品引用。
-3. **事实与判断分级**：所有引用证据的数据条目带证据ID；证据进一步指向来源与定位。
-4. **旧数据不升级**：归档v1迁入的594个节点只是未核验分类标签；旧企业/旧技术摘要单独保存为`legacy_unverified`线索，`evidenceIds=[]`。
-5. **阶段三A保持小而可验证**：只新增8个液冷样板节点、7条BOM边，不制作完整BOM。
-6. **无后端、无账号**：收藏、标记、研究清单、对比与学习进度仅在本机`localStorage`，可导出导入JSON。
+1. **知识与界面分离**：React组件不保存产业事实，只加载、校验、查询、展示`data/`中的JSON。
+2. **多对多不是树**：旧版594节点是标签树；新样板用`bomEdges`表示BOM组成语境，用`relations`表示材料、工艺、设备、检测等多向关系。
+3. **证据分级**：引用证据的数据条目带证据ID；证据指向来源、定位、日期与可信度。
+4. **旧数据不升级**：旧节点仍是`legacy_unverified`；旧企业/旧技术摘要为编辑线索，`evidenceIds=[]`。
+5. **阶段三B仍是样板链**：18节点、15条语义关系，仅覆盖板换/冷板部分公开材料、工艺、设备、检测线索，不是完整行业BOM，也不代表每一家厂商/每一种产品。
+6. **本机优先**：收藏、标记、研究清单、对比、学习进度只在浏览器`localStorage`，可导入导出JSON；无后端/账号/遥测。
 
-## 2. 数据目录与当前数量
+## 2. 数据集合与数量（阶段三B）
 
 | 文件 | 集合 | 数量 | 说明 |
 |---|---|---:|---|
-| `data/schema/knowledge.schema.json` | JSON Schema | 1 | Draft 2020-12；校验13个集合的结构与枚举 |
-| `data/curated/nodes.json` | 新样板节点 | 8 | 系统1、模块1、零部件6 |
-| `data/curated/relations.json` | 通用关系 | 0 | 结构已定义；阶段三A的BOM关系放独立bomEdges，后续材料/工艺/设备/检测非BOM关系将使用此集合 |
-| `data/curated/bomEdges.json` | BOM语境边 | 7 | 系统→CDU/冷板/Manifold/UQD；CDU→泵/板换/过滤器 |
-| `data/curated/companies.json` | 企业 | 7 | 仅公开披露的供应/产品角色样本，不是排名 |
-| `data/curated/offerings.json` | 企业—节点供应线索 | 6 | 每条挂证据 |
-| `data/curated/techRoutes.json` | 技术路线 | 2 | 冷板式直接液冷、浸没式液冷；仅方向性对照 |
-| `data/curated/marketSignals.json` | 市场/需求信号 | 1 | 仅一条媒体转述行业观察，标`industry_estimate` |
-| `data/curated/evidence.json` | 证据 | 12 | 含类型、陈述、主题节点、来源、定位、日期、可信度、限定备注 |
-| `data/curated/sources.json` | 来源 | 11 | 官方标准、企业技术文档/文章、行业组织、媒体 |
-| `data/curated/opportunities.json` | 创业机会研究草案 | 1 | D级、非结论、13问、3假设、5验证行动 |
-| `data/curated/learningPaths.json` | 认知路线 | 2条 / 15站 | 主修路线10站 + 液冷拆解路线5站 |
-| `data/legacy/legacyNodes.json` | 旧版节点 | 594 | 所有节点`legacy_unverified`、`label_only` |
+| `data/schema/knowledge.schema.json` | JSON Schema | 1 | Draft 2020-12；校验13个集合的结构、必填字段与枚举 |
+| `data/curated/nodes.json` | 新样板节点 | 18 | 系统1、模块1、零部件6、材料3、工艺4、设备2、检测1 |
+| `data/curated/bomEdges.json` | BOM组成语境边 | 7 | 系统→CDU/冷板/Manifold/UQD；CDU→泵/板换/过滤器 |
+| `data/curated/relations.json` | 通用有向语义关系 | 15 | 需要材料、制造工艺、使用设备、检测对象等 |
+| `data/curated/companies.json` | 企业 | 9 | 公开披露的供应/产品角色样本；不是市场排名 |
+| `data/curated/offerings.json` | 企业—节点供应线索 | 8 | 每条挂证据 |
+| `data/curated/techRoutes.json` | 技术路线 | 2 | 冷板式直接液冷、浸没式液冷；方向性对照 |
+| `data/curated/marketSignals.json` | 需求信号 | 1 | 仅一条媒体转述的行业观察，标`industry_estimate` |
+| `data/curated/evidence.json` | 证据 | 15 | 类型、陈述、主题节点、来源、定位、日期、可信度、限定备注 |
+| `data/curated/sources.json` | 来源 | 14 | 官方标准、企业技术文档/文章/产品页、行业组织、媒体 |
+| `data/curated/opportunities.json` | 创业机会草案 | 2 | 两份均为D级、非结论；各13问 |
+| `data/curated/learningPaths.json` | 认知路线 | 2条 / 20站 | 主修10站 + 液冷深拆10站 |
+| `data/legacy/legacyNodes.json` | 旧版节点 | 594 | 全部`legacy_unverified`、`label_only` |
 | `data/legacy/legacyCompanyLeads.json` | 旧企业线索 | 98 | TOP3 27、代表71；无证据，非事实排名 |
 | `data/legacy/legacyTechLeads.json` | 旧技术线索 | 98 | 无逐条来源，仅编辑线索 |
 | `data/legacy/migration-report.json` | 迁移统计 | 1 | 哈希、节点数、层级、唯一ID等自动生成 |
 
-## 3. 新数据集合字段
+阶段三B相对3A新增：3个材料、4个工艺、2个设备、1个检测节点（共10个）；15条`relations`关系边；2家公司（CONSARC、中科科仪）、2条供应线索；3个来源、3条证据；第二条认知路线从5站扩到10站；新增第二份D级机会草案。
+
+## 3. 实体字段
 
 ### `nodes` 产业/产品节点
 
 `id, name, kind, what, problem, whyAI, analogy?, keyTech?, aliases?, tags?, maturity?, reviewStatus, evidenceIds, updatedAt`
 
-- `kind`：`industry / application / scenario / product / system / subsystem / module / component / material / process / equipment / inspection`
-- `what`：是什么；`problem`：解决什么问题；`whyAI`：为什么AI产业需要；`analogy`：生活类比。
-- 阶段三A中8个节点都有以上解释字段、来源或来源线索，均标`stage3a_seed`。
+- `kind`：`industry / application / scenario / product / system / subsystem / module / component / material / process / equipment / inspection`。
+- `reviewStatus`：原3A节点`stage3a_seed`；3B新增节点`source_linked`；绝不用于旧594节点（它们单独在`legacyNodes.json`，为`legacy_unverified`）。
+- 所有18个节点都有四段入门解释（是什么/问题/为什么AI/类比）、关键技术及至少一条证据引用。
 
-**示例：CDU**
+**工艺节点示例：真空钎焊**
 
 ```json
 {
-  "id": "module.cdu",
-  "name": "冷量分配单元（CDU）",
-  "kind": "module",
-  "what": "把设施侧（一次侧）与机柜侧（二次侧）冷却液回路隔离，并完成换热、循环、过滤和监测的设备模块。",
-  "problem": "机柜需要稳定的冷却液温度、流量和压力，同时不能让设施水直接进入服务器回路。",
-  "whyAI": "高密度AI机柜对持续散热和可靠性要求高，CDU是液冷系统从机柜侧接到设施侧的关键环节。",
-  "analogy": "像是液冷回路的“换热站＋循环心脏”，一边连接室外冷源，一边服务机柜。",
-  "aliases": ["CDU", "Coolant Distribution Unit", "冷却液分配单元"],
-  "reviewStatus": "stage3a_seed",
-  "evidenceIds": ["ev.gb48204.scope", "ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.danfoss.portfolio"]
+  "id": "process.vacuum_brazing",
+  "name": "真空钎焊",
+  "kind": "process",
+  "what": "把装配好的金属件和钎料放入抽真空的炉内加热，让钎料熔化润湿连接面，在较少氧化的环境中形成冶金结合。",
+  "problem": "薄壁、多流道和许多接点需要同时连接，还要控制氧化、夹杂、变形和微泄漏。",
+  "whyAI": "公开厂商资料显示真空钎焊可用于钎焊板式换热器和铜微通道冷板，这关系到液冷部件制造的一致性与密封性。",
+  "reviewStatus": "source_linked",
+  "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.vertiv.tcs.material_weld", "ev.lucas.brazing.coldplate"]
 }
 ```
 
-### `bomEdges` BOM语境边
+### `bomEdges` BOM组成语境边
 
 `id, parentId, childId, context, function, criticality, quantity, substitutability, evidenceIds, reviewStatus`
 
-- 语境/数量/可替代性在边上记录，因为同一种零件在不同产品中角色不同。
-- `criticality`：`core / important / general / unknown`。阶段三A对“可替代性”统一保留`unknown`，不以印象代替研究。
-- `quantity`允许文字语境而非伪造精确用量。
+例如`bom.cdu.pump`表示“在CDU二次侧回路中，泵提供循环流量/扬程，关键性core，证据3条”；`quantity`只写配置语境，不伪造精准单机用量。
 
-**示例：CDU循环泵在CDU中的BOM边**
-
-```json
-{
-  "id": "bom.cdu.pump",
-  "parentId": "module.cdu",
-  "childId": "component.cdu_pump",
-  "context": "CDU二次侧冷却液回路",
-  "function": "提供冷却液循环所需流量与扬程。",
-  "criticality": "core",
-  "quantity": "因产品配置可能为单泵或双泵；具体以设计为准",
-  "substitutability": "unknown",
-  "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.brinkmann.pumps.sealless"],
-  "reviewStatus": "stage3a_seed"
-}
-```
-
-### `relations` 通用多对有向关系（已定义结构）
+### `relations` 通用多对有向关系
 
 `id, from, to, type, description, context?, evidenceIds, confidence, status`
 
 支持类型：`classified_as, bom_uses, used_in, requires_material, made_by_process, process_uses_equipment, inspection_for, supplies, sold_to, substitutes, competes_with, depends_on, learn_next`。
 
-阶段三A该集合为空；BOM关系暂存于`bomEdges`。阶段三B可在不改变UI节点模型的情况下加入“requires_material / made_by_process / process_uses_equipment / inspection_for”等边。
+阶段三B实际使用的关系：
+
+| 起点 → 终点 | 类型 | 含义示例 | 关键限定 |
+|---|---|---|---|
+| 冷板 → 铜 | `requires_material` | 铜质微通道冷板基材/结构 | 铜牌号依设计 |
+| 冷板 → 真空钎焊/可控气氛钎焊/搅拌摩擦焊/CNC | `made_by_process` | 不同制造路线选项 | 厂商/设计选项，不代表所有冷板 |
+| 板换 → 不锈钢板片、纯铜钎料 | `requires_material` | Vertiv特定钎焊板换示例 | 厂商特定，不概括全部板换 |
+| 板换 → 真空钎焊 | `made_by_process` | 其板换在真空炉中制成 | 公司资料 |
+| 真空钎焊 → 纯铜钎料 | `requires_material` | 钎焊连接用填充金属 | 具体牌号随工艺确认 |
+| 真空钎焊 → 真空钎焊炉 | `process_uses_equipment` | 工艺需要炉体设备 | 非所有炉型适配全部材料/工件 |
+| 氦质谱检漏 → 氦质谱检漏仪/检漏设备 | `process_uses_equipment` | 检测方法使用仪器/设备 | 灵敏度/节拍需核验 |
+| 氦质谱检漏 → 冷板/Manifold/UQD/CDU | `inspection_for` | 检测对象 | 来自检测方案厂商披露；部分confidence=low |
+
+**关系示例**
+
+```json
+{
+  "id": "rel.plate_hx.vacuum_brazing",
+  "from": "component.cdu_plate_heat_exchanger",
+  "to": "process.vacuum_brazing",
+  "type": "made_by_process",
+  "description": "Vertiv CoolCenter资料明确其钎焊式板换在真空钎焊炉中制成；部署指南也列真空钎焊为可接受焊法（需满足洁净度等要求）。",
+  "context": "该厂商特定产品资料",
+  "evidenceIds": ["ev.vertiv.coolcenter.brazing", "ev.vertiv.tcs.material_weld"],
+  "confidence": "medium",
+  "status": "source_linked"
+}
+```
+
+界面会把`from===当前节点`显示为出向`→`，`to===当前节点`显示入向`←`；关系在节点详情和BOM工作台均可点击跳转。同一节点可做多条入/出边，不是单树父子。
 
 ### `companies` 与 `offerings`
 
-- 公司字段：`id, name, shortName?, region?, website?, role, reviewStatus, evidenceIds, updatedAt`。
-- 供应关系：`id, companyId, nodeId, role, scope, productLine, evidenceIds, status`。
-- `role`：`manufacturer / supplier / component_supplier / technology_provider / inspection_service`。
-- 仅记录公开披露关系；没有检索到企业不代表不存在，**不生成市场份额排名**。
+- 公司：`id, name, shortName?, region?, website?, role, reviewStatus, evidenceIds, updatedAt`。9家公司。
+- 供应线索：`id, companyId, nodeId, role, scope, productLine, evidenceIds, status`。`role`：`manufacturer / supplier / component_supplier / technology_provider / inspection_service`；`scope`：`global / China / unknown`。
+- 3B新增：CONSARC（真空钎焊炉）、中科科仪KYKY（氦质谱检漏仪/检漏设备）。它们与已有Vertiv、Danfoss、Stäubli、Wieland、Brinkmann、皖仪科技、Lucas Milhaupt并列；这是公开样本，不是榜单。
 
 ### `evidence` 与 `sources`
 
-证据字段：`id, evidenceClass, statement, subjectIds, sourceId, locator, asOf, retrievedAt, confidence, notes?`。
+证据：`id, evidenceClass, statement, subjectIds, sourceId, locator, asOf, retrievedAt, confidence, notes?`。  
+来源：`id, title, publisher, sourceType, url, publishedAt, accessedAt, notes?`。
 
-五种证据类型：
+| 证据类型 | 含义 |
+|---|---|
+| `fact_primary` | 标准/官方原始文件范围等一手事实 |
+| `company_disclosure` | 公司年报、手册、官网、新闻稿等自行披露；不是独立审计或排名 |
+| `industry_estimate` | 研究机构/协会/媒体的估计或行业观察 |
+| `reasoned_inference` | 基于已列证据的推断 |
+| `unverified_hypothesis` | 待验证假设，无直接证据 |
 
-| 代码 | 页面名称 | 证据强度/边界 |
-|---|---|---|
-| `fact_primary` | 一手事实 | 标准/官方原始文件等；当前用于GB/T 48204范围、OCP项目页范围 |
-| `company_disclosure` | 企业披露 | 公司年报/手册/官网/新闻稿；未经独立核验，不等于排名 |
-| `industry_estimate` | 机构/行业估计 | 研究机构/协会/媒体估计；须带日期口径；当前仅HPCwire转述行业观察 |
-| `reasoned_inference` | 合理推断 | 基于已列证据的推导；在机会草案中使用 |
-| `unverified_hypothesis` | 待验证假设 | 无直接证据，只用于下一步验证 |
+**3B新增证据与限定**
 
-**示例：D级机会里的一条支撑背景**
+- `ev.vertiv.tcs.material_weld`：Vertiv单相技术冷却系统部署指南（SL-800562）第5.3/5.4节摘要：真空钎焊为可接受焊法（需无氧化物、超高洁净度）；不锈钢304L/316L或更高为优先。`confidence=medium`，`notes`明确“依据公开搜索索引摘要，PDF全文尚未人工逐字核对”。
+- `ev.consarc.vab_furnace`：CONSARC真空铝钎焊炉产品手册，用于高真空无助焊剂钎焊，如换热器/流体冷却器。公司宣传资料；`notes`明确不能概括所有炉型，也不自动证明适配铜/不锈钢。
+- `ev.kyky.leak_detectors`：中科科仪公司新闻，E-13系列氦质谱检漏仪/定制设备可用于服务器液冷模组、冷板、浸没式、连接器及热管真空检漏。企业披露；具体型号性能待核实。
 
-```json
-{
-  "id": "ev.hpcwire.rack_power",
-  "evidenceClass": "industry_estimate",
-  "statement": "HPCwire 报道引用行业人士观察：典型机架功率原本约2–5kW……AI场景出现约100kW机架并不罕见，功率密度提升推动液冷需求。",
-  "subjectIds": ["system.ai_dc_liquid_cooling", "module.cdu"],
-  "sourceId": "src.hpcwire.cooling",
-  "locator": "文章正文，机架功率与散热段落",
-  "asOf": "2026-03-30",
-  "confidence": "medium",
-  "notes": "媒体转述行业观察，不是本平台独立验证的市场测量；仅作需求驱动背景。"
-}
-```
-
-来源字段：`id, title, publisher, sourceType, url, publishedAt, accessedAt, notes?`。  
-`sourceType`：`official_standard / company_technical_document / company_article / company_product_page / industry_body / media_article / other`。
+所有`subjectIds`与节点`evidenceIds`由校验器检查双向一致。
 
 ### `opportunities` 创业机会研究
 
-字段：`id, title, status, isConclusion, evidenceGrade, summary, targetNodeIds, categories, customerHypothesis, questions, assumptions, nextValidation, evidenceIds, counterEvidenceIds, updatedAt`。
+`id, title, status, isConclusion, evidenceGrade, summary, targetNodeIds, categories, customerHypothesis, questions[13], assumptions[], nextValidation[], evidenceIds[], counterEvidenceIds[], updatedAt`
 
-- 证据等级：A/B/C/D（见机会页与`ACCEPTANCE_STAGE3A`）。
-- `questions`强制包含13键：
-  `use, customers, whyBuy, existingSuppliers, domesticInternational, demandEvidence, supplyEvidence, barriers, resources, certifications, substitution, smallBusinessFit, entryModes`。
-- 每个回答有`text + evidenceClass + evidenceIds`，可直接看出是披露、推断还是假设。
-- `assumptions[]`有`text / validationMethod / status`；`nextValidation[]`是可执行下一步。
-- 阶段三A唯一草案：`isConclusion=false`、`evidenceGrade=D`、8/13个回答为待验证假设，`supplyEvidence.evidenceIds=[]`。
+两份草案均`status=draft_hypothesis`、`isConclusion=false`、`evidenceGrade=D`。13问固定键：`use, customers, whyBuy, existingSuppliers, domesticInternational, demandEvidence, supplyEvidence, barriers, resources, certifications, substitution, smallBusinessFit, entryModes`。每个答案带`evidenceClass/evidenceIds`。
 
-**示例：供给证据的回答不是编造缺口**
+| 草案 | 目标节点 | 结论边界 |
+|---|---|---|
+| `opp.cdu_pump_components.draft` | CDU循环泵 | 无零件外购、短缺、客户订单证据；8/13回答为待验证假设 |
+| `opp.liquid_cooling_brazing_leak_service.draft` | 真空钎焊、氦质谱检漏 | 有工艺/材料/设备/检测存在线索，但无外包意愿、竞争、成本、订单证据；6/13回答为待验证假设 |
 
-```json
-{
-  "supplyEvidence": {
-    "text": "未检索到可核实的交期拉长、断供、质量投诉或产能不足数据；目前不能判断供应链存在短缺或质量缺口。",
-    "evidenceClass": "unverified_hypothesis",
-    "evidenceIds": []
-  }
-}
-```
-
-### `marketSignals`
-
-`id, nodeId, title, signalType, valueText, period, geography, evidenceIds, reviewStatus`。  
-仅一条：AI机架功率密度上升推动液冷需求，来源为媒体转述行业观察；没有市场规模数字。
-
-### `techRoutes`
-
-`id, name, description, nodeIds, evidenceIds, status`。  
-两条方向性对照：冷板式直接液冷、浸没式液冷。不是完整路线评审，更不是每一家厂商的实际配置。
+D级草案只能驱动客户访谈、样件、报价、产能利用率等验证，不能作为投资建议；股票投资价值不等于实体创业机会。
 
 ### `learningPaths`
 
-`id, title, eyebrow, description, estimatedMinutes, accent, steps[], updatedAt`。  
-每步：`order, nodeId, headline, what, problem, whyAI, analogy, nextQuestion`。
+每步`order,nodeId,headline,what,problem,whyAI,analogy,nextQuestion`。
 
-- 主修路线：`path.prompt_to_power`，10站，从AI Agent→基础模型→GPU→HBM→AI服务器→液冷系统→先进封装→晶圆制造→光刻设备→半导体材料。
-- 拆解路线：`path.cooling_parts`，5站，从液冷系统→CDU→泵→板换→UQD，只到关键部件入口。
-- 讲解文字为编辑入门整理；关联旧节点的证据状态仍为未核验。
+- `path.prompt_to_power`：10站，AI Agent→通用大模型→GPU→HBM→AI服务器→液冷系统→先进封装→晶圆制造→光刻→半导体材料。
+- `path.cooling_parts`：10站，液冷系统→CDU→循环泵→板换→UQD→不锈钢板片→纯铜钎料→真空钎焊→真空钎焊炉→氦质谱检漏。
+
+讲解是编辑整理的入门内容；旧节点解释不等于证实其产业事实。
 
 ## 4. 旧版迁移与稳定ID
 
-### 迁移统计（自动生成）
-
 | 指标 | 结果 |
 |---|---:|
-| 旧节点 | 594（与v1完全一致） |
+| 旧节点 | 594（完全保留） |
 | 唯一稳定ID | 594 |
 | 一级环节 | 5 |
-| 内部节点 / 末级节点 | 145 / 449 |
+| 内部/末级节点 | 145 / 449 |
 | 最大深度 | 5 |
-| 各层节点 | L0:1 · L1:5 · L2:24 · L3:74 · L4:293 · L5:197 |
-| 旧企业线索节点 | 98（TOP3 27、代表企业71） |
+| 各层 | L0:1 · L1:5 · L2:24 · L3:74 · L4:293 · L5:197 |
+| 旧企业线索 | 98（TOP3 27、代表71） |
 | 旧技术线索 | 98 |
-| 显示名重复节点 | 6（显示名允许重复，稳定ID不重复） |
+| 原版SHA256 | `c109b510e1c5ea29e4da9f210f2a26d943135e956cf78821b95b0b3c2466ec8d` |
 
-原版归档SHA256：`c109b510e1c5ea29e4da9f210f2a26d943135e956cf78821b95b0b3c2466ec8d`。
-
-### ID策略
-
-- 根节点：`legacy.root`
-- 一级：`legacy.hardware / legacy.system / legacy.software / legacy.model / legacy.application`
-- 其他：`legacy.<SHA-1(full path).slice(0,10)>`；对固定路径与名称与节点顺序无关，不依赖运行时`n*`编号。
-- 原运行时`n0…n593`仅作为`legacyRuntimeId`保留作核对，不用于路由、收藏、研究关系。
-
-示例：
-
-- AI数据中心液冷系统新节点ID：`system.ai_dc_liquid_cooling`
-- CDU循环泵新节点ID：`component.cdu_pump`
-- 旧版GPU：`legacy.08440500d9`（`legacyRuntimeId: n151`）
-- 旧版半导体设备：`legacy.hardware.2e45137899`
-
-### 迁移状态的硬约束
-
-自动化测试强制：
-
-- 594个旧节点全部`evidenceStatus='legacy_unverified'`、`knowledgeLevel='label_only'`；
-- 旧企业线索98条、旧技术线索98条，`reviewStatus='legacy_unverified'`且`evidenceIds=[]`；
-- 旧节点的父子关系一一对应；
-- 旧企业/技术线索引用的节点ID全部存在；
-- 旧节点不因UI可读性变好而升级成事实。
+ID策略：根/一级用语义slug（`legacy.hardware`等）；其他取`SHA-1(full path).slice(0,10)`，例如`legacy.hardware.2e45137899`、旧GPU `legacy.08440500d9`。旧运行时`n0…n593`仅保存为`legacyRuntimeId`，不再用于路由/收藏/研究关系。旧节点全部`legacy_unverified+label_only`；旧线索`evidenceIds=[]`，界面明确“未核验”。
 
 ## 5. 校验与测试
 
-- `knowledge.schema.json` Ajv Draft 2020-12校验通过。
-- 唯一ID、悬空引用、证据主题挂接、BOM无自环、旧迁移完整性由`src/lib/validation.ts`检查。
-- `npm run validate:data`输出当前全绿，详见阶段三A验收报告。
-- Vitest 14项通过：schema、引用完整性、数据纪律、机会D级身份、旧迁移、搜索索引。
-- Playwright：桌面全流程、生产构建全流程、390px手机10路由无横向溢出，截图与JSON结果在`docs/qa/`。
+- `knowledge.schema.json` Ajv校验：通过。
+- 唯一ID、悬空引用、证据主题双向挂接、BOM无自环、旧迁移完整性：`src/lib/validation.ts`。
+- Vitest 16项通过（stage3B数据计数、关系证据语境、D级机会边界、旧迁移和搜索）。
+- Playwright：生产构建和开发版完整流程、移动端14个路由无横向溢出。
+- 所有来源链接检查与人工核验待办见`ACCEPTANCE_STAGE3B.md`。
 
 ## 6. 已知边界
 
-- 当前只是**阶段三A的最小样板与界面入口**，不是完整液冷BOM，不能据此直接制造、采购或投资。
-- `relations`尚未填料；`marketSignals`仅一条且为行业观察；企业角色只是公开披露样本，不是市场排名。
-- 来源多为企业官网/手册/新闻稿；部分链接在自动化请求时返回403或TLS限制，但此前通过搜索来源索引定位。后续阶段三B应逐条人工打开、摘录原文定位并做第二来源交叉核验。
+- 仍非完整液冷BOM：泵的轴/叶轮/机械密封/电机、阀门、密封件、传感器、管路材料等尚未深拆；本阶段只在公开资料较多的板换/冷板制造和检测方向建立了有限关系。
+- 工艺路线并非行业统一：真空钎焊、可控气氛钎焊、搅拌摩擦焊、CNC等是可选项；数据已在`context`/`description`中限定。
+- 企业披露不等于独立事实；搜索索引摘要尚未逐字核对原PDF；没有采购量、价格、良率、交期或客户访谈数据。

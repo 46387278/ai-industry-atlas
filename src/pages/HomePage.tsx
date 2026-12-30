@@ -62,8 +62,8 @@ export function HomePage() {
             <div className="mode-top"><span className="mode-index">02</span><span className="mode-icon"><Icon name="network" size={24} /></span></div>
             <div className="mode-kicker">PRIORITY 02 · TEARDOWN</div>
             <h3>产品拆解</h3>
-            <p>不止停在“液冷散热”。在BOM语境里查看系统由哪些模块与部件组成、各自干什么、证据在哪里，再继续往下追问。</p>
-            <div className="mode-foot"><span>液冷样板入口 · 到关键部件</span><span className="mode-go">open BOM <Icon name="arrow" size={15} /></span></div>
+            <p>不止停在“液冷散热”。从系统看到CDU、泵、板换，再沿材料、钎焊工艺、真空炉到氦质谱检漏；每条关系都知道自己凭什么成立。</p>
+            <div className="mode-foot"><span>液冷样板链 · 到材料/工艺/设备/检测</span><span className="mode-go">open BOM <Icon name="arrow" size={15} /></span></div>
           </Link>
           <Link to="/opportunities" className="mode-card mode-opportunity">
             <div className="mode-top"><span className="mode-index">03</span><span className="mode-icon"><Icon name="target" size={24} /></span></div>
@@ -103,8 +103,8 @@ export function HomePage() {
         <div className="transparency-head"><Icon name="shield" size={20} /><div><b>这一版先解决“可信”，再解决“全”</b><span>不是把未知数据填满，而是让每条信息知道自己的证据身份。</span></div></div>
         <div className="transparency-stats">
           <div><b>{legacyNodes.length}</b><span>旧节点已稳定迁移<br />全部标记未核验</span></div>
-          <div><b>{curatedEvidence.length}</b><span>阶段三A证据条目<br />逐条关联来源</span></div>
-          <div><b>{curatedSources.length}</b><span>可追溯来源<br />官方/企业/行业机构</span></div>
+          <div><b>{curatedEvidence.length}</b><span>阶段三B证据条目<br />逐条关联来源</span></div>
+          <div><b>{curatedSources.length}</b><span>可追溯来源<br />标准/企业/行业机构/媒体</span></div>
           <div><b>{legacyCompanyLeads.length}</b><span>旧企业线索<br />注明不能当已证实排名</span></div>
         </div>
         <div className="transparency-foot"><span>迁移来源：{migrationReport.source} · 旧版公网 main {migrationReport.sourcePublicMain}</span><Link to="/methodology">查看证据分级和数据边界 <Icon name="arrow" size={14} /></Link></div>

@@ -25,6 +25,7 @@ import {
   offeringsForNode,
   opportunitiesForNode,
   routesForNode,
+  relationsForNode,
   sourceById,
   stepsForNode,
   techLeadByNode,
@@ -117,7 +118,7 @@ export function MapPage() {
             <p>新增独立的来源关联数据层，用8个节点、7条BOM边演示“系统→模块→关键部件”，不是完整BOM。</p>
             <div className="aside-links">{curatedNodes.filter(n => n.id === 'system.ai_dc_liquid_cooling' || n.id === 'module.cdu').map(n => <Link key={n.id} to={`/map/${encodeURIComponent(n.id)}`}>{n.name}<Icon name="arrow" size={14} /></Link>)}<Link to="/teardown">打开BOM拆解入口<Icon name="arrow" size={14} /></Link></div>
           </div>
-          <div className="aside-card muted"><div className="aside-card-kicker">READING NOTE</div><h3>为什么旧地图不直接补解释？</h3><p>解释和事实都要可追溯。阶段三A只给可用证据支撑的样板节点补了说明与来源，其余旧节点保留标签，等待逐条研究。</p></div>
+          <div className="aside-card muted"><div className="aside-card-kicker">READING NOTE</div><h3>为什么旧地图不直接补解释？</h3><p>解释和事实都要可追溯。阶段三A/B只给可用证据支撑的液冷样板链补了说明与来源，其余旧节点保留标签，等待逐条研究。</p></div>
         </aside>
       </div>
     </div>
@@ -199,7 +200,7 @@ export function NodePage() {
   let owner: any = curated
   const crumbNodes: any[] = []
   while (owner) { crumbNodes.unshift(owner); owner = bomParents(owner.id)[0]?.node }
-  const parents = bomParents(id), kids = bomChildren(id), suppliers = offeringsForNode(id), opportunities = opportunitiesForNode(id), routes = routesForNode(id), signals = curatedMarketSignals.filter(s => s.nodeId === id)
+  const parents = bomParents(id), kids = bomChildren(id), suppliers = offeringsForNode(id), opportunities = opportunitiesForNode(id), routes = routesForNode(id), signals = curatedMarketSignals.filter(s => s.nodeId === id), semanticLinks = relationsForNode(id)
   const color = TYPE_COLORS[curated.kind] ?? '#27899a'
   return (
     <div className="page-container node-page" style={{ '--node-accent': color } as React.CSSProperties}>
@@ -211,7 +212,7 @@ export function NodePage() {
       {compareMsg && <div className="inline-toast">{compareMsg}</div>}
       <div className="node-layout">
         <div className="node-main">
-          <section className="content-section first"><div className="content-section-head"><span className="kicker">UNDERSTAND IN ONE MINUTE</span><h2>一分钟看懂</h2><p>先建立直觉，再进入部件细节。这里的解释来自阶段三A样板的编辑整理，具体事实由下方来源支持。</p></div>
+          <section className="content-section first"><div className="content-section-head"><span className="kicker">UNDERSTAND IN ONE MINUTE</span><h2>一分钟看懂</h2><p>先建立直觉，再进入部件细节。这里的解释来自阶段三A/B样板的编辑整理，具体事实由下方来源支持。</p></div>
             <div className="explain-grid">
               <div className="explain-card strong"><span>它是什么</span><p>{curated.what}</p></div>
               <div className="explain-card"><span>它解决什么问题</span><p>{curated.problem}</p></div>
@@ -224,8 +225,9 @@ export function NodePage() {
           <section className="content-section"><div className="content-section-head"><span className="kicker">POSITION IN THE CHAIN</span><h2>上下游关系</h2><p>同一节点可以关联多个产品。关系的语境、功能和证据保存在边上，而不是重复造节点。</p></div>
             <div className="relation-grid">
               <div className="relation-box"><h3>上游 / 被用于 <small>{parents.length}</small></h3>{parents.length ? parents.map(({ edge, node: p }) => <Link key={edge.id} className="relation-node rich" to={`/map/${encodeURIComponent(p.id)}`}><Icon name="back" size={16} /><span><b>{p.name}</b><small>{edge.context} · {edge.function}</small></span><Icon name="arrow" size={14} /></Link>) : <div className="empty-inline">当前样板中未登记父级产品。</div>}</div>
-              <div className="relation-box"><h3>下游 / 包含 <small>{kids.length}</small></h3>{kids.length ? kids.map(({ edge, node: c }) => <Link key={edge.id} className="relation-node rich" to={`/map/${encodeURIComponent(c.id)}`}><span><b>{c.name}</b><small>{edge.function}</small></span><Icon name="arrow" size={15} /></Link>) : <div className="empty-inline">阶段三A只拆到关键部件入口；材料、工艺、设备、检测等更深层待阶段三B依据证据建档。</div>}</div>
+              <div className="relation-box"><h3>下游 / 包含 <small>{kids.length}</small></h3>{kids.length ? kids.map(({ edge, node: c }) => <Link key={edge.id} className="relation-node rich" to={`/map/${encodeURIComponent(c.id)}`}><span><b>{c.name}</b><small>{edge.function}</small></span><Icon name="arrow" size={15} /></Link>) : <div className="empty-inline">阶段三B只为部分部件建立了材料、工艺、设备、检测样板关系；当前节点没有更深BOM，不表示真实产品没有下游。</div>}</div>
             </div>
+            {semanticLinks.length > 0 && <div className="semantic-box"><div className="semantic-title"><span>材料 · 工艺 · 设备 · 检测关系</span><small>{semanticLinks.length} 条有来源关系边</small></div><div className="semantic-list">{semanticLinks.map(({ relation, direction, otherId, otherName, typeLabel }) => <Link key={`${relation.id}-${direction}`} to={`/map/${encodeURIComponent(otherId)}`} className="semantic-link"><span className={`rel-type rel-${relation.type}`}>{typeLabel}</span><span className="rel-arrow">{direction === 'out' ? '→' : '←'}</span><span className="rel-main"><b>{otherName}</b><small>{relation.description}</small></span><span className="rel-count"><Icon name="shield" size={12} />{relation.evidenceIds.length}</span><Icon name="arrowUp" size={14} /></Link>)}</div></div>}
             {curated.kind !== 'component' && kids.length > 0 && <Link to="/teardown" className="inline-bom-link"><Icon name="wrench" size={16} /><span><b>在BOM工作区查看这些关系</b><small>查看功能、关键性、数量语境和证据状态</small></span><Icon name="arrow" size={15} /></Link>}
           </section>
           {(suppliers.length > 0 || routes.length > 0 || signals.length > 0) && <section className="content-section"><div className="content-section-head"><span className="kicker">SOURCE-LINKED LANDSCAPE</span><h2>企业与技术线索</h2><p>这里有来源的只是“谁公开提供什么”的披露，不是市场份额排名或投资推荐。</p></div>
@@ -269,9 +271,9 @@ function NodeAside({ node, favorite, inResearch, inCompare, mark, toggleFavorite
       </div>
       <div className="aside-card">
         <div className="aside-card-kicker">NODE IDENTITY</div><h3>对象信息</h3>
-        <dl className="mini-dl"><dt>稳定ID</dt><dd><code>{node.id}</code></dd><dt>来源</dt><dd>{node.source === 'curated' ? '阶段三A独立数据层' : '归档v1迁移'}</dd><dt>知识状态</dt><dd>{node.source === 'curated' ? '阶段三A样板 · 已挂来源' : 'legacy_unverified'}</dd><dt>证据数</dt><dd>{node.evidenceIds.length}</dd></dl>
+        <dl className="mini-dl"><dt>稳定ID</dt><dd><code>{node.id}</code></dd><dt>来源</dt><dd>{node.source === 'curated' ? '阶段三A/B独立数据层' : '归档v1迁移'}</dd><dt>知识状态</dt><dd>{node.source === 'curated' ? (node.reviewStatus === 'source_linked' ? '阶段三B · 来源关联' : '阶段三A样板 · 已挂来源') : 'legacy_unverified'}</dd><dt>证据数</dt><dd>{node.evidenceIds.length}</dd></dl>
       </div>
-      <div className="aside-card subtle"><div className="aside-card-kicker">BOUNDARY</div><h3>阶段三A不做什么</h3><p>不把液冷当完整BOM，不把旧企业排名当已证实事实，不把创业草案当投资建议，不在没有证据时填市场规模。</p><Link to="/methodology" className="text-link">看数据边界 <Icon name="arrow" size={14} /></Link></div>
+      <div className="aside-card subtle"><div className="aside-card-kicker">BOUNDARY</div><h3>阶段三B不做什么</h3><p>仍不把液冷当完整BOM，不把单一厂商工艺当全行业路线，不把旧企业排名当已证实事实，不把创业草案当投资建议。</p><Link to="/methodology" className="text-link">看数据边界 <Icon name="arrow" size={14} /></Link></div>
     </aside>
   )
 }

@@ -175,6 +175,46 @@ export function routesForNode(nodeId: string): TechRoute[] {
   return curatedTechRoutes.filter(r => r.nodeIds.includes(nodeId))
 }
 
+export const relationTypeLabels: Record<string, string> = {
+  classified_as: '分类归属',
+  bom_uses: 'BOM组成',
+  used_in: '用于',
+  requires_material: '需要材料',
+  made_by_process: '制造工艺',
+  process_uses_equipment: '使用设备',
+  inspection_for: '检测对象',
+  supplies: '供应',
+  sold_to: '面向客户',
+  substitutes: '替代',
+  competes_with: '竞争',
+  depends_on: '依赖',
+  learn_next: '下一步学习',
+}
+
+export interface RelationLink {
+  relation: Relation
+  direction: 'out' | 'in'
+  otherId: string
+  otherName: string
+  typeLabel: string
+}
+
+export function relationsForNode(nodeId: string): RelationLink[] {
+  return curatedRelations
+    .filter(r => r.from === nodeId || r.to === nodeId)
+    .map(relation => {
+      const direction = relation.from === nodeId ? 'out' : 'in'
+      const otherId = direction === 'out' ? relation.to : relation.from
+      return {
+        relation,
+        direction,
+        otherId,
+        otherName: nodeName(otherId),
+        typeLabel: relationTypeLabels[relation.type] ?? relation.type,
+      }
+    })
+}
+
 export function stepsForNode(nodeId: string): Array<{ path: LearningPath; order: number }> {
   const out: Array<{ path: LearningPath; order: number }> = []
   curatedLearningPaths.forEach(path => path.steps.forEach(s => { if (s.nodeId === nodeId) out.push({ path, order: s.order }) }))

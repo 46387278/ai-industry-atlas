@@ -4,7 +4,7 @@
     "home": {
       "w": 390,
       "sw": 390,
-      "h": 2982,
+      "h": 3004,
       "overflow": false
     },
     "learn": {
@@ -28,31 +28,55 @@
     "curatedNode": {
       "w": 390,
       "sw": 390,
-      "h": 4681,
+      "h": 4891,
+      "overflow": false
+    },
+    "materialNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 3643,
+      "overflow": false
+    },
+    "processNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 4597,
+      "overflow": false
+    },
+    "equipmentNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 3804,
+      "overflow": false
+    },
+    "inspectionNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 4595,
       "overflow": false
     },
     "teardown": {
       "w": 390,
       "sw": 390,
-      "h": 2739,
+      "h": 2775,
       "overflow": false
     },
     "opportunities": {
       "w": 390,
       "sw": 390,
-      "h": 2496,
+      "h": 2946,
       "overflow": false
     },
     "opportunityDetail": {
       "w": 390,
       "sw": 390,
-      "h": 6360,
+      "h": 6380,
       "overflow": false
     },
     "methodology": {
       "w": 390,
       "sw": 390,
-      "h": 6717,
+      "h": 8129,
       "overflow": false
     },
     "workspace": {

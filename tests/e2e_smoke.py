@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
@@ -23,6 +24,7 @@ CHROME = os.environ.get("CHROME_PATH", r"C:\Program Files\Google\Chrome\Applicat
 
 def main() -> None:
     out: dict[str, object] = {}
+    out["Stage3B"] = {}
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=CHROME, headless=True)
         ctx = browser.new_context(viewport={"width": 1600, "height": 1000}, accept_downloads=True)
@@ -157,25 +159,61 @@ def main() -> None:
         expect(page.locator(".scope-banner")).to_contain_text("不是完整液冷BOM")
         expect(page.locator(".bom-row")).to_have_count(7)
         expect(page.locator(".next-layer-grid>div")).to_have_count(4)
-        out["teardown"] = {"bomRows": 7, "futureLayers": 4}
+        out["teardown"] = {"bomRows": 7, "bundledRelations": page.locator(".teardown-meta").inner_text()}
         page.locator(".bom-row").filter(has_text="CDU循环泵").first.click()
         page.wait_for_timeout(200)
         expect(page.locator(".bom-inspector h2")).to_have_text("CDU循环泵")
         expect(page.locator(".edge-detail")).to_contain_text("提供冷却液循环所需流量与扬程")
         expect(page.locator(".edge-evidence .evidence-badge")).to_have_count(3)
         out["teardown"]["inspector"] = "CDU循环泵"
+        page.evaluate("window.scrollTo(0,0)")
         page.screenshot(path=str(QA / "08-teardown.png"), full_page=True)
 
-        # 08 创业机会：D级草案，不是结论
+        # 07B Stage 3B 深层样板链：板式换热器 → 材料 / 真空钎焊 → 真空钎焊炉
+        page.locator(".bom-row").filter(has_text="板式换热器").first.click()
+        page.wait_for_timeout(180)
+        expect(page.locator(".bom-inspector h2")).to_have_text("板式换热器")
+        expect(page.locator(".deep-relation")).to_have_count(3)
+        expect(page.locator(".deep-relations")).to_contain_text("不锈钢板片")
+        expect(page.locator(".deep-relations")).to_contain_text("纯铜钎料")
+        deep_box = page.locator(".deep-relations")
+        expect(deep_box).to_contain_text("真空钎焊")
+        out["Stage3B"]["plateHeatExchangerRelations"] = page.locator(".deep-relation").count()
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path=str(QA / "13-teardown-deep.png"), full_page=True)
+        page.locator(".deep-relation").filter(has=page.locator(".deep-relation-top b", has_text=re.compile("^真空钎焊$"))).click()
+        page.wait_for_timeout(200)
+        expect(page.locator(".bom-inspector h2")).to_have_text("真空钎焊")
+        expect(page.locator(".deep-relation")).to_have_count(4)
+        assert page.locator(".deep-relation .rel-type").all_text_contents() == ["制造工艺", "制造工艺", "需要材料", "使用设备"]
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path=str(QA / "14-process-deep.png"), full_page=True)
+        page.locator(".deep-relation").filter(has=page.locator(".deep-relation-top b", has_text="真空钎焊炉")).click()
+        page.wait_for_timeout(200)
+        expect(page.locator(".bom-inspector h2")).to_have_text("真空钎焊炉")
+        expect(page.locator(".bom-inspector")).to_contain_text("阶段三B · 来源关联")
+        page.get_by_role("link", name="打开完整节点档案").click()
+        page.wait_for_timeout(250)
+        expect(page.locator(".node-header h1")).to_have_text("真空钎焊炉")
+        expect(page.locator(".supplier-row")).to_contain_text("CONSARC")
+        expect(page.locator(".evidence-card")).to_have_count(2)
+        expect(page.locator(".semantic-link")).to_contain_text("真空钎焊")
+        out["Stage3B"].update({"processRelations": 4, "furnaceSupplier": "CONSARC", "furnaceEvidence": 2})
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path=str(QA / "15-furnace-node.png"), full_page=True)
+
+        # 08 创业机会：两份D级草案，不是结论
         page.locator(".main-nav a").filter(has_text="创业机会").click()
         page.wait_for_timeout(300)
-        expect(page.locator(".opportunity-card")).to_have_count(1)
-        expect(page.locator(".opportunity-card .grade-stamp")).to_contain_text("D")
+        expect(page.locator(".opportunity-card")).to_have_count(2)
+        expect(page.locator(".opportunity-card .grade-stamp")).to_have_count(2)
+        assert all("D" in t for t in page.locator(".opportunity-card .grade-stamp b").all_text_contents())
         expect(page.locator(".opportunity-disclaimer")).to_contain_text("0 个已证实结论")
         page.screenshot(path=str(QA / "09-opportunities.png"), full_page=True)
-        page.get_by_role("link", name="打开完整研究档案").click()
+        page.locator(".opportunity-card").filter(has_text="真空钎焊与氦质谱检漏").get_by_role("link", name="打开完整研究档案").click()
         page.wait_for_timeout(300)
         expect(page.locator(".opportunity-detail-head h1")).to_contain_text("研究草案")
+        expect(page.locator(".opportunity-detail-head h1")).to_contain_text("真空钎焊与氦质谱检漏")
         expect(page.locator(".draft-warning")).to_contain_text("不是创业建议")
         expect(page.locator(".question-card")).to_have_count(13)
         expect(page.locator(".assumption-row")).to_have_count(3)
@@ -184,10 +222,13 @@ def main() -> None:
         out["opportunity"] = {
             "grade": "D",
             "isConclusion": False,
+            "dossiers": 2,
+            "opened": "opp.liquid_cooling_brazing_leak_service.draft",
             "questions": page.locator(".question-card").count(),
             "hypothesisAnswers": page.locator(".question-card.evidence-border-unverified_hypothesis").count(),
             "assumptions": page.locator(".assumption-row").count(),
             "nextActions": page.locator(".validation-actions li").count(),
+            "evidenceCards": page.locator(".evidence-card").count(),
         }
         page.screenshot(path=str(QA / "10-opportunity-detail.png"), full_page=True)
 

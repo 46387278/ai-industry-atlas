@@ -94,7 +94,7 @@ export function LearningPathPage() {
         <article className="lesson-article">
           <div className="lesson-label"><span>STATION {String(step.order).padStart(2, '0')} / {String(path.steps.length).padStart(2, '0')}</span><span className="lesson-mins">约 1 分钟</span></div>
           <h2>{step.headline}</h2>
-          <div className="lesson-node-ref"><span>对应产业节点</span><Link to={`/map/${encodeURIComponent(step.nodeId)}`}>{nodeName(step.nodeId)} <Icon name="arrowUp" size={14} /></Link>{node?.source === 'legacy' && <em>旧版分类 · 未逐条核验</em>}{node?.source === 'curated' && <em>阶段三A样板 · 有来源线索</em>}</div>
+          <div className="lesson-node-ref"><span>对应产业节点</span><Link to={`/map/${encodeURIComponent(step.nodeId)}`}>{nodeName(step.nodeId)} <Icon name="arrowUp" size={14} /></Link>{node?.source === 'legacy' && <em>旧版分类 · 未逐条核验</em>}{node?.source === 'curated' && <em>{node.curated?.reviewStatus === 'source_linked' ? '阶段三B · 有来源关联' : '阶段三A样板 · 有来源线索'}</em>}</div>
           <div className="lesson-blocks">
             {fieldMeta.map(([key, title, hint, icon]) => (
               <section className="lesson-block" key={key}>

@@ -26,7 +26,7 @@ export function OpportunityListPage() {
         <div><span className="principle-icon"><Icon name="shield" size={21} /></span><b>证据不足就写假设</b><p>客户询价、订单、交期、质量记录都比市场传闻重要。没有数据就保留空白和验证任务。</p></div>
         <div><span className="principle-icon"><Icon name="wrench" size={21} /></span><b>小公司也有不同入口</b><p>不只看“造整机”。精密加工、专业零件、耗材、检测服务、维修配套是不同的机会类型。</p></div>
       </div>
-      <div className="opportunity-list-head"><div><span className="eyebrow small">RESEARCH DOSSIERS</span><h2>阶段三A研究草案 <small>{curatedOpportunities.length}</small></h2></div><div className="opportunity-disclaimer"><Icon name="info" size={15} />0 个已证实结论。草案不能当投资建议。</div></div>
+      <div className="opportunity-list-head"><div><span className="eyebrow small">RESEARCH DOSSIERS</span><h2>研究草案 <small>{curatedOpportunities.length}</small></h2></div><div className="opportunity-disclaimer"><Icon name="info" size={15} />0 个已证实结论。草案不能当投资建议。</div></div>
       <div className="opportunity-grid">
         {curatedOpportunities.map(o => (
           <article key={o.id} className="opportunity-card">
@@ -42,7 +42,7 @@ export function OpportunityListPage() {
         <div className="opportunity-coming">
           <div className="coming-icon"><Icon name="plus" size={26} /></div>
           <div className="eyebrow small">NEXT · STAGE 3B</div><h2>更多机会，从真实证据开始长出来</h2>
-          <p>阶段三A只放一个方法演示。阶段三B会先把液冷链的证据、BOM、供应商和客户问题补齐，再决定是否形成第二个机会档案。</p>
+          <p>阶段三B把样板链延伸到材料、钎焊工艺、真空炉和氦检，由此形成第二份制造/检测服务草案。两份都是D级：只说明“值得去验证什么”，不说明项目能做。</p>
           <Link to="/teardown" className="text-link">先看液冷拆解入口 <Icon name="arrow" size={14} /></Link>
         </div>
       </div>
@@ -74,7 +74,7 @@ function OpportunityDetail({ o }: { o: Opportunity }) {
       </div>
       <div className="opportunity-detail-layout">
         <div className="opportunity-main">
-          <section className="draft-warning"><span><Icon name="info" size={20} /></span><p><b>为什么它不是创业建议？</b> 这份档案的支持材料只证明“CDU中可能配置泵”和“泵存在防泄漏等诉求”。它没有证明零件外购、市场缺口、客户订单或小企业可进入。下面把支持背景与待验证假设分开显示。</p></section>
+          <section className="draft-warning"><span><Icon name="info" size={20} /></span><p><b>为什么它不是创业建议？</b> 这份档案只有部分技术或行业背景证据，尚未证明客户愿意采购、存在可外发的市场缺口、订单规模、利润或小企业可进入。下面逐项区分披露背景、合理推断与待验证假设，不能把“有工序/有设备”当成“有生意”。</p></section>
           <section className="content-section first"><div className="content-section-head"><span className="kicker">13 QUESTIONS · ONE DOSSIER</span><h2>机会研究十三章</h2><p>不按“市场很大、增长很快”的模板写。每一问都标出证据身份；没有证据就诚实写成待验证。</p></div>
             <div className="question-list">{questionOrder.map((key, i) => { const a = o.questions[key]; return <article key={key} className={`question-card evidence-border-${a.evidenceClass}`}><div className="question-no">{String(i + 1).padStart(2, '0')}</div><div className="question-body"><div className="question-head"><h3>{questionLabels[key]}</h3><EvidenceBadge value={a.evidenceClass as EvidenceClass} /><span className="q-evidence-count">{a.evidenceIds.length ? `${a.evidenceIds.length} 条证据` : '无直接证据'}</span></div><p>{a.text}</p></div></article> })}</div>
           </section>
