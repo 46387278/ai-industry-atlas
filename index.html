@@ -79,6 +79,26 @@
   .card-meta{color:#77808b;font-size:11.5px;margin-top:auto;line-height:1.6;}
   .card-preview{font-size:11.5px;color:#697582;line-height:1.7;margin-top:6px;max-width:96%;}
   .card-meta strong{color:#465366;font-weight:650;}
+  .card-companies{display:flex;align-items:flex-start;gap:6px;margin:2px 0 8px;line-height:1.6;}
+  .mini-tag{flex:none;font-size:9px;font-weight:750;letter-spacing:.35px;padding:2px 5px;border-radius:4px;background:#e8f0f5;color:#28658f;margin-top:1px;}
+  .mini-tag.rep{background:#f2eadb;color:#8a5c19;}
+  .mini-names{font-size:11.5px;color:#33465c;font-weight:550;letter-spacing:.05px;}
+  .card:hover .mini-names{color:#152b3e;}
+  .industry-panel{margin:0 0 19px;border:1px solid #dfd9cb;background:rgba(255,253,248,.82);border-radius:17px;padding:19px 23px 17px;position:relative;overflow:hidden;}
+  .industry-panel:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent,#28658f);opacity:.8;}
+  .industry-panel.inside{border:0;border-radius:12px;background:#faf7ef;margin:0 0 22px;padding:17px 18px 14px;}
+  .industry-panel.inside:before{display:none;}
+  .industry-title{display:flex;align-items:center;gap:9px;margin-bottom:11px;color:#3b4a5e;font-size:12px;font-weight:700;letter-spacing:.35px;}
+  .kind-tag{display:inline-block;border-radius:5px;font-size:9px;letter-spacing:.6px;padding:3px 6px;font-weight:750;background:#e4eef5;color:#28658f;}
+  .kind-tag.rep{background:#f4e9d5;color:#8a5c19;}
+  .company-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px;padding:3px 0;}
+  .company-row .label{font-size:10.5px;color:#7d8490;width:44px;flex:none;letter-spacing:.4px;}
+  .company-name{font-size:14px;font-weight:640;color:#233348;line-height:1.65;}
+  .company-name + .company-name:before{content:"·";color:#a7a291;margin:0 8px 0 0;font-weight:400;}
+  .company-row.china .company-name{font-size:12.5px;font-weight:550;color:#536477;}
+  .company-note{font-size:10.5px;color:#858b91;line-height:1.65;margin-top:8px;}
+  .company-note b{font-weight:650;color:#697482;}
+  @media(max-width:580px){.company-name{font-size:13px;}.industry-panel{padding:16px 17px 14px;}.company-row .label{width:40px;}}
   .leaf-wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(250px,.7fr);gap:18px;align-items:start;}
   .leaf-card{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:31px 34px;box-shadow:0 5px 24px rgba(32,42,62,.045);position:relative;overflow:hidden;}
   .leaf-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--accent);opacity:.8;}
@@ -152,7 +172,7 @@
     </button>
     <div class="search-wrap">
       <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.4"/><path d="m16 16 4.4 4.4" stroke-linecap="round"/></svg>
-      <input id="search" type="search" autocomplete="off" spellcheck="false" aria-label="搜索全景图节点" placeholder="搜索节点，如：HBM、液冷、光模块">
+      <input id="search" type="search" autocomplete="off" spellcheck="false" aria-label="搜索全景图节点或企业" placeholder="搜索节点或企业，如：HBM、ASML、液冷">
       <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索">×</button>
       <div class="results" id="results" role="listbox" aria-label="搜索结果"></div>
     </div>
@@ -163,7 +183,7 @@
   <nav class="breadcrumb" id="breadcrumb" aria-label="层级路径"></nav>
   <div id="view"></div>
 </main>
-<div class="footer">AI产业链全景图 · 按环节逐层下钻 · 点击卡片进入下一级 · 使用搜索可直接定位任意产业节点</div>
+<div class="footer">AI产业链全景图 · 按环节逐层下钻 · 企业名单为行业格局速览（近年公开资料口径、排名不分先后），非实时市占率审计，不构成投资建议</div>
 <script>
 function N(name, children = []) { return { name, children }; }
 
@@ -367,9 +387,118 @@ const tree = N("AI产业链全景图", [
   ])
 ]);
 
+// 行业格局速览：top3=全球头部3家（排名不分先后）；rep=代表企业/供应商（非严格排名）。
+// 企业名单为公开行业资料、公司年报与供应链认知的综合整理，非实时市占率审计，不构成投资建议。
+const companyData = {
+  "半导体设备": {kind:"top3", companies:["Applied Materials","ASML","Lam Research"], china:["北方华创","中微公司","盛美上海"]},
+  "光刻设备": {kind:"top3", companies:["ASML","Canon","Nikon"], china:["上海微电子装备（SMEE）"]},
+  "刻蚀设备": {kind:"top3", companies:["Lam Research","Tokyo Electron","Applied Materials"], china:["中微公司","北方华创"]},
+  "薄膜沉积设备": {kind:"top3", companies:["Applied Materials","Lam Research","Tokyo Electron"], china:["北方华创","拓荆科技"]},
+  "离子注入设备": {kind:"rep", companies:["Applied Materials","Axcelis","住友重机械离子技术"], china:["中科信"]},
+  "CMP抛光设备": {kind:"top3", companies:["Applied Materials","Ebara","Okamoto"], china:["华海清科"]},
+  "清洗设备": {kind:"top3", companies:["SCREEN","Tokyo Electron","Lam Research"], china:["盛美上海","北方华创"]},
+  "热处理设备": {kind:"rep", companies:["Tokyo Electron","Applied Materials","Kokusai Electric"], china:["北方华创","屹唐半导体"]},
+  "量测/检测设备": {kind:"top3", companies:["KLA","ASML","Applied Materials"], china:["中科飞测","精测电子"]},
+  "先进封装设备": {kind:"rep", companies:["ASMPT","BESI","EV Group"]},
+  "测试设备（CP/FT）": {kind:"top3", companies:["Advantest","Teradyne","Tokyo Seimitsu"], china:["长川科技","华峰测控"]},
+
+  "硅片（12英寸）": {kind:"top3", companies:["信越化学（Shin-Etsu）","SUMCO","GlobalWafers"], china:["沪硅产业","TCL中环"]},
+  "光刻胶": {kind:"rep", companies:["JSR","TOK","信越化学"], china:["彤程新材","南大光电","晶瑞电材"]},
+  "电子特气": {kind:"top3", companies:["Linde","Air Liquide","Air Products"], china:["华特气体","金宏气体"]},
+  "CMP抛光液/垫": {kind:"rep", companies:["Entegris（CMC Materials）","DuPont","Fujifilm"], china:["安集科技","鼎龙股份"]},
+  "湿电子化学品": {kind:"rep", companies:["BASF","Mitsubishi Chemical","Stella Chemifa"], china:["江化微","晶瑞电材","兴发集团"]},
+  "溅射靶材": {kind:"rep", companies:["JX Metals","Honeywell","ULVAC"], china:["江丰电子","有研新材"]},
+  "前驱体": {kind:"rep", companies:["Merck KGaA","Air Liquide","DNF"], china:["雅克科技","南大光电"]},
+  "掩膜版": {kind:"top3", companies:["Photronics","Toppan","DNP"], china:["清溢光电","路维光电"]},
+  "ABF封装基板": {kind:"rep", companies:["Ibiden","Shinko Electric","Unimicron"], china:["兴森科技","深南电路"]},
+  "键合丝": {kind:"rep", companies:["田中贵金属","Heraeus","住友金属矿山"], china:["招金励福"]},
+  "GMC塑封料": {kind:"rep", companies:["住友电木","Resonac","京瓷"], china:["华海诚科"]},
+
+  "EDA工具": {kind:"top3", companies:["Synopsys","Cadence","Siemens EDA"], china:["华大九天","概伦电子","广立微"]},
+  "IP核": {kind:"top3", companies:["Arm","Synopsys","Cadence"], china:["芯原股份"]},
+  "GPU": {kind:"top3", companies:["NVIDIA","AMD","Intel"], china:["海光信息","景嘉微"]},
+  "ASIC（TPU/NPU）": {kind:"rep", companies:["Broadcom","Marvell","Alchip"], china:["寒武纪","海光信息"]},
+  "推理专用芯片": {kind:"rep", companies:["NVIDIA","Cerebras","Groq"], china:["寒武纪","燧原科技"]},
+  "加速卡（板卡）": {kind:"top3", companies:["NVIDIA","AMD","Intel"], china:["华为昇腾","寒武纪"]},
+  "CPU（x86/ARM/RISC-V）": {kind:"rep", companies:["Intel","AMD","Arm"], china:["海光信息","龙芯中科","飞腾"]},
+  "DPU/IPU": {kind:"rep", companies:["NVIDIA","AMD","Intel"], china:["中科驭数","云豹智能"]},
+  "交换芯片（Scale-up/out）": {kind:"top3", companies:["Broadcom","NVIDIA（Mellanox）","Marvell"], china:["盛科通信"]},
+  "智能网卡": {kind:"rep", companies:["Intel","NVIDIA","AMD"], china:["云豹智能","中科驭数"]},
+  "端侧/车规芯片": {kind:"rep", companies:["Qualcomm","MediaTek","NVIDIA"], china:["地平线","黑芝麻智能"]},
+  "晶圆代工服务": {kind:"top3", companies:["TSMC","Samsung Foundry","SMIC"], china:["中芯国际","华虹半导体"]},
+  "先进逻辑（7/5/3nm）": {kind:"top3", companies:["TSMC","Samsung Foundry","Intel Foundry"], china:["中芯国际"]},
+  "成熟/特色制程": {kind:"rep", companies:["SMIC","UMC","GlobalFoundries"], china:["华虹半导体"]},
+  "先进封装与测试": {kind:"top3", companies:["ASE 日月光","Amkor","JCET 长电科技"], china:["长电科技","通富微电","华天科技"]},
+  "存储芯片": {kind:"top3", companies:["Samsung Electronics","SK hynix","Micron"], china:["长鑫存储","长江存储"]},
+  "HBM高带宽内存": {kind:"top3", companies:["SK hynix","Samsung Electronics","Micron"], china:["长鑫存储"]},
+  "服务器DDR5/LPDDR5X": {kind:"top3", companies:["Samsung Electronics","SK hynix","Micron"], china:["长鑫存储"]},
+  "企业级SSD（NAND+主控+固件）": {kind:"rep", companies:["Samsung Electronics","Solidigm","Micron"], china:["长江存储（致态）"]},
+  "HDD机械硬盘/近线存储": {kind:"top3", companies:["Seagate","Western Digital","Toshiba"]},
+
+  "AI服务器整机": {kind:"rep", companies:["Dell Technologies","HPE","Supermicro"], china:["浪潮信息","新华三","联想"]},
+  "ODM直供": {kind:"rep", companies:["Foxconn 鸿海","Quanta 广达","Wiwynn 纬颖"], china:["工业富联"]},
+  "品牌服务器": {kind:"rep", companies:["Dell Technologies","HPE","Lenovo"], china:["浪潮信息"]},
+  "高多层PCB": {kind:"rep", companies:["沪电股份","深南电路","生益电子"], basis:"AI服务器高多层PCB公开供应链口径"},
+  "CCL覆铜板": {kind:"rep", companies:["Panasonic","Rogers","台光电子（EMC）"], china:["生益科技","南亚新材"]},
+  "HVLP铜箔": {kind:"rep", companies:["三井金属","古河电工","Circuit Foil"], china:["铜冠铜箔","德福科技"]},
+  "高速铜缆（DAC/ACC/AEC）": {kind:"rep", companies:["Amphenol","TE Connectivity","立讯精密"], china:["立讯精密","沃尔核材"]},
+  "背板连接器": {kind:"top3", companies:["Amphenol","TE Connectivity","Molex"], china:["立讯精密","中航光电"]},
+  "服务器电源（PSU）": {kind:"rep", companies:["台达电子","光宝科技","群光电源"], china:["麦格米特","欧陆通"]},
+  "BBU电池备电": {kind:"rep", companies:["Samsung SDI","LG Energy Solution","村田制作所"], china:["欣旺达","珠海冠宇"]},
+  "超级电容": {kind:"rep", companies:["Maxwell Technologies","Skeleton Technologies","VinaTech"], china:["江海股份"]},
+  "800V HVDC直流供电": {kind:"rep", companies:["台达电子","Vertiv","Infineon"], china:["中恒电气","麦格米特"]},
+  "液冷散热": {kind:"rep", companies:["Vertiv","CoolIT Systems","Boyd"], china:["英维克","申菱环境","高澜股份"]},
+  "冷板（微通道）": {kind:"rep", companies:["奇鋐科技（AVC）","双鸿科技（Auras）","CoolIT Systems"], china:["飞荣达"]},
+  "CDU冷量分配单元": {kind:"rep", companies:["Vertiv","CoolIT Systems","nVent"], china:["英维克","高澜股份"]},
+  "快接头（UQD）": {kind:"rep", companies:["Stäubli","CPC","Parker Hannifin"], china:["中航光电"]},
+  "浸没式液冷": {kind:"rep", companies:["GRC","Submer","LiquidStack"], china:["曙光数创","英维克"]},
+  "以太网/IB交换机": {kind:"rep", companies:["Cisco","Arista Networks","NVIDIA"], china:["华为","新华三"]},
+  "光模块（800G/1.6T）": {kind:"rep", companies:["中际旭创","Coherent","新易盛"], china:["中际旭创","新易盛","光迅科技"]},
+  "激光器芯片LD/EML": {kind:"rep", companies:["Coherent","Lumentum","Broadcom"], china:["源杰科技","长光华芯"]},
+  "CPO共封装光学": {kind:"rep", companies:["Broadcom","NVIDIA","Marvell"], china:["中际旭创","天孚通信"]},
+  "光纤光缆": {kind:"rep", companies:["Corning","YOFC 长飞光纤","Hengtong 亨通光电"], china:["长飞光纤","亨通光电","中天科技"]},
+  "网卡/DPU/智能网卡": {kind:"rep", companies:["Intel","NVIDIA","AMD"], china:["云豹智能","中科驭数"]},
+  "UPS不间断电源": {kind:"top3", companies:["Schneider Electric","Vertiv","Eaton"], china:["科华数据","科士达"]},
+  "储能系统（园区/机柜）": {kind:"top3", companies:["宁德时代（CATL）","比亚迪（BYD）","亿纬锂能（EVE）"]},
+  "柴油发电机/备电": {kind:"rep", companies:["Caterpillar","Cummins","Rolls-Royce Power Systems"], china:["潍柴动力","科泰电源"]},
+  "电网接入/变电站": {kind:"rep", companies:["Hitachi Energy","Siemens Energy","GE Vernova"], china:["特变电工","中国西电"]},
+
+  "编译器与编程模型": {kind:"rep", companies:["NVIDIA（CUDA）","AMD（ROCm）","Intel（oneAPI）"], china:["华为（CANN）","寒武纪（Neuware）"]},
+  "算子库与数学库": {kind:"rep", companies:["NVIDIA（cuBLAS/cuDNN）","AMD（rocBLAS/MIOpen）","Intel（oneDNN）"], china:["华为（CANN算子库）"]},
+  "驱动与运行时": {kind:"rep", companies:["NVIDIA","AMD","Intel"], china:["华为昇腾","寒武纪"]},
+  "性能分析与调优": {kind:"rep", companies:["NVIDIA（Nsight）","Intel（VTune）","AMD（ROCprofiler）"]},
+  "训练框架": {kind:"rep", companies:["Meta（PyTorch）","Google（TensorFlow/JAX）","Baidu（PaddlePaddle）"]},
+  "分布式训练与微调": {kind:"rep", companies:["Microsoft（DeepSpeed）","Meta（FSDP）","NVIDIA（Megatron-LM）"], china:["华为（MindSpore）"]},
+  "推理引擎": {kind:"rep", companies:["NVIDIA（TensorRT-LLM）","Intel（OpenVINO Model Server）","Red Hat（vLLM生态）"], china:["华为（MindIE）","阿里云（PAI）"]},
+  "模型压缩/转换": {kind:"rep", companies:["NVIDIA（TensorRT）","Intel（OpenVINO）","Red Hat（Neural Magic）"], china:["华为（昇腾模型压缩）"]},
+  "公有云/专有云AI实例": {kind:"top3", companies:["Amazon Web Services","Microsoft Azure","Google Cloud"], china:["阿里云","华为云","腾讯云"]},
+  "算力调度平台": {kind:"rep", companies:["NVIDIA（Run:ai/Base Command）","Red Hat（OpenShift AI）","Anyscale（Ray）"], china:["阿里云","华为云"]},
+  "智算中心运营": {kind:"rep", companies:["Equinix","Digital Realty","万国数据（GDS）"], china:["万国数据","世纪互联","润泽科技"]},
+  "MaaS模型即服务": {kind:"rep", companies:["OpenAI","Microsoft Azure AI","Google Cloud Vertex AI"], china:["阿里云百炼","百度智能云千帆","火山引擎"]},
+  "训练数据工程": {kind:"rep", companies:["Scale AI","Appen","Labelbox"], china:["海天瑞声","云测数据","数据堂"]},
+  "数据平台": {kind:"rep", companies:["Databricks","Snowflake","Confluent"], china:["阿里云","腾讯云","华为云"]},
+  "向量数据库/检索服务": {kind:"rep", companies:["Pinecone","Zilliz（Milvus）","Weaviate"], china:["腾讯云","阿里云"]},
+  "AI安全与合规": {kind:"rep", companies:["Lakera","HiddenLayer","Cisco（Robust Intelligence）"], china:["奇安信","绿盟科技","安恒信息"]},
+  "AI可观测与评测": {kind:"rep", companies:["LangChain（LangSmith）","Weights & Biases（CoreWeave）","Arize AI"]},
+  "实验与版本管理": {kind:"rep", companies:["Weights & Biases","MLflow（Databricks）","Neptune.ai"], china:["百度BML","华为ModelArts"]},
+  "流水线与部署": {kind:"rep", companies:["Databricks","Domino Data Lab","Dataiku"], china:["第四范式","华为ModelArts"]},
+  "监控与治理": {kind:"rep", companies:["Arize AI","Fiddler AI","Datadog"], china:["阿里云","百度智能云"]},
+
+  "通用大模型（语言/多模态）": {kind:"rep", companies:["OpenAI","Google DeepMind","Anthropic"], china:["DeepSeek（深度求索）","阿里巴巴（通义千问）","字节跳动（豆包）"]},
+  "行业大模型（金融/医疗/工业/代码）": {kind:"rep", companies:["Bloomberg","Palantir","IBM"], china:["华为","科大讯飞","百度"]},
+  "端侧模型（手机/PC/车机/机器人）": {kind:"rep", companies:["Apple","Google","Qualcomm"], china:["华为","小米","荣耀"]},
+  "任务模型（CV/语音/推荐/风控）": {kind:"rep", companies:["Google","Meta","NVIDIA"], china:["商汤科技","科大讯飞","第四范式"]},
+  "AI Agent": {kind:"rep", companies:["OpenAI","Anthropic","Microsoft"], china:["字节跳动","阿里巴巴","腾讯"]},
+  "企业通用Agent（办公/客服/研发）": {kind:"rep", companies:["Microsoft（Copilot）","Salesforce（Agentforce）","ServiceNow"], china:["钉钉（阿里）","飞书（字节）","腾讯云"]},
+  "行业解决方案（金融/医疗/制造/政务/教育）": {kind:"rep", companies:["Accenture","IBM Consulting","Infosys"], china:["华为","阿里巴巴","浪潮信息"]},
+  "行业一体机（软硬一体交付）": {kind:"rep", companies:["NVIDIA","Dell Technologies","HPE"], china:["华为","浪潮信息","联想"]},
+  "端侧AI应用（智能驾驶/穿戴/机器人/辅助医疗）": {kind:"rep", companies:["Apple","Google","Qualcomm"], china:["华为","小米","科大讯飞"]}
+};
+
 let nodes = [], nodeById = {}, uid = 0;
 function prepare(node, parent = null, depth = 0) {
   node.id = 'n' + (uid++); node.parent = parent; node.depth = depth;
+  node.companies = companyData[node.name] || null;
   nodeById[node.id] = node; nodes.push(node);
   node.children.forEach(c => prepare(c, node, depth + 1));
 }
@@ -382,6 +511,31 @@ function accentOf(node) { return node === tree ? '#365e7d' : topSection(node).ac
 function countDesc(n) { let c = 0; for (const ch of n.children) c += 1 + countDesc(ch); return c; }
 function pathOf(node) { const out = []; let n = node; while (n) { out.unshift(n); n = n.parent; } return out; }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function appendMiniCompanies(card, node) {
+  const info = node.companies; if (!info) return;
+  const box = el('span', 'card-companies');
+  box.appendChild(el('span', 'mini-tag' + (info.kind === 'rep' ? ' rep' : ''), info.kind === 'top3' ? 'TOP3' : '代表'));
+  box.appendChild(el('span', 'mini-names', info.companies.join(' · ')));
+  card.appendChild(box);
+}
+function companyPanel(node, relatedName) {
+  const info = node.companies; if (!info) return null;
+  const box = el('div', 'industry-panel inside'); box.style.setProperty('--accent', accentOf(node));
+  const title = el('div', 'industry-title');
+  title.appendChild(el('span', 'kind-tag' + (info.kind === 'rep' ? ' rep' : ''), info.kind === 'top3' ? 'TOP 3' : '代表企业'));
+  title.appendChild(document.createTextNode((relatedName ? '所属行业：' + relatedName + ' · ' : '') + (info.kind === 'top3' ? '全球头部 3 家 · 排名不分先后' : '行业代表企业 · 非严格排名')));
+  box.appendChild(title);
+  const row = el('div', 'company-row'); row.appendChild(el('span', 'label', info.kind === 'top3' ? '全球' : '主要'));
+  info.companies.forEach(name => row.appendChild(el('span', 'company-name', name))); box.appendChild(row);
+  const extraChina = (info.china || []).filter(name => !info.companies.includes(name));
+  if (extraChina.length) {
+    const cr = el('div', 'company-row china'); cr.appendChild(el('span', 'label', '中国代表'));
+    extraChina.forEach(name => cr.appendChild(el('span', 'company-name', name))); box.appendChild(cr);
+  }
+  const note = el('div', 'company-note'); note.appendChild(el('b', '', '口径：'));
+  note.appendChild(document.createTextNode((info.basis ? info.basis + '；' : '近年公开行业资料、公司年报与供应链信息综合；') + '头部/代表为行业格局速览，非实时市占率审计，年度可能变化'));
+  box.appendChild(note); return box;
+}
 function navigate(id) {
   const next = id && id !== tree.id ? '#' + id : '';
   if (location.hash === next) renderRoute(); else location.hash = next;
@@ -397,10 +551,10 @@ function renderHome() {
   const intro = el('div');
   intro.appendChild(el('div', 'eyebrow', 'INDUSTRY RESEARCH ATLAS'));
   intro.appendChild(el('h1', '', 'AI产业链全景图'));
-  intro.appendChild(el('p', 'hero-desc', '从上游硬件、系统集成，到软件栈、模型层与行业应用。沿着产业结构逐层向下，看清每个环节由什么构成、下一步该往哪里看。'));
+  intro.appendChild(el('p', 'hero-desc', '从上游硬件、系统集成，到软件栈、模型层与行业应用。沿着产业结构逐层向下，看清每个环节由什么构成、全球头部企业与中国代表是谁。'));
   hero.appendChild(intro);
   const stats = el('div', 'hero-stats');
-  [[String(tree.children.length), '大核心环节'], [String(nodes.length), '个产业节点'], [String(Math.max(...nodes.map(n => n.depth))), '层纵深结构']].forEach(([n, l]) => {
+  [[String(tree.children.length), '大核心环节'], [String(nodes.length), '个产业节点'], [String(Object.keys(companyData).length), '个节点附企业格局']].forEach(([n, l]) => {
     const s = el('div', 'stat'); s.appendChild(el('strong', '', n)); s.appendChild(el('span', '', l)); stats.appendChild(s);
   });
   hero.appendChild(stats); frag.appendChild(hero);
@@ -441,6 +595,8 @@ function renderNode(node) {
     const wrap = el('div', 'leaf-wrap'); wrap.style.setProperty('--accent', accent);
     const card = el('section', 'leaf-card');
     card.appendChild(el('div', 'leaf-label', '●  末级产业节点')); card.appendChild(el('h1', 'leaf-title', node.name));
+    let owner = node; while (owner && !owner.companies) owner = owner.parent;
+    const ownCompanies = owner ? companyPanel(owner, owner === node ? null : owner.name) : null; if (ownCompanies) card.appendChild(ownCompanies);
     card.appendChild(el('p', 'leaf-desc', '已定位到当前产业结构树的末级节点。可通过上方路径回到任一上级，或从右侧查看同层节点；需要快速换方向时，直接使用顶部搜索。'));
     const pathList = el('div', 'path-list');
     pathOf(node).slice(1).forEach(n => { const b = el('button', 'path-chip', n.name); b.type = 'button'; b.addEventListener('click', () => navigate(n.id)); pathList.appendChild(b); });
@@ -453,12 +609,15 @@ function renderNode(node) {
     htext.appendChild(el('h2', '', node.name)); htext.appendChild(el('p', '', '直接下级 ' + node.children.length + ' 项  ·  含全部下游 ' + countDesc(node) + ' 项  ·  点击卡片继续下钻'));
     head.appendChild(htext);
     const back = el('button', 'back-btn', '← 返回' + (node.parent === tree ? '总览' : '上一层')); back.type = 'button'; back.addEventListener('click', () => navigate(node.parent === tree ? null : node.parent.id)); head.appendChild(back); frag.appendChild(head);
+    let related = node; if (!node.companies) { related = node.parent; while (related && !related.companies) related = related.parent; }
+    const ownCompanies = node.companies ? companyPanel(node) : (related ? companyPanel(related, related.name) : null); if (ownCompanies) frag.appendChild(ownCompanies);
     const grid = el('div', 'grid'); grid.style.setProperty('--accent', accent);
     node.children.forEach((child, idx) => {
       const card = el('button', 'card'); card.type = 'button'; card.style.setProperty('--accent', accent); card.setAttribute('aria-label', '进入' + child.name);
       card.appendChild(el('span', 'card-accent'));
       const top = el('span', 'card-top'); top.appendChild(el('span', 'card-kicker', String(idx + 1).padStart(2, '0') + '  /  ' + (child.children.length ? 'CONTINUE' : 'ENDPOINT'))); top.appendChild(el('span', 'card-arrow', child.children.length ? '→' : '·')); card.appendChild(top);
       card.appendChild(el('span', 'card-title', child.name));
+      appendMiniCompanies(card, child);
       if (child.children.length) {
         card.appendChild(el('span', 'card-preview', child.children.slice(0, 3).map(c => c.name).join(' / ') + (child.children.length > 3 ? ' …' : '')));
         const meta = el('span', 'card-meta'); meta.appendChild(el('strong', '', child.children.length + ' 个直接下级')); meta.appendChild(document.createTextNode('  ·  点击展开')); card.appendChild(meta);
@@ -493,15 +652,18 @@ function renderResults() {
   const raw = search.value.trim(), q = raw.toLowerCase();
   searchClear.style.display = raw ? 'block' : 'none';
   if (!q) { closeResults(); return; }
-  const matches = nodes.filter(n => n !== tree && n.name.toLowerCase().includes(q));
+  const companyNames = n => n.companies ? n.companies.companies.concat(n.companies.china || []).join(' ').toLowerCase() : '';
+  const matches = nodes.filter(n => n !== tree && (n.name.toLowerCase().includes(q) || companyNames(n).includes(q)));
   matches.sort((a, b) => (a.name.toLowerCase().startsWith(q) ? 0 : 1) - (b.name.toLowerCase().startsWith(q) ? 0 : 1) || a.depth - b.depth || a.name.localeCompare(b.name, 'zh-CN'));
   results.replaceChildren(); results.classList.add('open');
-  if (!matches.length) { results.appendChild(el('div', 'result-empty', '没有找到匹配节点，试试「HBM」「光刻胶」「算子」「液冷」')); return; }
+  if (!matches.length) { results.appendChild(el('div', 'result-empty', '没有找到匹配节点或企业，试试「HBM」「ASML」「光刻胶」「算子」')); return; }
   const cap = matches.slice(0, 30);
   cap.forEach((n, i) => {
     const b = el('button', 'result' + (i === 0 ? ' active' : '')); b.type = 'button'; b.setAttribute('role', 'option');
     const t = el('div', 'result-title'); appendHighlighted(t, n.name, q); b.appendChild(t);
-    b.appendChild(el('div', 'result-path', pathOf(n).slice(1, -1).map(x => x.name).join(' › ') || '顶级环节'));
+    const allNames = n.companies ? n.companies.companies.concat(n.companies.china || []) : [];
+    const matchedCompanies = [...new Set(allNames.filter(x => x.toLowerCase().includes(q)))];
+    b.appendChild(el('div', 'result-path', (pathOf(n).slice(1, -1).map(x => x.name).join(' › ') || '顶级环节') + (matchedCompanies.length ? '  ·  匹配企业：' + matchedCompanies.join('、') : '')));
     b.addEventListener('click', () => { search.value = ''; searchClear.style.display = 'none'; closeResults(); navigate(n.id); });
     results.appendChild(b);
   });
