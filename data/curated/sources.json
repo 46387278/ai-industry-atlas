@@ -1,0 +1,112 @@
+[
+  {
+    "id": "src.gb48204",
+    "title": "GB/T 48204—2026 信息技术 服务器及存储设备用液冷部件技术规范",
+    "publisher": "国家标准化管理委员会 / 国家标准全文公开系统",
+    "sourceType": "official_standard",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=75FBF40650D7970223804C93E5BAC313",
+    "publishedAt": "2026-09-28T00:00:00+08:00",
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "标准页面显示2026-09-28发布、2027-04-01实施；本平台仅引用标准范围中的部件类别。"
+  },
+  {
+    "id": "src.vertiv.coolchip_cdu",
+    "title": "Vertiv CoolChip CDU 冷却液分配单元产品手册",
+    "publisher": "Vertiv（维谛技术）",
+    "sourceType": "company_technical_document",
+    "url": "https://www.vertiv.cn/4a2aa5/globalassets/shared/vertiv-coolchip-cdu-br-zh-cn-20250808.pdf",
+    "publishedAt": "2025-08-08T00:00:00+08:00",
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司产品介绍；属于企业披露，不代表独立市场排名。"
+  },
+  {
+    "id": "src.vertiv.coolcenter_immersion",
+    "title": "Vertiv CoolCenter Immersion 系列浸没式液冷系统（资料版本 V1.1）",
+    "publisher": "Vertiv（维谛技术）",
+    "sourceType": "company_technical_document",
+    "url": "https://www.vertiv.cn/4aa8b6/globalassets/products/thermal-management/rack-cooling/vertiv-coolcenter-immersion/vertiv-coolcenter-immersion.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司产品资料；具体部件配置依产品和项目而变。"
+  },
+  {
+    "id": "src.danfoss.liquid_cooling",
+    "title": "Go Beyond: from data center liquid cooling to industrial heat pumps",
+    "publisher": "Danfoss",
+    "sourceType": "company_article",
+    "url": "https://www.danfoss.com/en/about-danfoss/news/dcs/go-beyond-from-data-center-liquid-cooling-to-industrial-heat-pumps/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司新闻/解决方案介绍，属于企业披露。"
+  },
+  {
+    "id": "src.staubli.cn.connections",
+    "title": "AI数据中心全链路史陶比尔快接解决方案",
+    "publisher": "Stäubli（史陶比尔）中国",
+    "sourceType": "company_article",
+    "url": "https://www.staubli.cn/zh/news/global/2026/connectors-liquid-cooling-data-centers.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司新闻稿，涉及Manifold、节点和机柜连接的产品说明。"
+  },
+  {
+    "id": "src.ocp.coldplate",
+    "title": "Cold Plate — Open Compute Project Cooling Environments",
+    "publisher": "Open Compute Project Foundation",
+    "sourceType": "industry_body",
+    "url": "https://www.opencompute.org/projects/cooling-environments/cold-plate/",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "OCP项目页，说明Cold Plate子项目的范围与标准化接口工作。"
+  },
+  {
+    "id": "src.wieland.coldplates",
+    "title": "Cold Plates — Electronics Cooling Components",
+    "publisher": "Wieland Group",
+    "sourceType": "company_product_page",
+    "url": "https://wieland.com/products/finished-parts-and-components/electronics-cooling-components/cold-plates",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司产品页，列举冷板制造技术；具体工艺随设计而变。"
+  },
+  {
+    "id": "src.brinkmann.cdu_pumps",
+    "title": "Brinkmann Pumps — CDU-Native. Reliable by Design.",
+    "publisher": "Brinkmann Pumps",
+    "sourceType": "company_technical_document",
+    "url": "https://www.brinkmannpumps.de/fileadmin/redakteure/pdf/Broschueren/BrinkmannPumps_DataCenter__Brochure.pdf",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "公司CDU泵产品手册，属于企业宣传/披露。"
+  },
+  {
+    "id": "src.wayeal.helium",
+    "title": "守住液冷“零泄漏”底线：皖仪科技一站式密封检测方案亮相 ALDC 2026",
+    "publisher": "皖仪科技",
+    "sourceType": "company_article",
+    "url": "https://www.wayeal.com.cn/news_Detail_1/303.html",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "企业新闻，说明检测方案与对象；不是独立统计。"
+  },
+  {
+    "id": "src.lucasmilhaupt.brazing",
+    "title": "数据中心散热系统的钎焊解决方案",
+    "publisher": "Lucas Milhaupt（鲁科斯）",
+    "sourceType": "company_article",
+    "url": "https://lucasmilhaupt.com.cn/NewsDetail.aspx?ID=235",
+    "publishedAt": null,
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "企业技术文章，关于铜质微通道冷板的钎焊和检漏。"
+  },
+  {
+    "id": "src.hpcwire.cooling",
+    "title": "Big Changes In Store for Data Center Power and Cooling, Thanks to AI Boom",
+    "publisher": "HPCwire",
+    "sourceType": "media_article",
+    "url": "https://www.hpcwire.com/2026/03/30/big-changes-in-store-for-data-center-power-and-cooling-thanks-to-ai-boom/",
+    "publishedAt": "2026-03-30T00:00:00+08:00",
+    "accessedAt": "2026-12-30T20:55:00+08:00",
+    "notes": "媒体报道并引用行业人士观察；作为需求驱动线索，不作精确市场规模依据。"
+  }
+]

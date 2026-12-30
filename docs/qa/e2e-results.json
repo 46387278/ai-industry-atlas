@@ -1,0 +1,66 @@
+{
+  "home": {
+    "title": "层流 · AI产业认知与硬件创业研究工作台",
+    "modeCards": 3,
+    "pathCards": 2
+  },
+  "learn": {
+    "steps": 10,
+    "fieldsPerStep": 4,
+    "finishPanel": true
+  },
+  "map": {
+    "sections": 5,
+    "expandedFirstSectionChildren": 7
+  },
+  "legacyNode": {
+    "evidence": 0,
+    "children": 10,
+    "gapFields": 7,
+    "oldLeadsLabeledUnverified": true
+  },
+  "searchCDU": {
+    "results": 14
+  },
+  "curatedCDU": {
+    "explainCards": 4,
+    "evidenceCards": 4,
+    "supplierRows": 2
+  },
+  "company": {
+    "offerings": 1,
+    "evidenceCards": 1
+  },
+  "compare": {
+    "selected": 3,
+    "rows": 11
+  },
+  "teardown": {
+    "bomRows": 7,
+    "futureLayers": 4,
+    "inspector": "CDU循环泵"
+  },
+  "opportunity": {
+    "grade": "D",
+    "isConclusion": false,
+    "questions": 13,
+    "hypothesisAnswers": 8,
+    "assumptions": 3,
+    "nextActions": 5
+  },
+  "workspace": {
+    "rowsBefore": 6,
+    "persistedAfterReload": true,
+    "exportImportRoundTrip": true
+  },
+  "legacyCompanySearch": {
+    "titles": [
+      "半导体设备",
+      "光刻设备",
+      "量测/检测设备"
+    ],
+    "unverifiedBadge": true
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

@@ -1,0 +1,66 @@
+{
+  "viewport": "390x844",
+  "routes": {
+    "home": {
+      "w": 390,
+      "sw": 390,
+      "h": 2982,
+      "overflow": false
+    },
+    "learn": {
+      "w": 390,
+      "sw": 390,
+      "h": 1633,
+      "overflow": false
+    },
+    "map": {
+      "w": 390,
+      "sw": 390,
+      "h": 1739,
+      "overflow": false
+    },
+    "legacyNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 3115,
+      "overflow": false
+    },
+    "curatedNode": {
+      "w": 390,
+      "sw": 390,
+      "h": 4681,
+      "overflow": false
+    },
+    "teardown": {
+      "w": 390,
+      "sw": 390,
+      "h": 2739,
+      "overflow": false
+    },
+    "opportunities": {
+      "w": 390,
+      "sw": 390,
+      "h": 2496,
+      "overflow": false
+    },
+    "opportunityDetail": {
+      "w": 390,
+      "sw": 390,
+      "h": 6360,
+      "overflow": false
+    },
+    "methodology": {
+      "w": 390,
+      "sw": 390,
+      "h": 6717,
+      "overflow": false
+    },
+    "workspace": {
+      "w": 390,
+      "sw": 390,
+      "h": 1630,
+      "overflow": false
+    }
+  },
+  "pageErrors": []
+}

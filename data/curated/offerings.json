@@ -1,0 +1,62 @@
+[
+  {
+    "id": "off.vertiv.cdu",
+    "companyId": "co.vertiv",
+    "nodeId": "module.cdu",
+    "role": "manufacturer",
+    "scope": "global",
+    "productLine": "CoolChip CDU 系列",
+    "evidenceIds": ["ev.vertiv.coolchip.components"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.danfoss.components",
+    "companyId": "co.danfoss",
+    "nodeId": "module.cdu",
+    "role": "component_supplier",
+    "scope": "global",
+    "productLine": "CDU及芯片级液冷热管理部件组合",
+    "evidenceIds": ["ev.danfoss.portfolio"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.staubli.uqd",
+    "companyId": "co.staubli",
+    "nodeId": "component.uqd_quick_disconnect",
+    "role": "manufacturer",
+    "scope": "global",
+    "productLine": "UQD/UQDB、MQD/MQDB液冷快速接头",
+    "evidenceIds": ["ev.staubli.uqd_manifold"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.wieland.coldplate",
+    "companyId": "co.wieland",
+    "nodeId": "component.cold_plate",
+    "role": "manufacturer",
+    "scope": "global",
+    "productLine": "标准、半定制和定制液冷冷板",
+    "evidenceIds": ["ev.wieland.coldplate.process"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.brinkmann.pump",
+    "companyId": "co.brinkmann",
+    "nodeId": "component.cdu_pump",
+    "role": "manufacturer",
+    "scope": "global",
+    "productLine": "CDU用泵（含无密封设计选项）",
+    "evidenceIds": ["ev.brinkmann.pumps.sealless"],
+    "status": "source_linked"
+  },
+  {
+    "id": "off.wayeal.inspection",
+    "companyId": "co.wayeal",
+    "nodeId": "system.ai_dc_liquid_cooling",
+    "role": "inspection_service",
+    "scope": "China",
+    "productLine": "液冷部件密封检测/氦质谱检漏方案",
+    "evidenceIds": ["ev.wayeal.helium_leak"],
+    "status": "source_linked"
+  }
+]

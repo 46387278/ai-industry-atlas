@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-30T12:52:52.629Z",
+  "source": "archive/v1/index.html",
+  "sourcePublicMain": "69754bc",
+  "sourceSha256": "C109B510E1C5EA29E4DA9F210F2A26D943135E956CF78821B95B0B3C2466EC8D",
+  "idStrategy": "root fixed; top section semantic slug; other nodes SHA-1(path) first 10 hex chars. Order independent for a fixed path.",
+  "checks": {
+    "nodesPreserved": 594,
+    "expectedNodes": 594,
+    "uniqueStableIds": 594,
+    "topSections": 5,
+    "internalNodes": 145,
+    "leafNodes": 449,
+    "maxDepth": 5,
+    "levels": {
+      "0": 1,
+      "1": 5,
+      "2": 24,
+      "3": 74,
+      "4": 293,
+      "5": 197
+    },
+    "companyLeadNodes": 98,
+    "companyLeads": 98,
+    "top3LegacyLeads": 27,
+    "representativeLegacyLeads": 71,
+    "techLeadNodes": 98,
+    "techLeads": 98,
+    "duplicateDisplayNames": 6
+  }
+}

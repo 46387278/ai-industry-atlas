@@ -1,0 +1,18 @@
+[
+  {
+    "id": "route.direct_to_chip",
+    "name": "冷板式直接液冷（Direct-to-Chip）",
+    "description": "冷却液经冷板直接带走芯片或加速模块的热量，再通过管路、Manifold与CDU把热量传到设施侧。适合作为理解本样板链的主路线。",
+    "nodeIds": ["system.ai_dc_liquid_cooling", "component.cold_plate", "module.cdu", "component.manifold", "component.uqd_quick_disconnect"],
+    "evidenceIds": ["ev.gb48204.scope", "ev.ocp.coldplate.scope", "ev.staubli.uqd_manifold"],
+    "status": "source_linked"
+  },
+  {
+    "id": "route.immersion",
+    "name": "浸没式液冷",
+    "description": "把设备置于液冷环境中换热，再由CDU、泵、过滤与换热部件维持循环。此处仅作技术路线对照，不展开完整BOM。",
+    "nodeIds": ["system.ai_dc_liquid_cooling", "module.cdu"],
+    "evidenceIds": ["ev.gb48204.scope", "ev.vertiv.coolcenter.components"],
+    "status": "source_linked"
+  }
+]

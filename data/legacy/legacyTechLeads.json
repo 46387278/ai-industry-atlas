@@ -1,0 +1,884 @@
+[
+  {
+    "id": "lead.tech.hardware.2e45137899",
+    "nodeId": "legacy.hardware.2e45137899",
+    "text": "前道晶圆制造、先进封装与测试设备的整机、核心子系统及精密控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.6cf47837e8",
+    "nodeId": "legacy.6cf47837e8",
+    "text": "光源、照明与投影物镜、双工件台、对准套刻和浸没/真空控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.085d1266b3",
+    "nodeId": "legacy.085d1266b3",
+    "text": "等离子体源、射频匹配、静电吸盘、特气输送、真空与终点检测。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.5af869c48b",
+    "nodeId": "legacy.5af869c48b",
+    "text": "CVD/PVD/ALD/外延的腔体、反应气体、射频电源与均匀性控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.1bf5b5e485",
+    "nodeId": "legacy.1bf5b5e485",
+    "text": "离子源、质量分析、加速束流、扫描注入与晶圆传送。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.7c5fe9b30d",
+    "nodeId": "legacy.7c5fe9b30d",
+    "text": "抛光头/抛光垫/抛光液协同、压力转速控制、终点检测与后清洗。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.1f88a7241c",
+    "nodeId": "legacy.1f88a7241c",
+    "text": "湿法化学、单片旋转、兆声波/超临界、超纯水与干燥。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.4facdccd3f",
+    "nodeId": "legacy.4facdccd3f",
+    "text": "高温氧化/扩散、退火RTP/RTA的温度均匀性与晶圆传输控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.d4829a1908",
+    "nodeId": "legacy.d4829a1908",
+    "text": "光学/电子束/X射线量测、缺陷检测、套刻与关键尺寸算法。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.bc9fe70476",
+    "nodeId": "legacy.bc9fe70476",
+    "text": "混合键合、临时键合/解键合、晶圆减薄切割、植球回流与塑封。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.5ae22e2cc1",
+    "nodeId": "legacy.5ae22e2cc1",
+    "text": "自动测试向量、探针接触、分选、老化与可靠性测试。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.880dc7e8f1",
+    "nodeId": "legacy.880dc7e8f1",
+    "text": "单晶拉制、切磨抛、外延与SOI；控制缺陷、平整度与金属杂质。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.bca03a1b1f",
+    "nodeId": "legacy.bca03a1b1f",
+    "text": "树脂/光敏剂/PAG配方、曝光显影分辨率、线边缘粗糙度与缺陷控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.c844b9a97f",
+    "nodeId": "legacy.c844b9a97f",
+    "text": "超高纯气体合成/提纯、痕量杂质控制、包装容器与安全输送。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.c5bbe9f4e1",
+    "nodeId": "legacy.c5bbe9f4e1",
+    "text": "纳米磨料与添加剂配方、抛光垫孔隙/硬度、选择比与缺陷控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.a948dc9ccd",
+    "nodeId": "legacy.a948dc9ccd",
+    "text": "超净高纯提纯、痕量金属/颗粒控制、混配与包装。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f0223096dd",
+    "nodeId": "legacy.f0223096dd",
+    "text": "高纯金属/合金熔炼、晶粒取向控制、焊接与机加工。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.ea0b594dfb",
+    "nodeId": "legacy.ea0b594dfb",
+    "text": "高纯合成/提纯、挥发/热稳定性、金属杂质和颗粒控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.36b570809a",
+    "nodeId": "legacy.36b570809a",
+    "text": "石英基板、遮光膜/相移层、电子束直写、缺陷检测与修复。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.734a1a2df6",
+    "nodeId": "legacy.734a1a2df6",
+    "text": "超薄绝缘膜层压、激光微孔、精细线路电镀、翘曲与可靠性控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.fc3c4c4a01",
+    "nodeId": "legacy.fc3c4c4a01",
+    "text": "高纯金属拉丝、合金配方、直径均匀性与键合弧高控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.31de3a5a07",
+    "nodeId": "legacy.31de3a5a07",
+    "text": "低应力环氧/硅微粉填充、流动性、耐热、导热与低吸水率。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.ddda656312",
+    "nodeId": "legacy.ddda656312",
+    "text": "数字/模拟/验证/封装全流程算法、标准单元库、时序/功耗/DRC引擎。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.e30ee8592e",
+    "nodeId": "legacy.e30ee8592e",
+    "text": "可复用CPU/GPU/接口/存储PHY与Chiplet D2D协议和硅验证。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.08440500d9",
+    "nodeId": "legacy.08440500d9",
+    "text": "并行计算阵列、Tensor/矩阵核心、HBM显存接口、先进封装与软件栈。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.defcd0dc52",
+    "nodeId": "legacy.defcd0dc52",
+    "text": "面向矩阵/稀疏计算的定制架构、片上SRAM/NoC、量化引擎与编译协同。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.9053691747",
+    "nodeId": "legacy.9053691747",
+    "text": "低精度/稀疏推理、近存/存算架构、片上缓存和能效优化。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.397f4b5795",
+    "nodeId": "legacy.397f4b5795",
+    "text": "GPU/ASIC、HBM/CoWoS、VRM供电、冷板/风冷与高速接口集成。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.a256ecdd15",
+    "nodeId": "legacy.a256ecdd15",
+    "text": "高性能通用核、乱序执行、多级缓存、DDR/PCIe/CXL与多路互联。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.fed0bcbe98",
+    "nodeId": "legacy.fed0bcbe98",
+    "text": "网络/存储/虚拟化卸载、可编程数据面、安全/加密加速与PCIe/CXL。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.cbe6b4021a",
+    "nodeId": "legacy.cbe6b4021a",
+    "text": "高吞吐交换矩阵、SerDes、包缓存/路由调度、遥测与拥塞控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.87d2449834",
+    "nodeId": "legacy.87d2449834",
+    "text": "以太网/IB控制器、RDMA卸载、可编程数据面、PHY/Retimer和光/电接口。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f905673eb1",
+    "nodeId": "legacy.f905673eb1",
+    "text": "异构NPU/ISP、功能安全、功耗管理、传感器融合与车规可靠性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.bcf6256a7e",
+    "nodeId": "legacy.bcf6256a7e",
+    "text": "晶圆代工、光罩、良率提升、先进封装协同与客户IP导入。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.7110bbed70",
+    "nodeId": "legacy.7110bbed70",
+    "text": "FinFET/GAA、高k金属栅、EUV多重图形、铜/钴互连、背面供电。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.7a2251b5e4",
+    "nodeId": "legacy.7a2251b5e4",
+    "text": "BCD/模拟/射频/功率/MEMS/CIS等特色工艺与差异化器件。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.hardware.2802027a10",
+    "nodeId": "legacy.hardware.2802027a10",
+    "text": "2.5D CoWoS、3D混合键合、Chiplet异构集成、KGD与系统级测试。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.hardware.f0f72e2213",
+    "nodeId": "legacy.hardware.f0f72e2213",
+    "text": "DRAM/NAND架构、先进制程与堆叠、控制器/接口、封装与系统集成。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.838f7cc0b7",
+    "nodeId": "legacy.838f7cc0b7",
+    "text": "DRAM晶粒TSV、多层堆叠键合、base die/PHY与CoWoS异构集成。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.8a77b12b99",
+    "nodeId": "legacy.8a77b12b99",
+    "text": "高速DDR5/3D DRAM、RCD/DB、PMIC、低功耗与信号完整性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f3d463d61f",
+    "nodeId": "legacy.f3d463d61f",
+    "text": "NAND/控制器/FTL固件、LDPC纠错、掉电保护与PCIe/NVMe性能。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.bfdd5ef880",
+    "nodeId": "legacy.bfdd5ef880",
+    "text": "磁头/盘片介质、磁记录密度、主轴/伺服控制、氦气密封与近线可靠性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.system.dbc37b3815",
+    "nodeId": "legacy.system.dbc37b3815",
+    "text": "GPU/CPU/高速互联/液冷/电源系统级集成与机柜级散热、供电和可维护性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.7c1cb496cf",
+    "nodeId": "legacy.7c1cb496cf",
+    "text": "面向云厂商的定制设计、整机/整柜集成、供应链与规模制造。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.9fb6516359",
+    "nodeId": "legacy.9fb6516359",
+    "text": "企业级AI服务器产品、整机验证、集群交付与全球服务。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.3ca61a04f3",
+    "nodeId": "legacy.3ca61a04f3",
+    "text": "高多层/高密度互连、低损耗基材、背钻、阻抗和信号完整性控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.e56be542d5",
+    "nodeId": "legacy.e56be542d5",
+    "text": "低Dk/Df树脂、低轮廓铜箔、玻纤布与层压，控制载板/PCB传输损耗。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f9895b54ee",
+    "nodeId": "legacy.f9895b54ee",
+    "text": "超低轮廓铜箔的晶粒/表面处理、结合力、导电率与高速信号损耗控制。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.9121d60e7a",
+    "nodeId": "legacy.9121d60e7a",
+    "text": "高速差分传输、屏蔽/均衡/重定时，低损耗线缆与连接器组件。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.6b488ec866",
+    "nodeId": "legacy.6b488ec866",
+    "text": "高速差分端子、屏蔽结构、阻抗匹配、signal integrity与可靠插拔。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.a41072aa29",
+    "nodeId": "legacy.a41072aa29",
+    "text": "PFC/LLC拓扑、SiC/GaN器件、磁性元件、数字控制与高效率高功率密度。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.2f45d3505d",
+    "nodeId": "legacy.2f45d3505d",
+    "text": "电芯/BMS、充放电管理、热管理和机柜级备电切换。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.ba957bb343",
+    "nodeId": "legacy.ba957bb343",
+    "text": "高比表面积电极、电解液、低ESR与均压监控。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f9459b32fd",
+    "nodeId": "legacy.f9459b32fd",
+    "text": "高压直流变换、母线/固态保护、绝缘监测、BBU/储能协同与配电架构。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.46935c8653",
+    "nodeId": "legacy.46935c8653",
+    "text": "冷板/CDU/歧管/UQD从芯片到机柜的传热路径、流量分配与泄漏监控。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.16eeb31bb0",
+    "nodeId": "legacy.16eeb31bb0",
+    "text": "微通道流道设计、铜/铝导热、界面材料TIM、钎焊密封和压降平衡。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.badb94651c",
+    "nodeId": "legacy.badb94651c",
+    "text": "板换、循环泵、温控阀、过滤/储液与泄漏检测；一次侧/二次侧隔离。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.ef7490700e",
+    "nodeId": "legacy.ef7490700e",
+    "text": "无滴漏阀芯、耐压耐温密封、快速插拔与可靠性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.8af7f1624f",
+    "nodeId": "legacy.8af7f1624f",
+    "text": "单相/两相冷却液、槽体循环、换热/过滤、材料兼容与密封。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.8c474472aa",
+    "nodeId": "legacy.8c474472aa",
+    "text": "高吞吐交换ASIC、无损网络/拥塞控制、光/电I/O与网络遥测。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.2b22b7353a",
+    "nodeId": "legacy.2b22b7353a",
+    "text": "激光器/TOSA、Driver、TIA、DSP/CDR与800G/1.6T高速封装。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f5f31c0d56",
+    "nodeId": "legacy.f5f31c0d56",
+    "text": "DFB/EML/VCSEL外延、波长/温度稳定、高速调制与可靠性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.6ef56322b6",
+    "nodeId": "legacy.6ef56322b6",
+    "text": "硅光PIC/EIC、外置激光源、光纤耦合、共封装散热与测试。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.39adebb59a",
+    "nodeId": "legacy.39adebb59a",
+    "text": "光纤预制棒/拉丝、低损耗/弯曲不敏感、光缆护套与连接器。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.b496dec34a",
+    "nodeId": "legacy.b496dec34a",
+    "text": "以太网/IB、RDMA、PCIe/CXL、SerDes与可编程卸载。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.886c43dd71",
+    "nodeId": "legacy.886c43dd71",
+    "text": "AC-DC/DC-AC变换、旁路切换、并机/监控与电池/储能管理。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f30e3641db",
+    "nodeId": "legacy.f30e3641db",
+    "text": "电芯/PCS/BMS/EMS、热管理、消防与电网互动。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.462b357121",
+    "nodeId": "legacy.462b357121",
+    "text": "柴油机/发电机、ATS切换、燃油/进排风/降噪与并机。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.db03347531",
+    "nodeId": "legacy.db03347531",
+    "text": "高压变压器/开关柜/继电保护、无功补偿与数据中心接入。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.3ae409ed00",
+    "nodeId": "legacy.3ae409ed00",
+    "text": "MLIR/OpenXLA/TVM类多层IR、图优化、算子融合、自动调优与厂商工具链。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.5158ee4811",
+    "nodeId": "legacy.5158ee4811",
+    "text": "高性能GEMM/Attention/MoE/集合通信kernel与低精度数学库。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.28d52a8fcc",
+    "nodeId": "legacy.28d52a8fcc",
+    "text": "设备驱动、运行时、容器/设备插件、RDMA网络与固件/BMC接口。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.a8124c9f5d",
+    "nodeId": "legacy.a8124c9f5d",
+    "text": "GPU/CPU/网络性能追踪、Roofline分析、分布式瓶颈定位与基准测试。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f490b2d135",
+    "nodeId": "legacy.f490b2d135",
+    "text": "自动微分、计算图、混合精度、分布式原语与调试工具。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.e06d00f402",
+    "nodeId": "legacy.e06d00f402",
+    "text": "DP/FSDP/ZeRO、张量/流水/序列并行、通信压缩、Checkpoint与RLHF/微调。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.67955bf6e7",
+    "nodeId": "legacy.67955bf6e7",
+    "text": "连续批处理、PagedAttention/KV Cache、Prefill/Decode分离、投机解码与多卡并行。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.c2808db393",
+    "nodeId": "legacy.c2808db393",
+    "text": "PTQ/QAT、FP8/FP4/INT4、剪枝/蒸馏/稀疏化及ONNX/TensorRT图优化。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.1f0aad5932",
+    "nodeId": "legacy.1f0aad5932",
+    "text": "GPU裸金属/虚拟化、弹性调度、按需计费与全球数据中心网络。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.a3c59e6d44",
+    "nodeId": "legacy.a3c59e6d44",
+    "text": "K8s/Slurm/多集群调度、GPU共享、配额、抢占与可观测。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.731c6d211b",
+    "nodeId": "legacy.731c6d211b",
+    "text": "机柜租赁/托管、供电制冷、网络接入、运维自动化与PUE管理。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f746e33021",
+    "nodeId": "legacy.f746e33021",
+    "text": "模型托管、推理API、路由/网关、护栏、微调与评测服务。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.d15292894f",
+    "nodeId": "legacy.d15292894f",
+    "text": "采集/清洗/去重/脱敏、标注/合成、版本血缘与数据质量评估。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.1244ef6134",
+    "nodeId": "legacy.1244ef6134",
+    "text": "湖仓/对象存储、实时特征、向量检索与知识图谱。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.4ee2d75262",
+    "nodeId": "legacy.4ee2d75262",
+    "text": "向量索引/ANN、元数据过滤、混合检索、RAG与一致性/扩展性。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.3ddd8c30b8",
+    "nodeId": "legacy.3ddd8c30b8",
+    "text": "提示注入防护、内容安全、隐私计算/机密计算、模型越狱与合规审计。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.9c8e356862",
+    "nodeId": "legacy.9c8e356862",
+    "text": "质量/幻觉/引用评测、延迟吞吐/token成本监控、漂移与告警。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.f6d8871256",
+    "nodeId": "legacy.f6d8871256",
+    "text": "实验跟踪、超参搜索、模型注册、数据/提示词版本与评测报告。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.112713b214",
+    "nodeId": "legacy.112713b214",
+    "text": "数据/训练/评测流水线、模型CI/CD、灰度/AB/回滚与推理扩缩容。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.0f21b74b16",
+    "nodeId": "legacy.0f21b74b16",
+    "text": "模型/数据漂移、SLO故障恢复、成本配额、多租户与审计合规。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.model.b3b9660f86",
+    "nodeId": "legacy.model.b3b9660f86",
+    "text": "Transformer/MoE大规模预训练、长上下文、多模态、RLHF与推理增强。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.model.25fbd57654",
+    "nodeId": "legacy.model.25fbd57654",
+    "text": "行业语料/知识增强、领域微调/RAG、合规与可解释输出。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.model.1d74e52134",
+    "nodeId": "legacy.model.1d74e52134",
+    "text": "蒸馏/量化小模型、端侧NPU推理、隐私与低时延。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.model.e528ed42b3",
+    "nodeId": "legacy.model.e528ed42b3",
+    "text": "CV/语音/推荐/风控专用特征工程、模型压缩与在线推理。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.application.1295c17f87",
+    "nodeId": "legacy.application.1295c17f87",
+    "text": "任务规划、工具调用、记忆/状态、环境反馈与多步执行编排。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.49f88c7e86",
+    "nodeId": "legacy.49f88c7e86",
+    "text": "企业知识/RAG、流程自动化、工具集成、权限审计与人机协同。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.application.1733e1e0ea",
+    "nodeId": "legacy.application.1733e1e0ea",
+    "text": "行业Know-how、系统集成、数据治理、模型定制与交付运维。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.application.5938f09496",
+    "nodeId": "legacy.application.5938f09496",
+    "text": "软硬一体预集成：GPU/模型/推理平台/行业应用、开箱部署与运维。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  },
+  {
+    "id": "lead.tech.application.d65de9fc89",
+    "nodeId": "legacy.application.d65de9fc89",
+    "text": "端侧模型、传感器/芯片异构、低延迟、隐私与场景闭环。",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑技术摘要，未逐条附来源；作为待核验线索保留。"
+  }
+]

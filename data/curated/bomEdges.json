@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bom.system.cdu",
+    "parentId": "system.ai_dc_liquid_cooling",
+    "childId": "module.cdu",
+    "context": "机柜侧二次回路与设施侧一次回路之间",
+    "function": "隔离一次侧/二次侧，并承担循环、过滤、换热与监控。",
+    "criticality": "core",
+    "quantity": "按系统容量与冗余方案配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.gb48204.scope", "ev.vertiv.coolchip.components"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.system.cold_plate",
+    "parentId": "system.ai_dc_liquid_cooling",
+    "childId": "component.cold_plate",
+    "context": "芯片/加速模块级吸热端",
+    "function": "把高功耗芯片的热量传入循环冷却液。",
+    "criticality": "core",
+    "quantity": "按芯片、加速卡或节点散热设计配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.gb48204.scope", "ev.ocp.coldplate.scope"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.system.manifold",
+    "parentId": "system.ai_dc_liquid_cooling",
+    "childId": "component.manifold",
+    "context": "机柜内多个供回液支路的分配层",
+    "function": "向多个节点或冷板分配供液，并汇回升温后的冷却液。",
+    "criticality": "important",
+    "quantity": "按机柜与节点数量配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.gb48204.scope", "ev.staubli.uqd_manifold"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.system.uqd",
+    "parentId": "system.ai_dc_liquid_cooling",
+    "childId": "component.uqd_quick_disconnect",
+    "context": "节点、支路或机柜的可维护连接接口",
+    "function": "支持快速插拔，并在带液维护时降低泄漏风险。",
+    "criticality": "important",
+    "quantity": "按连接点与冗余接口设计配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.gb48204.scope", "ev.staubli.uqd_manifold"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.cdu.pump",
+    "parentId": "module.cdu",
+    "childId": "component.cdu_pump",
+    "context": "CDU二次侧冷却液回路",
+    "function": "提供冷却液循环所需流量与扬程。",
+    "criticality": "core",
+    "quantity": "因产品配置可能为单泵或双泵；具体以设计为准",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.brinkmann.pumps.sealless"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.cdu.plate_hx",
+    "parentId": "module.cdu",
+    "childId": "component.cdu_plate_heat_exchanger",
+    "context": "CDU一次侧与二次侧的隔离换热界面",
+    "function": "将机柜侧热量传递给设施侧，同时避免两侧流体混合。",
+    "criticality": "core",
+    "quantity": "按换热量、温差和冗余方案配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.vertiv.coolcenter.brazing", "ev.danfoss.portfolio"],
+    "reviewStatus": "stage3a_seed"
+  },
+  {
+    "id": "bom.cdu.filter",
+    "parentId": "module.cdu",
+    "childId": "component.cdu_filter",
+    "context": "CDU二次侧冷却液净化",
+    "function": "拦截冷却液中的颗粒和杂质，保护微通道、泵和换热器。",
+    "criticality": "important",
+    "quantity": "按CDU架构、流量和维护方案配置",
+    "substitutability": "unknown",
+    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.danfoss.portfolio"],
+    "reviewStatus": "stage3a_seed"
+  }
+]

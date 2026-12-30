@@ -1,0 +1,110 @@
+[
+  {
+    "id": "opp.cdu_pump_components.draft",
+    "title": "研究草案：CDU泵关键零件精密加工与检测配套",
+    "status": "draft_hypothesis",
+    "isConclusion": false,
+    "evidenceGrade": "D",
+    "summary": "这是一份用于演示“如何研究机会”的待验证草案，不是推荐项目。公开资料只能支持“CDU中可能配置泵”和“泵存在防泄漏/可靠性诉求”等背景；没有任何客户询价、订单、交期、质量事故或供应缺口证据。",
+    "targetNodeIds": ["component.cdu_pump"],
+    "categories": ["小型精密加工", "专业零部件配套", "检测、维修和技术服务"],
+    "customerHypothesis": "假设的下游包括CDU/液冷泵制造商、液冷系统集成商及其维修/备件渠道；尚未访谈或取得客户采购要求。",
+    "questions": {
+      "use": {
+        "text": "若方向成立，可能为CDU泵或维修替换提供部分金属精密加工件、密封相关零件和密封性检测配套。具体零件清单、图纸和用量未知；本平台不把轴、叶轮、机械密封等写成已证实BOM。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "customers": {
+        "text": "待验证的潜在客户类型：液冷泵厂商、CDU集成商、数据中心运维/备件服务商。未获得具体客户名称、联系人、采购额或样品订单。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "whyBuy": {
+        "text": "待访谈：客户是否因产能、交期、成本、精度、洁净度、密封可靠性或进口供应而愿意外购。当前没有采购理由的一手证据。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "existingSuppliers": {
+        "text": "公开资料能确认Brinkmann Pumps等厂商提供CDU泵，但并未披露其内部轴、叶轮、密封件等零件分别由谁供应；不能据此判断供应商集中或空白。",
+        "evidenceClass": "company_disclosure",
+        "evidenceIds": ["ev.brinkmann.pumps.sealless"]
+      },
+      "domesticInternational": {
+        "text": "目前只记录了部分国外泵厂商和液冷部件供应商的公开产品资料。国内同类厂商、零件配套企业和区域分布尚未系统检索，不能写成“国外垄断”。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "demandEvidence": {
+        "text": "仅有一条行业观察：AI机架功率密度提升推动液冷需求。它支持“液冷值得研究”的方向性判断，但不能证明CDU泵零件的具体市场增长、客户预算或采购量。",
+        "evidenceClass": "industry_estimate",
+        "evidenceIds": ["ev.hpcwire.rack_power"]
+      },
+      "supplyEvidence": {
+        "text": "未检索到可核实的交期拉长、断供、质量投诉或产能不足数据；目前不能判断供应链存在短缺或质量缺口。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "barriers": {
+        "text": "待验证的门槛可能包括：尺寸/形位公差、表面与洁净度、材料兼容、耐压与泄漏率、批量一致性、客户审厂。具体标准需拿到客户图纸和技术协议。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": ["ev.wayeal.helium_leak"]
+      },
+      "resources": {
+        "text": "若做精密加工需CNC等设备、检测与清洗能力、质量体系和技术人员；若做检测服务需相应仪器与资质。设备数量、资金投入与人才要求尚未估算。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "certifications": {
+        "text": "待向客户确认：质量体系、材料合规、环境/职业健康、耐压/泄漏测试和供应商审核要求。本阶段不宣称任何具体认证已经是该行业的强制门槛。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "substitution": {
+        "text": "技术路线风险：无密封泵、不同泵结构、不同快接方案或浸没式路线都可能改变特定零件的需求。已有资料只说明无密封泵是备选路线之一，不能预测其对零件市场的实际替代比例。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": ["ev.brinkmann.pumps.sealless", "ev.vertiv.coolcenter.components"]
+      },
+      "smallBusinessFit": {
+        "text": "假设小型企业可能从单一精密零件、工装治具或检漏配套切入，但客户导入周期、质量责任、资金和资质可能成为障碍。是否适合小企业目前无法判定。",
+        "evidenceClass": "unverified_hypothesis",
+        "evidenceIds": []
+      },
+      "entryModes": {
+        "text": "待验证的进入方式：为现有泵/CDU厂商做专业零件代工或精密加工配套、提供密封性检测服务，或从维修备件切入。自主品牌整机面对更长的验证周期和更强资本要求；不建议在证据不足时直接投入。",
+        "evidenceClass": "reasoned_inference",
+        "evidenceIds": ["ev.brinkmann.pumps.sealless", "ev.wayeal.helium_leak"]
+      }
+    },
+    "assumptions": [
+      {
+        "id": "a1",
+        "text": "CDU泵厂商会把部分精密零件或检测工序外包，而不是全部自制。",
+        "validationMethod": "访谈3–5家泵/CDU厂商采购与研发，获取自制/外购清单及打样要求。",
+        "status": "unverified"
+      },
+      {
+        "id": "a2",
+        "text": "目标客户对交付、成本、精度或可靠性存在可量化且尚未被现有供应商满足的痛点。",
+        "validationMethod": "要求客户提供历史不良、交期、报价对比或询盘记录；不能只采信口头抱怨。",
+        "status": "unverified"
+      },
+      {
+        "id": "a3",
+        "text": "小型企业能在合理设备投入下达到所需质量与批量一致性。",
+        "validationMethod": "以真实图纸做工艺评审、样品试制、泄漏测试与成本核算。",
+        "status": "unverified"
+      }
+    ],
+    "nextValidation": [
+      "先确认研究对象：向行业工程师取得一张可公开讨论的泵级零件清单，区分已证实BOM与猜测。",
+      "做客户访谈：至少3–5家目标客户，记录采购量、现有供应商、价格、交期、质量指标与导入流程。",
+      "验证需求证据：索取可追溯的询价、订单、装机量或备件消耗数据，不接受无来源市场规模。",
+      "验证供应缺口：查交期记录、质量投诉、海关/招投标或供应商交付数据，同时记录反方证据。",
+      "在有任何资本投入前，完成小样试制、检测报告与单位经济性测算。"
+    ],
+    "evidenceIds": ["ev.hpcwire.rack_power", "ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components", "ev.brinkmann.pumps.sealless", "ev.wayeal.helium_leak"],
+    "counterEvidenceIds": [],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  }
+]

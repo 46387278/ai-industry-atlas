@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ai-research/schema/knowledge.schema.json",
+  "title": "AI产业研究工作台 · 阶段三A数据快照",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "nodes",
+    "relations",
+    "bomEdges",
+    "companies",
+    "offerings",
+    "techRoutes",
+    "marketSignals",
+    "evidence",
+    "sources",
+    "opportunities",
+    "learningPaths"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "0.1" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "nodes": { "type": "array", "items": { "$ref": "#/$defs/node" } },
+    "relations": { "type": "array", "items": { "$ref": "#/$defs/relation" } },
+    "bomEdges": { "type": "array", "items": { "$ref": "#/$defs/bomEdge" } },
+    "companies": { "type": "array", "items": { "$ref": "#/$defs/company" } },
+    "offerings": { "type": "array", "items": { "$ref": "#/$defs/offering" } },
+    "techRoutes": { "type": "array", "items": { "$ref": "#/$defs/techRoute" } },
+    "marketSignals": { "type": "array", "items": { "$ref": "#/$defs/marketSignal" } },
+    "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "opportunities": { "type": "array", "items": { "$ref": "#/$defs/opportunity" } },
+    "learningPaths": { "type": "array", "items": { "$ref": "#/$defs/learningPath" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]+$" },
+    "dateTime": { "type": "string", "format": "date-time" },
+    "refs": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true },
+    "nodeKind": {
+      "enum": ["industry", "application", "scenario", "product", "system", "subsystem", "module", "component", "material", "process", "equipment", "inspection"]
+    },
+    "evidenceClass": {
+      "enum": ["fact_primary", "company_disclosure", "industry_estimate", "reasoned_inference", "unverified_hypothesis"]
+    },
+    "reviewStatus": {
+      "enum": ["stage3a_seed", "in_review", "source_linked", "legacy_unverified", "rejected"]
+    },
+    "node": {
+      "type": "object",
+      "required": ["id", "name", "kind", "what", "problem", "whyAI", "reviewStatus", "evidenceIds", "updatedAt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "kind": { "$ref": "#/$defs/nodeKind" },
+        "what": { "type": "string", "minLength": 1 },
+        "problem": { "type": "string", "minLength": 1 },
+        "whyAI": { "type": "string", "minLength": 1 },
+        "analogy": { "type": "string" },
+        "keyTech": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "maturity": { "enum": ["unknown", "concept", "research", "commercial", "mass_production"] },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "updatedAt": { "$ref": "#/$defs/dateTime" }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["id", "from", "to", "type", "description", "evidenceIds", "confidence", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "from": { "$ref": "#/$defs/id" },
+        "to": { "$ref": "#/$defs/id" },
+        "type": { "enum": ["classified_as", "bom_uses", "used_in", "requires_material", "made_by_process", "process_uses_equipment", "inspection_for", "supplies", "sold_to", "substitutes", "competes_with", "depends_on", "learn_next"] },
+        "description": { "type": "string" },
+        "context": { "type": "string" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "confidence": { "enum": ["high", "medium", "low", "hypothesis"] },
+        "status": { "enum": ["draft", "source_linked", "reviewed", "legacy_unverified"] }
+      }
+    },
+    "bomEdge": {
+      "type": "object",
+      "required": ["id", "parentId", "childId", "context", "function", "criticality", "quantity", "substitutability", "evidenceIds", "reviewStatus"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "parentId": { "$ref": "#/$defs/id" },
+        "childId": { "$ref": "#/$defs/id" },
+        "context": { "type": "string" },
+        "function": { "type": "string", "minLength": 1 },
+        "criticality": { "enum": ["core", "important", "general", "unknown"] },
+        "quantity": { "type": ["string", "null"] },
+        "substitutability": { "enum": ["low", "medium", "high", "unknown"] },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      }
+    },
+    "company": {
+      "type": "object",
+      "required": ["id", "name", "role", "reviewStatus", "evidenceIds", "updatedAt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "shortName": { "type": "string" },
+        "region": { "type": "string" },
+        "website": { "type": "string" },
+        "role": { "type": "string" },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "updatedAt": { "$ref": "#/$defs/dateTime" }
+      }
+    },
+    "offering": {
+      "type": "object",
+      "required": ["id", "companyId", "nodeId", "role", "scope", "productLine", "evidenceIds", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "companyId": { "$ref": "#/$defs/id" },
+        "nodeId": { "$ref": "#/$defs/id" },
+        "role": { "enum": ["manufacturer", "supplier", "component_supplier", "technology_provider", "inspection_service"] },
+        "scope": { "enum": ["global", "China", "unknown"] },
+        "productLine": { "type": "string" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "status": { "enum": ["draft", "source_linked", "reviewed"] }
+      }
+    },
+    "techRoute": {
+      "type": "object",
+      "required": ["id", "name", "description", "nodeIds", "evidenceIds", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "nodeIds": { "$ref": "#/$defs/refs" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "status": { "enum": ["draft", "source_linked", "reviewed"] }
+      }
+    },
+    "marketSignal": {
+      "type": "object",
+      "required": ["id", "nodeId", "title", "signalType", "valueText", "period", "geography", "evidenceIds", "reviewStatus"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "nodeId": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "signalType": { "enum": ["demand_driver", "market_size", "shortage", "lead_time", "quality_issue"] },
+        "valueText": { "type": "string" },
+        "period": { "type": "string" },
+        "geography": { "type": "string" },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "reviewStatus": { "$ref": "#/$defs/reviewStatus" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["id", "evidenceClass", "statement", "subjectIds", "sourceId", "locator", "asOf", "retrievedAt", "confidence"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "evidenceClass": { "$ref": "#/$defs/evidenceClass" },
+        "statement": { "type": "string", "minLength": 1 },
+        "subjectIds": { "$ref": "#/$defs/refs" },
+        "sourceId": { "$ref": "#/$defs/id" },
+        "locator": { "type": "string" },
+        "asOf": { "type": ["string", "null"] },
+        "retrievedAt": { "$ref": "#/$defs/dateTime" },
+        "confidence": { "enum": ["high", "medium", "low"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "title", "publisher", "sourceType", "url", "publishedAt", "accessedAt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "publisher": { "type": "string" },
+        "sourceType": { "enum": ["official_standard", "company_technical_document", "company_article", "company_product_page", "industry_body", "media_article", "other"] },
+        "url": { "type": "string" },
+        "publishedAt": { "type": ["string", "null"] },
+        "accessedAt": { "$ref": "#/$defs/dateTime" },
+        "notes": { "type": "string" }
+      }
+    },
+    "opportunityAnswer": {
+      "type": "object",
+      "required": ["text", "evidenceClass", "evidenceIds"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "evidenceClass": { "$ref": "#/$defs/evidenceClass" },
+        "evidenceIds": { "$ref": "#/$defs/refs" }
+      }
+    },
+    "opportunity": {
+      "type": "object",
+      "required": ["id", "title", "status", "isConclusion", "evidenceGrade", "summary", "targetNodeIds", "categories", "customerHypothesis", "questions", "assumptions", "nextValidation", "evidenceIds", "counterEvidenceIds", "updatedAt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "status": { "enum": ["draft_hypothesis", "researching", "validated_for_pilot", "rejected"] },
+        "isConclusion": { "type": "boolean" },
+        "evidenceGrade": { "enum": ["A", "B", "C", "D"] },
+        "summary": { "type": "string" },
+        "targetNodeIds": { "$ref": "#/$defs/refs" },
+        "categories": {
+          "type": "array",
+          "items": { "enum": ["大型资本密集型", "中型专业制造", "小型精密加工", "专业零部件配套", "材料及工艺创新", "检测、维修和技术服务"] }
+        },
+        "customerHypothesis": { "type": "string" },
+        "questions": {
+          "type": "object",
+          "required": ["use", "customers", "whyBuy", "existingSuppliers", "domesticInternational", "demandEvidence", "supplyEvidence", "barriers", "resources", "certifications", "substitution", "smallBusinessFit", "entryModes"],
+          "properties": {
+            "use": { "$ref": "#/$defs/opportunityAnswer" },
+            "customers": { "$ref": "#/$defs/opportunityAnswer" },
+            "whyBuy": { "$ref": "#/$defs/opportunityAnswer" },
+            "existingSuppliers": { "$ref": "#/$defs/opportunityAnswer" },
+            "domesticInternational": { "$ref": "#/$defs/opportunityAnswer" },
+            "demandEvidence": { "$ref": "#/$defs/opportunityAnswer" },
+            "supplyEvidence": { "$ref": "#/$defs/opportunityAnswer" },
+            "barriers": { "$ref": "#/$defs/opportunityAnswer" },
+            "resources": { "$ref": "#/$defs/opportunityAnswer" },
+            "certifications": { "$ref": "#/$defs/opportunityAnswer" },
+            "substitution": { "$ref": "#/$defs/opportunityAnswer" },
+            "smallBusinessFit": { "$ref": "#/$defs/opportunityAnswer" },
+            "entryModes": { "$ref": "#/$defs/opportunityAnswer" }
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "text", "validationMethod", "status"],
+            "properties": {
+              "id": { "type": "string" },
+              "text": { "type": "string" },
+              "validationMethod": { "type": "string" },
+              "status": { "enum": ["unverified", "supports", "contradicts"] }
+            }
+          }
+        },
+        "nextValidation": { "type": "array", "items": { "type": "string" } },
+        "evidenceIds": { "$ref": "#/$defs/refs" },
+        "counterEvidenceIds": { "$ref": "#/$defs/refs" },
+        "updatedAt": { "$ref": "#/$defs/dateTime" }
+      }
+    },
+    "learningStep": {
+      "type": "object",
+      "required": ["order", "nodeId", "headline", "what", "problem", "whyAI", "analogy", "nextQuestion"],
+      "properties": {
+        "order": { "type": "integer", "minimum": 1 },
+        "nodeId": { "$ref": "#/$defs/id" },
+        "headline": { "type": "string" },
+        "what": { "type": "string" },
+        "problem": { "type": "string" },
+        "whyAI": { "type": "string" },
+        "analogy": { "type": "string" },
+        "nextQuestion": { "type": "string" }
+      }
+    },
+    "learningPath": {
+      "type": "object",
+      "required": ["id", "title", "eyebrow", "description", "estimatedMinutes", "accent", "steps", "updatedAt"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "eyebrow": { "type": "string" },
+        "description": { "type": "string" },
+        "estimatedMinutes": { "type": "integer", "minimum": 1 },
+        "accent": { "type": "string" },
+        "steps": { "type": "array", "items": { "$ref": "#/$defs/learningStep" }, "minItems": 1 },
+        "updatedAt": { "$ref": "#/$defs/dateTime" }
+      }
+    }
+  }
+}

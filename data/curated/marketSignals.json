@@ -1,0 +1,13 @@
+[
+  {
+    "id": "sig.ai_rack_density",
+    "nodeId": "system.ai_dc_liquid_cooling",
+    "title": "功率密度提升推动液冷需求（行业观察）",
+    "signalType": "demand_driver",
+    "valueText": "媒体转述行业人士：典型机架约2–5kW，高密度约10–30kW，AI场景约100kW并不罕见。",
+    "period": "2026-03",
+    "geography": "全球（媒体观察）",
+    "evidenceIds": ["ev.hpcwire.rack_power"],
+    "reviewStatus": "stage3a_seed"
+  }
+]

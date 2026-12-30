@@ -1,0 +1,79 @@
+[
+  {
+    "id": "co.vertiv",
+    "name": "Vertiv Holdings Co",
+    "shortName": "Vertiv 维谛技术",
+    "region": "美国",
+    "website": "https://www.vertiv.com/",
+    "role": "数据中心关键基础设施与液冷/CDU供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.vertiv.coolchip.components", "ev.vertiv.coolcenter.components"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.danfoss",
+    "name": "Danfoss A/S",
+    "shortName": "Danfoss 丹佛斯",
+    "region": "丹麦",
+    "website": "https://www.danfoss.com/",
+    "role": "热管理、阀件、传感器与能效部件供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.danfoss.portfolio"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.staubli",
+    "name": "Stäubli International AG",
+    "shortName": "Stäubli 史陶比尔",
+    "region": "瑞士",
+    "website": "https://www.staubli.com/",
+    "role": "流体连接器与液冷快速接头供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.staubli.uqd_manifold"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.wieland",
+    "name": "Wieland Group",
+    "shortName": "Wieland 维兰德",
+    "region": "德国",
+    "website": "https://wieland.com/",
+    "role": "铜及铜合金加工、电子冷却冷板供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.wieland.coldplate.process"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.brinkmann",
+    "name": "Brinkmann Pumps",
+    "shortName": "Brinkmann Pumps",
+    "region": "德国",
+    "website": "https://www.brinkmannpumps.de/",
+    "role": "CDU及工业泵供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.brinkmann.pumps.sealless"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.wayeal",
+    "name": "安徽皖仪科技股份有限公司",
+    "shortName": "皖仪科技",
+    "region": "中国",
+    "website": "https://www.wayeal.com.cn/",
+    "role": "分析检测仪器、密封性检测方案供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.wayeal.helium_leak"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  },
+  {
+    "id": "co.lucasmilhaupt",
+    "name": "Lucas Milhaupt",
+    "shortName": "Lucas Milhaupt 鲁科斯",
+    "region": "美国",
+    "website": "https://lucasmilhaupt.com/",
+    "role": "钎焊材料与工艺方案供应商",
+    "reviewStatus": "stage3a_seed",
+    "evidenceIds": ["ev.lucas.brazing.coldplate"],
+    "updatedAt": "2026-12-30T20:55:00+08:00"
+  }
+]

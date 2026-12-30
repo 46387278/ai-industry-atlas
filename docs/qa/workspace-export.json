@@ -1,0 +1,23 @@
+{
+  "exportedAt": "2026-12-30T13:07:39.197Z",
+  "format": "laminar-workspace-v1",
+  "favorites": [
+    "legacy.hardware.2e45137899"
+  ],
+  "marks": {
+    "legacy.hardware.2e45137899": "verify"
+  },
+  "researchList": [
+    "legacy.hardware.2e45137899"
+  ],
+  "compare": [
+    "legacy.hardware.2e45137899",
+    "module.cdu",
+    "co.wayeal"
+  ],
+  "completedSteps": {
+    "path.prompt_to_power": [
+      1
+    ]
+  }
+}

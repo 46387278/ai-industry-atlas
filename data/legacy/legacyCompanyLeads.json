@@ -1,0 +1,1848 @@
+[
+  {
+    "id": "lead.company.hardware.2e45137899",
+    "nodeId": "legacy.hardware.2e45137899",
+    "kind": "top3",
+    "companies": [
+      "Applied Materials",
+      "ASML",
+      "Lam Research"
+    ],
+    "china": [
+      "北方华创",
+      "中微公司",
+      "盛美上海"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.6cf47837e8",
+    "nodeId": "legacy.6cf47837e8",
+    "kind": "top3",
+    "companies": [
+      "ASML",
+      "Canon",
+      "Nikon"
+    ],
+    "china": [
+      "上海微电子装备（SMEE）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.085d1266b3",
+    "nodeId": "legacy.085d1266b3",
+    "kind": "top3",
+    "companies": [
+      "Lam Research",
+      "Tokyo Electron",
+      "Applied Materials"
+    ],
+    "china": [
+      "中微公司",
+      "北方华创"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.5af869c48b",
+    "nodeId": "legacy.5af869c48b",
+    "kind": "top3",
+    "companies": [
+      "Applied Materials",
+      "Lam Research",
+      "Tokyo Electron"
+    ],
+    "china": [
+      "北方华创",
+      "拓荆科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.1bf5b5e485",
+    "nodeId": "legacy.1bf5b5e485",
+    "kind": "rep",
+    "companies": [
+      "Applied Materials",
+      "Axcelis",
+      "住友重机械离子技术"
+    ],
+    "china": [
+      "中科信"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.7c5fe9b30d",
+    "nodeId": "legacy.7c5fe9b30d",
+    "kind": "top3",
+    "companies": [
+      "Applied Materials",
+      "Ebara",
+      "Okamoto"
+    ],
+    "china": [
+      "华海清科"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.1f88a7241c",
+    "nodeId": "legacy.1f88a7241c",
+    "kind": "top3",
+    "companies": [
+      "SCREEN",
+      "Tokyo Electron",
+      "Lam Research"
+    ],
+    "china": [
+      "盛美上海",
+      "北方华创"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.4facdccd3f",
+    "nodeId": "legacy.4facdccd3f",
+    "kind": "rep",
+    "companies": [
+      "Tokyo Electron",
+      "Applied Materials",
+      "Kokusai Electric"
+    ],
+    "china": [
+      "北方华创",
+      "屹唐半导体"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.d4829a1908",
+    "nodeId": "legacy.d4829a1908",
+    "kind": "top3",
+    "companies": [
+      "KLA",
+      "ASML",
+      "Applied Materials"
+    ],
+    "china": [
+      "中科飞测",
+      "精测电子"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.bc9fe70476",
+    "nodeId": "legacy.bc9fe70476",
+    "kind": "rep",
+    "companies": [
+      "ASMPT",
+      "BESI",
+      "EV Group"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.5ae22e2cc1",
+    "nodeId": "legacy.5ae22e2cc1",
+    "kind": "top3",
+    "companies": [
+      "Advantest",
+      "Teradyne",
+      "Tokyo Seimitsu"
+    ],
+    "china": [
+      "长川科技",
+      "华峰测控"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.880dc7e8f1",
+    "nodeId": "legacy.880dc7e8f1",
+    "kind": "top3",
+    "companies": [
+      "信越化学（Shin-Etsu）",
+      "SUMCO",
+      "GlobalWafers"
+    ],
+    "china": [
+      "沪硅产业",
+      "TCL中环"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.bca03a1b1f",
+    "nodeId": "legacy.bca03a1b1f",
+    "kind": "rep",
+    "companies": [
+      "JSR",
+      "TOK",
+      "信越化学"
+    ],
+    "china": [
+      "彤程新材",
+      "南大光电",
+      "晶瑞电材"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.c844b9a97f",
+    "nodeId": "legacy.c844b9a97f",
+    "kind": "top3",
+    "companies": [
+      "Linde",
+      "Air Liquide",
+      "Air Products"
+    ],
+    "china": [
+      "华特气体",
+      "金宏气体"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.c5bbe9f4e1",
+    "nodeId": "legacy.c5bbe9f4e1",
+    "kind": "rep",
+    "companies": [
+      "Entegris（CMC Materials）",
+      "DuPont",
+      "Fujifilm"
+    ],
+    "china": [
+      "安集科技",
+      "鼎龙股份"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.a948dc9ccd",
+    "nodeId": "legacy.a948dc9ccd",
+    "kind": "rep",
+    "companies": [
+      "BASF",
+      "Mitsubishi Chemical",
+      "Stella Chemifa"
+    ],
+    "china": [
+      "江化微",
+      "晶瑞电材",
+      "兴发集团"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f0223096dd",
+    "nodeId": "legacy.f0223096dd",
+    "kind": "rep",
+    "companies": [
+      "JX Metals",
+      "Honeywell",
+      "ULVAC"
+    ],
+    "china": [
+      "江丰电子",
+      "有研新材"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.ea0b594dfb",
+    "nodeId": "legacy.ea0b594dfb",
+    "kind": "rep",
+    "companies": [
+      "Merck KGaA",
+      "Air Liquide",
+      "DNF"
+    ],
+    "china": [
+      "雅克科技",
+      "南大光电"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.36b570809a",
+    "nodeId": "legacy.36b570809a",
+    "kind": "top3",
+    "companies": [
+      "Photronics",
+      "Toppan",
+      "DNP"
+    ],
+    "china": [
+      "清溢光电",
+      "路维光电"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.734a1a2df6",
+    "nodeId": "legacy.734a1a2df6",
+    "kind": "rep",
+    "companies": [
+      "Ibiden",
+      "Shinko Electric",
+      "Unimicron"
+    ],
+    "china": [
+      "兴森科技",
+      "深南电路"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.fc3c4c4a01",
+    "nodeId": "legacy.fc3c4c4a01",
+    "kind": "rep",
+    "companies": [
+      "田中贵金属",
+      "Heraeus",
+      "住友金属矿山"
+    ],
+    "china": [
+      "招金励福"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.31de3a5a07",
+    "nodeId": "legacy.31de3a5a07",
+    "kind": "rep",
+    "companies": [
+      "住友电木",
+      "Resonac",
+      "京瓷"
+    ],
+    "china": [
+      "华海诚科"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.ddda656312",
+    "nodeId": "legacy.ddda656312",
+    "kind": "top3",
+    "companies": [
+      "Synopsys",
+      "Cadence",
+      "Siemens EDA"
+    ],
+    "china": [
+      "华大九天",
+      "概伦电子",
+      "广立微"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.e30ee8592e",
+    "nodeId": "legacy.e30ee8592e",
+    "kind": "top3",
+    "companies": [
+      "Arm",
+      "Synopsys",
+      "Cadence"
+    ],
+    "china": [
+      "芯原股份"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.08440500d9",
+    "nodeId": "legacy.08440500d9",
+    "kind": "top3",
+    "companies": [
+      "NVIDIA",
+      "AMD",
+      "Intel"
+    ],
+    "china": [
+      "海光信息",
+      "景嘉微"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.defcd0dc52",
+    "nodeId": "legacy.defcd0dc52",
+    "kind": "rep",
+    "companies": [
+      "Broadcom",
+      "Marvell",
+      "Alchip"
+    ],
+    "china": [
+      "寒武纪",
+      "海光信息"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.9053691747",
+    "nodeId": "legacy.9053691747",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA",
+      "Cerebras",
+      "Groq"
+    ],
+    "china": [
+      "寒武纪",
+      "燧原科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.397f4b5795",
+    "nodeId": "legacy.397f4b5795",
+    "kind": "top3",
+    "companies": [
+      "NVIDIA",
+      "AMD",
+      "Intel"
+    ],
+    "china": [
+      "华为昇腾",
+      "寒武纪"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.a256ecdd15",
+    "nodeId": "legacy.a256ecdd15",
+    "kind": "rep",
+    "companies": [
+      "Intel",
+      "AMD",
+      "Arm"
+    ],
+    "china": [
+      "海光信息",
+      "龙芯中科",
+      "飞腾"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.fed0bcbe98",
+    "nodeId": "legacy.fed0bcbe98",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA",
+      "AMD",
+      "Intel"
+    ],
+    "china": [
+      "中科驭数",
+      "云豹智能"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.cbe6b4021a",
+    "nodeId": "legacy.cbe6b4021a",
+    "kind": "top3",
+    "companies": [
+      "Broadcom",
+      "NVIDIA（Mellanox）",
+      "Marvell"
+    ],
+    "china": [
+      "盛科通信"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.87d2449834",
+    "nodeId": "legacy.87d2449834",
+    "kind": "rep",
+    "companies": [
+      "Intel",
+      "NVIDIA",
+      "AMD"
+    ],
+    "china": [
+      "云豹智能",
+      "中科驭数"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f905673eb1",
+    "nodeId": "legacy.f905673eb1",
+    "kind": "rep",
+    "companies": [
+      "Qualcomm",
+      "MediaTek",
+      "NVIDIA"
+    ],
+    "china": [
+      "地平线",
+      "黑芝麻智能"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.bcf6256a7e",
+    "nodeId": "legacy.bcf6256a7e",
+    "kind": "top3",
+    "companies": [
+      "TSMC",
+      "Samsung Foundry",
+      "SMIC"
+    ],
+    "china": [
+      "中芯国际",
+      "华虹半导体"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.7110bbed70",
+    "nodeId": "legacy.7110bbed70",
+    "kind": "top3",
+    "companies": [
+      "TSMC",
+      "Samsung Foundry",
+      "Intel Foundry"
+    ],
+    "china": [
+      "中芯国际"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.7a2251b5e4",
+    "nodeId": "legacy.7a2251b5e4",
+    "kind": "rep",
+    "companies": [
+      "SMIC",
+      "UMC",
+      "GlobalFoundries"
+    ],
+    "china": [
+      "华虹半导体"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.hardware.2802027a10",
+    "nodeId": "legacy.hardware.2802027a10",
+    "kind": "top3",
+    "companies": [
+      "ASE 日月光",
+      "Amkor",
+      "JCET 长电科技"
+    ],
+    "china": [
+      "长电科技",
+      "通富微电",
+      "华天科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.hardware.f0f72e2213",
+    "nodeId": "legacy.hardware.f0f72e2213",
+    "kind": "top3",
+    "companies": [
+      "Samsung Electronics",
+      "SK hynix",
+      "Micron"
+    ],
+    "china": [
+      "长鑫存储",
+      "长江存储"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.838f7cc0b7",
+    "nodeId": "legacy.838f7cc0b7",
+    "kind": "top3",
+    "companies": [
+      "SK hynix",
+      "Samsung Electronics",
+      "Micron"
+    ],
+    "china": [
+      "长鑫存储"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.8a77b12b99",
+    "nodeId": "legacy.8a77b12b99",
+    "kind": "top3",
+    "companies": [
+      "Samsung Electronics",
+      "SK hynix",
+      "Micron"
+    ],
+    "china": [
+      "长鑫存储"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f3d463d61f",
+    "nodeId": "legacy.f3d463d61f",
+    "kind": "rep",
+    "companies": [
+      "Samsung Electronics",
+      "Solidigm",
+      "Micron"
+    ],
+    "china": [
+      "长江存储（致态）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.bfdd5ef880",
+    "nodeId": "legacy.bfdd5ef880",
+    "kind": "top3",
+    "companies": [
+      "Seagate",
+      "Western Digital",
+      "Toshiba"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.system.dbc37b3815",
+    "nodeId": "legacy.system.dbc37b3815",
+    "kind": "rep",
+    "companies": [
+      "Dell Technologies",
+      "HPE",
+      "Supermicro"
+    ],
+    "china": [
+      "浪潮信息",
+      "新华三",
+      "联想"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.7c1cb496cf",
+    "nodeId": "legacy.7c1cb496cf",
+    "kind": "rep",
+    "companies": [
+      "Foxconn 鸿海",
+      "Quanta 广达",
+      "Wiwynn 纬颖"
+    ],
+    "china": [
+      "工业富联"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.9fb6516359",
+    "nodeId": "legacy.9fb6516359",
+    "kind": "rep",
+    "companies": [
+      "Dell Technologies",
+      "HPE",
+      "Lenovo"
+    ],
+    "china": [
+      "浪潮信息"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.3ca61a04f3",
+    "nodeId": "legacy.3ca61a04f3",
+    "kind": "rep",
+    "companies": [
+      "沪电股份",
+      "深南电路",
+      "生益电子"
+    ],
+    "china": [],
+    "editorialBasis": "AI服务器高多层PCB公开供应链口径",
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.e56be542d5",
+    "nodeId": "legacy.e56be542d5",
+    "kind": "rep",
+    "companies": [
+      "Panasonic",
+      "Rogers",
+      "台光电子（EMC）"
+    ],
+    "china": [
+      "生益科技",
+      "南亚新材"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f9895b54ee",
+    "nodeId": "legacy.f9895b54ee",
+    "kind": "rep",
+    "companies": [
+      "三井金属",
+      "古河电工",
+      "Circuit Foil"
+    ],
+    "china": [
+      "铜冠铜箔",
+      "德福科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.9121d60e7a",
+    "nodeId": "legacy.9121d60e7a",
+    "kind": "rep",
+    "companies": [
+      "Amphenol",
+      "TE Connectivity",
+      "立讯精密"
+    ],
+    "china": [
+      "立讯精密",
+      "沃尔核材"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.6b488ec866",
+    "nodeId": "legacy.6b488ec866",
+    "kind": "top3",
+    "companies": [
+      "Amphenol",
+      "TE Connectivity",
+      "Molex"
+    ],
+    "china": [
+      "立讯精密",
+      "中航光电"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.a41072aa29",
+    "nodeId": "legacy.a41072aa29",
+    "kind": "rep",
+    "companies": [
+      "台达电子",
+      "光宝科技",
+      "群光电源"
+    ],
+    "china": [
+      "麦格米特",
+      "欧陆通"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.2f45d3505d",
+    "nodeId": "legacy.2f45d3505d",
+    "kind": "rep",
+    "companies": [
+      "Samsung SDI",
+      "LG Energy Solution",
+      "村田制作所"
+    ],
+    "china": [
+      "欣旺达",
+      "珠海冠宇"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.ba957bb343",
+    "nodeId": "legacy.ba957bb343",
+    "kind": "rep",
+    "companies": [
+      "Maxwell Technologies",
+      "Skeleton Technologies",
+      "VinaTech"
+    ],
+    "china": [
+      "江海股份"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f9459b32fd",
+    "nodeId": "legacy.f9459b32fd",
+    "kind": "rep",
+    "companies": [
+      "台达电子",
+      "Vertiv",
+      "Infineon"
+    ],
+    "china": [
+      "中恒电气",
+      "麦格米特"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.46935c8653",
+    "nodeId": "legacy.46935c8653",
+    "kind": "rep",
+    "companies": [
+      "Vertiv",
+      "CoolIT Systems",
+      "Boyd"
+    ],
+    "china": [
+      "英维克",
+      "申菱环境",
+      "高澜股份"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.16eeb31bb0",
+    "nodeId": "legacy.16eeb31bb0",
+    "kind": "rep",
+    "companies": [
+      "奇鋐科技（AVC）",
+      "双鸿科技（Auras）",
+      "CoolIT Systems"
+    ],
+    "china": [
+      "飞荣达"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.badb94651c",
+    "nodeId": "legacy.badb94651c",
+    "kind": "rep",
+    "companies": [
+      "Vertiv",
+      "CoolIT Systems",
+      "nVent"
+    ],
+    "china": [
+      "英维克",
+      "高澜股份"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.ef7490700e",
+    "nodeId": "legacy.ef7490700e",
+    "kind": "rep",
+    "companies": [
+      "Stäubli",
+      "CPC",
+      "Parker Hannifin"
+    ],
+    "china": [
+      "中航光电"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.8af7f1624f",
+    "nodeId": "legacy.8af7f1624f",
+    "kind": "rep",
+    "companies": [
+      "GRC",
+      "Submer",
+      "LiquidStack"
+    ],
+    "china": [
+      "曙光数创",
+      "英维克"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.8c474472aa",
+    "nodeId": "legacy.8c474472aa",
+    "kind": "rep",
+    "companies": [
+      "Cisco",
+      "Arista Networks",
+      "NVIDIA"
+    ],
+    "china": [
+      "华为",
+      "新华三"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.2b22b7353a",
+    "nodeId": "legacy.2b22b7353a",
+    "kind": "rep",
+    "companies": [
+      "中际旭创",
+      "Coherent",
+      "新易盛"
+    ],
+    "china": [
+      "中际旭创",
+      "新易盛",
+      "光迅科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f5f31c0d56",
+    "nodeId": "legacy.f5f31c0d56",
+    "kind": "rep",
+    "companies": [
+      "Coherent",
+      "Lumentum",
+      "Broadcom"
+    ],
+    "china": [
+      "源杰科技",
+      "长光华芯"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.6ef56322b6",
+    "nodeId": "legacy.6ef56322b6",
+    "kind": "rep",
+    "companies": [
+      "Broadcom",
+      "NVIDIA",
+      "Marvell"
+    ],
+    "china": [
+      "中际旭创",
+      "天孚通信"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.39adebb59a",
+    "nodeId": "legacy.39adebb59a",
+    "kind": "rep",
+    "companies": [
+      "Corning",
+      "YOFC 长飞光纤",
+      "Hengtong 亨通光电"
+    ],
+    "china": [
+      "长飞光纤",
+      "亨通光电",
+      "中天科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.b496dec34a",
+    "nodeId": "legacy.b496dec34a",
+    "kind": "rep",
+    "companies": [
+      "Intel",
+      "NVIDIA",
+      "AMD"
+    ],
+    "china": [
+      "云豹智能",
+      "中科驭数"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.886c43dd71",
+    "nodeId": "legacy.886c43dd71",
+    "kind": "top3",
+    "companies": [
+      "Schneider Electric",
+      "Vertiv",
+      "Eaton"
+    ],
+    "china": [
+      "科华数据",
+      "科士达"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f30e3641db",
+    "nodeId": "legacy.f30e3641db",
+    "kind": "top3",
+    "companies": [
+      "宁德时代（CATL）",
+      "比亚迪（BYD）",
+      "亿纬锂能（EVE）"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.462b357121",
+    "nodeId": "legacy.462b357121",
+    "kind": "rep",
+    "companies": [
+      "Caterpillar",
+      "Cummins",
+      "Rolls-Royce Power Systems"
+    ],
+    "china": [
+      "潍柴动力",
+      "科泰电源"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.db03347531",
+    "nodeId": "legacy.db03347531",
+    "kind": "rep",
+    "companies": [
+      "Hitachi Energy",
+      "Siemens Energy",
+      "GE Vernova"
+    ],
+    "china": [
+      "特变电工",
+      "中国西电"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.3ae409ed00",
+    "nodeId": "legacy.3ae409ed00",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（CUDA）",
+      "AMD（ROCm）",
+      "Intel（oneAPI）"
+    ],
+    "china": [
+      "华为（CANN）",
+      "寒武纪（Neuware）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.5158ee4811",
+    "nodeId": "legacy.5158ee4811",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（cuBLAS/cuDNN）",
+      "AMD（rocBLAS/MIOpen）",
+      "Intel（oneDNN）"
+    ],
+    "china": [
+      "华为（CANN算子库）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.28d52a8fcc",
+    "nodeId": "legacy.28d52a8fcc",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA",
+      "AMD",
+      "Intel"
+    ],
+    "china": [
+      "华为昇腾",
+      "寒武纪"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.a8124c9f5d",
+    "nodeId": "legacy.a8124c9f5d",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（Nsight）",
+      "Intel（VTune）",
+      "AMD（ROCprofiler）"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f490b2d135",
+    "nodeId": "legacy.f490b2d135",
+    "kind": "rep",
+    "companies": [
+      "Meta（PyTorch）",
+      "Google（TensorFlow/JAX）",
+      "Baidu（PaddlePaddle）"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.e06d00f402",
+    "nodeId": "legacy.e06d00f402",
+    "kind": "rep",
+    "companies": [
+      "Microsoft（DeepSpeed）",
+      "Meta（FSDP）",
+      "NVIDIA（Megatron-LM）"
+    ],
+    "china": [
+      "华为（MindSpore）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.67955bf6e7",
+    "nodeId": "legacy.67955bf6e7",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（TensorRT-LLM）",
+      "Intel（OpenVINO Model Server）",
+      "Red Hat（vLLM生态）"
+    ],
+    "china": [
+      "华为（MindIE）",
+      "阿里云（PAI）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.c2808db393",
+    "nodeId": "legacy.c2808db393",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（TensorRT）",
+      "Intel（OpenVINO）",
+      "Red Hat（Neural Magic）"
+    ],
+    "china": [
+      "华为（昇腾模型压缩）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.1f0aad5932",
+    "nodeId": "legacy.1f0aad5932",
+    "kind": "top3",
+    "companies": [
+      "Amazon Web Services",
+      "Microsoft Azure",
+      "Google Cloud"
+    ],
+    "china": [
+      "阿里云",
+      "华为云",
+      "腾讯云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.a3c59e6d44",
+    "nodeId": "legacy.a3c59e6d44",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA（Run:ai/Base Command）",
+      "Red Hat（OpenShift AI）",
+      "Anyscale（Ray）"
+    ],
+    "china": [
+      "阿里云",
+      "华为云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.731c6d211b",
+    "nodeId": "legacy.731c6d211b",
+    "kind": "rep",
+    "companies": [
+      "Equinix",
+      "Digital Realty",
+      "万国数据（GDS）"
+    ],
+    "china": [
+      "万国数据",
+      "世纪互联",
+      "润泽科技"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f746e33021",
+    "nodeId": "legacy.f746e33021",
+    "kind": "rep",
+    "companies": [
+      "OpenAI",
+      "Microsoft Azure AI",
+      "Google Cloud Vertex AI"
+    ],
+    "china": [
+      "阿里云百炼",
+      "百度智能云千帆",
+      "火山引擎"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.d15292894f",
+    "nodeId": "legacy.d15292894f",
+    "kind": "rep",
+    "companies": [
+      "Scale AI",
+      "Appen",
+      "Labelbox"
+    ],
+    "china": [
+      "海天瑞声",
+      "云测数据",
+      "数据堂"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.1244ef6134",
+    "nodeId": "legacy.1244ef6134",
+    "kind": "rep",
+    "companies": [
+      "Databricks",
+      "Snowflake",
+      "Confluent"
+    ],
+    "china": [
+      "阿里云",
+      "腾讯云",
+      "华为云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.4ee2d75262",
+    "nodeId": "legacy.4ee2d75262",
+    "kind": "rep",
+    "companies": [
+      "Pinecone",
+      "Zilliz（Milvus）",
+      "Weaviate"
+    ],
+    "china": [
+      "腾讯云",
+      "阿里云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.3ddd8c30b8",
+    "nodeId": "legacy.3ddd8c30b8",
+    "kind": "rep",
+    "companies": [
+      "Lakera",
+      "HiddenLayer",
+      "Cisco（Robust Intelligence）"
+    ],
+    "china": [
+      "奇安信",
+      "绿盟科技",
+      "安恒信息"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.9c8e356862",
+    "nodeId": "legacy.9c8e356862",
+    "kind": "rep",
+    "companies": [
+      "LangChain（LangSmith）",
+      "Weights & Biases（CoreWeave）",
+      "Arize AI"
+    ],
+    "china": [],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.f6d8871256",
+    "nodeId": "legacy.f6d8871256",
+    "kind": "rep",
+    "companies": [
+      "Weights & Biases",
+      "MLflow（Databricks）",
+      "Neptune.ai"
+    ],
+    "china": [
+      "百度BML",
+      "华为ModelArts"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.112713b214",
+    "nodeId": "legacy.112713b214",
+    "kind": "rep",
+    "companies": [
+      "Databricks",
+      "Domino Data Lab",
+      "Dataiku"
+    ],
+    "china": [
+      "第四范式",
+      "华为ModelArts"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.0f21b74b16",
+    "nodeId": "legacy.0f21b74b16",
+    "kind": "rep",
+    "companies": [
+      "Arize AI",
+      "Fiddler AI",
+      "Datadog"
+    ],
+    "china": [
+      "阿里云",
+      "百度智能云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.model.b3b9660f86",
+    "nodeId": "legacy.model.b3b9660f86",
+    "kind": "rep",
+    "companies": [
+      "OpenAI",
+      "Google DeepMind",
+      "Anthropic"
+    ],
+    "china": [
+      "DeepSeek（深度求索）",
+      "阿里巴巴（通义千问）",
+      "字节跳动（豆包）"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.model.25fbd57654",
+    "nodeId": "legacy.model.25fbd57654",
+    "kind": "rep",
+    "companies": [
+      "Bloomberg",
+      "Palantir",
+      "IBM"
+    ],
+    "china": [
+      "华为",
+      "科大讯飞",
+      "百度"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.model.1d74e52134",
+    "nodeId": "legacy.model.1d74e52134",
+    "kind": "rep",
+    "companies": [
+      "Apple",
+      "Google",
+      "Qualcomm"
+    ],
+    "china": [
+      "华为",
+      "小米",
+      "荣耀"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.model.e528ed42b3",
+    "nodeId": "legacy.model.e528ed42b3",
+    "kind": "rep",
+    "companies": [
+      "Google",
+      "Meta",
+      "NVIDIA"
+    ],
+    "china": [
+      "商汤科技",
+      "科大讯飞",
+      "第四范式"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.application.1295c17f87",
+    "nodeId": "legacy.application.1295c17f87",
+    "kind": "rep",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "Microsoft"
+    ],
+    "china": [
+      "字节跳动",
+      "阿里巴巴",
+      "腾讯"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.49f88c7e86",
+    "nodeId": "legacy.49f88c7e86",
+    "kind": "rep",
+    "companies": [
+      "Microsoft（Copilot）",
+      "Salesforce（Agentforce）",
+      "ServiceNow"
+    ],
+    "china": [
+      "钉钉（阿里）",
+      "飞书（字节）",
+      "腾讯云"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.application.1733e1e0ea",
+    "nodeId": "legacy.application.1733e1e0ea",
+    "kind": "rep",
+    "companies": [
+      "Accenture",
+      "IBM Consulting",
+      "Infosys"
+    ],
+    "china": [
+      "华为",
+      "阿里巴巴",
+      "浪潮信息"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.application.5938f09496",
+    "nodeId": "legacy.application.5938f09496",
+    "kind": "rep",
+    "companies": [
+      "NVIDIA",
+      "Dell Technologies",
+      "HPE"
+    ],
+    "china": [
+      "华为",
+      "浪潮信息",
+      "联想"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  },
+  {
+    "id": "lead.company.application.d65de9fc89",
+    "nodeId": "legacy.application.d65de9fc89",
+    "kind": "rep",
+    "companies": [
+      "Apple",
+      "Google",
+      "Qualcomm"
+    ],
+    "china": [
+      "华为",
+      "小米",
+      "科大讯飞"
+    ],
+    "editorialBasis": null,
+    "evidenceIds": [],
+    "reviewStatus": "legacy_unverified",
+    "displayAs": "legacy_editorial_lead",
+    "note": "旧版编辑线索，未逐条核验；原TOP3/代表企业标签不等同于已证实的市场排名。"
+  }
+]
