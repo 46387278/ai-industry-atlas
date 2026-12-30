@@ -186,9 +186,9 @@ home, learn, map, legacyNode, curatedNode, materialNode, processNode, equipmentN
 - 部署仓库`E:\AI-Industry-Atlas-Publish`：
   - `69754bc` → 标签`v1-atlas-69754bc`（原单文件v1）；
   - `1790d83` → `release: launch Laminar cognition-first research workbench (Stage 3A)`（用户验收后首次上线）；
-  - Stage3B发布提交与build hash见`git log`和最终发布记录。
+  - `2fbfbce` → `release(stage3b): publish traceable liquid cooling materials, process, equipment and inspection chain`；线上产物`assets/index-CPzrEQU5.js`、`assets/index-DbCYtf1e.css`。
 - 阶段三A线上已验证：真实Chrome打开HTTPS，状态200，无坏资源，3入口、2路线、产品拆解BOM 7行可操作。
-- 阶段三B在完成构建/测试后同步到同一GitHub Pages地址；新发布后用真实Chrome检查线上页面出现Stage3B文案/深层链，详见最终结果。
+- 阶段三B在完成构建/测试后同步到同一GitHub Pages地址。2026-12-30上线后以真实Chrome访问：首页正常加载；产品拆解显示阶段三B边界、18节点/7 BOM边/15深层关系；点击板式换热器出现3条深层关系（不锈钢板片、纯铜钎料、真空钎焊），点击真空钎焊出现4条关系（冷板、板式换热器、纯铜钎料、真空钎焊炉）；创业机会显示2张D级卡片、0个已证实结论；`pageErrors=[]`、`badResponses=[]`；线上证据截图`docs/qa/live-stage3b-teardown.png`。
 
 ### 新工作仓库Git
 
@@ -197,7 +197,8 @@ home, learn, map, legacyNode, curatedNode, materialNode, processNode, equipmentN
   - `e997c06` docs: approve stack and scope
   - `ffd5f29` feat: deliver Stage 3A research workbench
   - `3aedf14` docs: add runbook/data dictionary/acceptance
-- 阶段三B提交（在3aedf14之后）：见 `git log --oneline --decorate -8`；提交信息以`feat(stage3b)`/`docs(stage3b)`开头。
+- 阶段三B功能/数据/UI/测试提交：`c56c35c` `feat(stage3b): deepen traceable liquid cooling chain to materials, process, equipment and inspection`。
+- 阶段三B线上发布提交（部署仓库main）：`2fbfbce`；Stage3A首次线上`1790d83`；v1原单文件基线`69754bc`仍保留tag。
 
 ## 7. 阶段三B边界与下一阶段要求
 
